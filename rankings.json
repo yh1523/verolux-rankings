@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T04:43:35Z",
+  "generated_at": "2026-12-18T05:07:09Z",
   "boards": [
     {
       "id": "netflix_movies",
@@ -9575,7 +9575,31 @@
         },
         {
           "rank": 7,
-          "rank_delta": 3,
+          "rank_delta": 4,
+          "title": "库比蒂诺 第一季",
+          "original_title": "Cupertino",
+          "year": 2026,
+          "tmdb_id": 303630,
+          "media_type": "tv",
+          "rating": 8.6,
+          "genres": [
+            "剧情"
+          ],
+          "countries": [
+            "美国"
+          ],
+          "overview": "一名律师遭前雇主科技初创公司侵吞股票期权。他拒绝妥协，与另一名刚被解雇的律师联手创办律所，帮助遭科技巨头侵害的人们维权，向掌控硅谷的强大企业发起挑战。",
+          "poster_path": "/gCUwdUCHQ4sEf7Fuq6EN8fcrIm.jpg",
+          "backdrop_path": "/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
+          "poster_urls": [
+            "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935646664.jpg",
+            "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2935646664.jpg"
+          ],
+          "douban_id": "37017952"
+        },
+        {
+          "rank": 8,
+          "rank_delta": 2,
           "title": "狩猎之妻 第二季",
           "original_title": "The Hunting Wives",
           "year": 2026,
@@ -9598,30 +9622,6 @@
             "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937069056.jpg"
           ],
           "douban_id": "37515496"
-        },
-        {
-          "rank": 8,
-          "rank_delta": 3,
-          "title": "库比蒂诺 第一季",
-          "original_title": "Cupertino",
-          "year": 2026,
-          "tmdb_id": 303630,
-          "media_type": "tv",
-          "rating": 8.6,
-          "genres": [
-            "剧情"
-          ],
-          "countries": [
-            "美国"
-          ],
-          "overview": "一名律师遭前雇主科技初创公司侵吞股票期权。他拒绝妥协，与另一名刚被解雇的律师联手创办律所，帮助遭科技巨头侵害的人们维权，向掌控硅谷的强大企业发起挑战。",
-          "poster_path": "/gCUwdUCHQ4sEf7Fuq6EN8fcrIm.jpg",
-          "backdrop_path": "/f9BMWxAWzFqXtqayrAyNbDFg9cK.jpg",
-          "poster_urls": [
-            "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935646664.jpg",
-            "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2935646664.jpg"
-          ],
-          "douban_id": "37017952"
         },
         {
           "rank": 9,
@@ -9728,33 +9728,7 @@
         },
         {
           "rank": 13,
-          "rank_delta": 6,
-          "title": "指环王：力量之戒 第三季",
-          "original_title": "The Lord of the Rings: The Rings of Power",
-          "year": 2026,
-          "tmdb_id": 84773,
-          "media_type": "tv",
-          "rating": 7.4,
-          "genres": [
-            "剧情",
-            "动作",
-            "奇幻"
-          ],
-          "countries": [
-            "美国"
-          ],
-          "overview": "强大的力量锻造成型，王国辉煌崛起又陨落成尘，让人意想不到的英雄遭受考验，而强大的反派势要让整个世界蒙上黑暗。\n\n一组为人熟悉的人物和全新的角色，他们必须对抗邪恶势力在中土世界再度崛起。从迷雾山脉的最深处、林顿壮丽的森林、努曼诺尔的海岛王国到",
-          "poster_path": "/x4puqjv2DJL5JnicLzEl8YmEkNc.jpg",
-          "backdrop_path": "/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
-          "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936827360.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936827360.jpg"
-          ],
-          "douban_id": "36801678"
-        },
-        {
-          "rank": 14,
-          "rank_delta": 6,
+          "rank_delta": 7,
           "title": "终极名单 第二季",
           "original_title": "The Terminal List: Dark Wolf",
           "year": 2026,
@@ -9779,8 +9753,8 @@
           "douban_id": "36227197"
         },
         {
-          "rank": 15,
-          "rank_delta": 6,
+          "rank": 14,
+          "rank_delta": 7,
           "title": "镀金时代 第四季",
           "original_title": "The Gilded Age",
           "year": 2026,
@@ -9801,6 +9775,32 @@
             "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2936500231.jpg"
           ],
           "douban_id": "37344496"
+        },
+        {
+          "rank": 15,
+          "rank_delta": 4,
+          "title": "指环王：力量之戒 第三季",
+          "original_title": "The Lord of the Rings: The Rings of Power",
+          "year": 2026,
+          "tmdb_id": 84773,
+          "media_type": "tv",
+          "rating": 7.4,
+          "genres": [
+            "剧情",
+            "动作",
+            "奇幻"
+          ],
+          "countries": [
+            "美国"
+          ],
+          "overview": "强大的力量锻造成型，王国辉煌崛起又陨落成尘，让人意想不到的英雄遭受考验，而强大的反派势要让整个世界蒙上黑暗。\n\n一组为人熟悉的人物和全新的角色，他们必须对抗邪恶势力在中土世界再度崛起。从迷雾山脉的最深处、林顿壮丽的森林、努曼诺尔的海岛王国到",
+          "poster_path": "/x4puqjv2DJL5JnicLzEl8YmEkNc.jpg",
+          "backdrop_path": "/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
+          "poster_urls": [
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936827360.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936827360.jpg"
+          ],
+          "douban_id": "36801678"
         },
         {
           "rank": 16,
@@ -9955,32 +9955,6 @@
         {
           "rank": 22,
           "rank_delta": null,
-          "title": "核潜密令",
-          "original_title": "Trinity",
-          "year": 2026,
-          "tmdb_id": 294607,
-          "media_type": "tv",
-          "rating": 5.2,
-          "genres": [
-            "剧情",
-            "惊悚"
-          ],
-          "countries": [
-            "美国",
-            "英国"
-          ],
-          "overview": "一位英勇的女海军军官与外表魅力十足的国防部长产生了感情，却渐渐发现他可能是一场危险阴谋的核心人物。",
-          "poster_path": "/57HDehyGb3HDLah0infmvT8padS.jpg",
-          "backdrop_path": "/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
-          "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937753343.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937753343.jpg"
-          ],
-          "douban_id": "37404933"
-        },
-        {
-          "rank": 23,
-          "rank_delta": null,
           "title": "美国恐怖故事 第十三季",
           "original_title": "American Horror Story",
           "year": 2026,
@@ -10005,7 +9979,58 @@
           "douban_id": "34942479"
         },
         {
+          "rank": 23,
+          "rank_delta": null,
+          "title": "核潜密令",
+          "original_title": "Trinity",
+          "year": 2026,
+          "tmdb_id": 294607,
+          "media_type": "tv",
+          "rating": 5.2,
+          "genres": [
+            "剧情",
+            "惊悚"
+          ],
+          "countries": [
+            "美国",
+            "英国"
+          ],
+          "overview": "一位英勇的女海军军官与外表魅力十足的国防部长产生了感情，却渐渐发现他可能是一场危险阴谋的核心人物。",
+          "poster_path": "/57HDehyGb3HDLah0infmvT8padS.jpg",
+          "backdrop_path": "/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
+          "poster_urls": [
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937753343.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937753343.jpg"
+          ],
+          "douban_id": "37404933"
+        },
+        {
           "rank": 24,
+          "rank_delta": null,
+          "title": "塔尔萨之王 第四季",
+          "original_title": "Tulsa King",
+          "year": 2026,
+          "tmdb_id": 153312,
+          "media_type": "tv",
+          "rating": 7.8,
+          "genres": [
+            "剧情",
+            "犯罪"
+          ],
+          "countries": [
+            "美国"
+          ],
+          "overview": "纽约黑手党头目德怀特·曼弗雷迪服刑25年后获释，却被组织放逐至俄克拉何马州塔尔萨。他逐步招募一群意想不到的伙伴，在这座陌生城市建立自己的犯罪帝国。",
+          "poster_path": "/7kIKWlPZraQNQTHrUZWKEZft9hp.jpg",
+          "backdrop_path": "/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+          "poster_urls": [
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936233788.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936233788.jpg"
+          ],
+          "douban_id": "37292996"
+        },
+        {
+          "rank": 25,
           "rank_delta": null,
           "title": "波西·杰克逊 第三季",
           "original_title": "Percy Jackson and the Olympians",
@@ -10029,31 +10054,6 @@
             "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937383983.jpg"
           ],
           "douban_id": "37273884"
-        },
-        {
-          "rank": 25,
-          "rank_delta": null,
-          "title": "塔尔萨之王 第四季",
-          "original_title": "Tulsa King",
-          "year": 2026,
-          "tmdb_id": 153312,
-          "media_type": "tv",
-          "rating": 7.8,
-          "genres": [
-            "剧情",
-            "犯罪"
-          ],
-          "countries": [
-            "美国"
-          ],
-          "overview": "纽约黑手党头目德怀特·曼弗雷迪服刑25年后获释，却被组织放逐至俄克拉何马州塔尔萨。他逐步招募一群意想不到的伙伴，在这座陌生城市建立自己的犯罪帝国。",
-          "poster_path": "/7kIKWlPZraQNQTHrUZWKEZft9hp.jpg",
-          "backdrop_path": "/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
-          "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936233788.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936233788.jpg"
-          ],
-          "douban_id": "37292996"
         }
       ]
     },
@@ -10425,32 +10425,6 @@
         {
           "rank": 15,
           "rank_delta": null,
-          "title": "魔鬼时刻 第三季",
-          "original_title": "The Devil's Hour",
-          "year": 2026,
-          "tmdb_id": 157061,
-          "media_type": "tv",
-          "rating": 7.2,
-          "genres": [
-            "剧情",
-            "科幻",
-            "悬疑"
-          ],
-          "countries": [
-            "英国"
-          ],
-          "overview": "露西·钱伯斯每晚都会在凌晨3点33分准时醒来，接连不断的诡异幻象将她卷入一系列谋杀案。随着真相逐渐揭开，她发现自己与连环杀手吉迪恩·谢泼德之间存在着跨越时间与生命的神秘联系。",
-          "poster_path": "/56OqzBFmwLKncUoiIPcwCfxxHf9.jpg",
-          "backdrop_path": "/8rBrzG1JbZPmuolA26Og3k8pPQA.jpg",
-          "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937803228.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937803228.jpg"
-          ],
-          "douban_id": "36166404"
-        },
-        {
-          "rank": 16,
-          "rank_delta": null,
           "title": "越来越糟",
           "original_title": "It Gets Worse",
           "year": 2026,
@@ -10474,7 +10448,7 @@
           "douban_id": "37253555"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "rank_delta": null,
           "title": "翠鸟谋杀案",
           "original_title": "Marble Hall Murders",
@@ -10500,7 +10474,7 @@
           "douban_id": "37218278"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "rank_delta": null,
           "title": "扯淡电影史",
           "original_title": "Cunk on Cinema",
@@ -10525,7 +10499,7 @@
           "douban_id": "38422419"
         },
         {
-          "rank": 19,
+          "rank": 18,
           "rank_delta": null,
           "title": "喜鹊谋杀案",
           "original_title": "Magpie Murders",
@@ -10550,7 +10524,7 @@
           "douban_id": "35154761"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "rank_delta": null,
           "title": "神探夏洛克 第一季",
           "original_title": "Sherlock",
@@ -10574,6 +10548,33 @@
             "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p1461954452.jpg"
           ],
           "douban_id": "3986493"
+        },
+        {
+          "rank": 20,
+          "rank_delta": null,
+          "title": "猫头鹰谋杀案",
+          "original_title": "Moonflower Murders",
+          "year": 2024,
+          "tmdb_id": 241548,
+          "media_type": "tv",
+          "rating": 8.3,
+          "genres": [
+            "剧情",
+            "悬疑",
+            "犯罪"
+          ],
+          "countries": [
+            "美国",
+            "英国"
+          ],
+          "overview": "改编自安东尼·霍洛维茨的同名小说，也是苏珊·莱兰系列的第二部。苏珊·莱兰离开出版业，与长期伴侣安德烈亚斯定居克里特岛。一对英国夫妇前来求助，他们的女儿塞西莉失踪了，而她失踪前读过一本与八年前酒店谋杀案有关的小说。苏珊必须揭开书中的秘密，找到",
+          "poster_path": "/z1tc3qv2uKXuAvqqlS6MSISWaxp.jpg",
+          "backdrop_path": "/GYAAyszjti7jF3qVy7sWGUypF2.jpg",
+          "poster_urls": [
+            "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2912718194.jpg",
+            "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2912718194.jpg"
+          ],
+          "douban_id": "36217454"
         }
       ]
     },
@@ -11014,32 +11015,7 @@
         },
         {
           "rank": 18,
-          "rank_delta": 0,
-          "title": "古乐风华录",
-          "original_title": "古乐风华录",
-          "year": 2026,
-          "tmdb_id": 274660,
-          "media_type": "tv",
-          "rating": 6.0,
-          "genres": [
-            "奇幻",
-            "古装"
-          ],
-          "countries": [
-            "中国大陆"
-          ],
-          "overview": "混沌初开，乾坤始尊，羽商国培养了精于音律之法的乐师，孕育出化于乐器的乐灵。而有一群叛逆的乐灵出逃羽商国，建立了专属于乐灵的司幽国。双方围绕神谱风华录鏖战多年，势同水火。多年过去，虎落平阳的最强乐师越央央与卧底乐灵少熠这对相爱相杀的宿敌因缘际",
-          "poster_path": "/mmioPtggrxb0oIHVz0jekqv5xvM.jpg",
-          "backdrop_path": "/zkRlAzb9nuncbWLHVAVSnqg7aGS.jpg",
-          "poster_urls": [
-            "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2922758741.jpg",
-            "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2922758741.jpg"
-          ],
-          "douban_id": "35235327"
-        },
-        {
-          "rank": 19,
-          "rank_delta": 0,
+          "rank_delta": 1,
           "title": "宝珠",
           "original_title": "宝珠",
           "year": 2026,
@@ -11063,8 +11039,8 @@
           "douban_id": "38356260"
         },
         {
-          "rank": 20,
-          "rank_delta": 0,
+          "rank": 19,
+          "rank_delta": 1,
           "title": "谷雨",
           "original_title": "谷雨",
           "year": 2026,
@@ -11087,6 +11063,31 @@
             "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936897680.jpg"
           ],
           "douban_id": "37109676"
+        },
+        {
+          "rank": 20,
+          "rank_delta": -2,
+          "title": "古乐风华录",
+          "original_title": "古乐风华录",
+          "year": 2026,
+          "tmdb_id": 274660,
+          "media_type": "tv",
+          "rating": 6.0,
+          "genres": [
+            "奇幻",
+            "古装"
+          ],
+          "countries": [
+            "中国大陆"
+          ],
+          "overview": "混沌初开，乾坤始尊，羽商国培养了精于音律之法的乐师，孕育出化于乐器的乐灵。而有一群叛逆的乐灵出逃羽商国，建立了专属于乐灵的司幽国。双方围绕神谱风华录鏖战多年，势同水火。多年过去，虎落平阳的最强乐师越央央与卧底乐灵少熠这对相爱相杀的宿敌因缘际",
+          "poster_path": "/mmioPtggrxb0oIHVz0jekqv5xvM.jpg",
+          "backdrop_path": "/zkRlAzb9nuncbWLHVAVSnqg7aGS.jpg",
+          "poster_urls": [
+            "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2922758741.jpg",
+            "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2922758741.jpg"
+          ],
+          "douban_id": "35235327"
         },
         {
           "rank": 21,
@@ -11189,27 +11190,28 @@
         },
         {
           "rank": 25,
-          "rank_delta": 0,
-          "title": "我们的蓝调时光",
-          "original_title": "我們的藍調時光",
+          "rank_delta": null,
+          "title": "风生水起",
+          "original_title": "风生水起",
           "year": 2026,
-          "tmdb_id": 335339,
+          "tmdb_id": 339341,
           "media_type": "tv",
-          "rating": 7.5,
+          "rating": 9.0,
           "genres": [
-            "剧情"
+            "剧情",
+            "犯罪"
           ],
           "countries": [
-            "中国台湾"
+            "中国大陆"
           ],
-          "overview": "改编自2022年同名韩剧，故事舞台从济州岛搬到澎湖。一群阔别25年的高中同学在岛上重逢，各自带着岁月留下的伤痕——返乡面对人生困境的落魄男子、经营海产店的老板娘、走不出过往创伤的杂货郎……在澎湖的海风与浪潮中，他们重新面对爱情、亲情、友情与",
-          "poster_path": "/nwyAslOZFTrrvHyEYcJljGwmNkB.jpg",
-          "backdrop_path": "/zKEQC3bOXkhwkOqODZKak63yMO4.jpg",
+          "overview": "唐晋责卧底捣毁“黑蛇”组织后，与杨静雅相恋，却在婚前旅行中遭遇报复，杨静雅也因此被认为身亡。三年后，唐晋责重返警队，参与调查一系列诈骗、绑架及连环命案，并逐步揭开案件背后的阴谋，发现杨静雅的生死另有隐情。",
+          "poster_path": "/lCbDJ40vDTRtiokIKDNiMluzekm.jpg",
+          "backdrop_path": "/eW18v5kDVz07OJDPxchkxJJbux.jpg",
           "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937280643.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937280643.jpg"
+            "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2936845544.jpg",
+            "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2936845544.jpg"
           ],
-          "douban_id": "36217872"
+          "douban_id": "36295508"
         }
       ]
     },
@@ -11538,31 +11540,7 @@
         },
         {
           "rank": 3,
-          "rank_delta": 0,
-          "title": "第一序列 第二季",
-          "original_title": "第一序列",
-          "year": 2026,
-          "tmdb_id": 230246,
-          "media_type": "tv",
-          "rating": 9.1,
-          "genres": [
-            "动画"
-          ],
-          "countries": [
-            "中国大陆"
-          ],
-          "overview": "因经历过核冬天，在这里人类不再是世界的主宰，物种变异、生存资源稀缺，面对无法预测的未来和环境，危机迭出。人类为了保护自己建造了一座座壁垒，但也有很多人没有进入壁垒生活，在荒野打猎为生。主人公任小粟和弟弟颜六元就是其中之一。并无血缘关系但却相",
-          "poster_path": "/9MUyDtj7mmWMFmTgIMVm6AzcNOx.jpg",
-          "backdrop_path": "/bimNEAYulIAJUeY8tswd7LBU0Sd.jpg",
-          "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938360963.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938360963.jpg"
-          ],
-          "douban_id": "36645838"
-        },
-        {
-          "rank": 4,
-          "rank_delta": 0,
+          "rank_delta": 1,
           "title": "FX战士久留美",
           "original_title": "FX戦士くるみちゃん",
           "year": 2026,
@@ -11585,8 +11563,8 @@
           "douban_id": "37923549"
         },
         {
-          "rank": 5,
-          "rank_delta": 0,
+          "rank": 4,
+          "rank_delta": 1,
           "title": "赛博朋克：边缘行者 第二季",
           "original_title": "Cyberpunk: Edgerunners",
           "year": 2026,
@@ -11612,8 +11590,8 @@
           "douban_id": "37421775"
         },
         {
-          "rank": 6,
-          "rank_delta": 0,
+          "rank": 5,
+          "rank_delta": 1,
           "title": "火旺",
           "original_title": "火旺",
           "year": 2026,
@@ -11635,6 +11613,30 @@
             "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938044898.jpg"
           ],
           "douban_id": "36912925"
+        },
+        {
+          "rank": 6,
+          "rank_delta": -3,
+          "title": "第一序列 第二季",
+          "original_title": "第一序列",
+          "year": 2026,
+          "tmdb_id": 230246,
+          "media_type": "tv",
+          "rating": 9.1,
+          "genres": [
+            "动画"
+          ],
+          "countries": [
+            "中国大陆"
+          ],
+          "overview": "因经历过核冬天，在这里人类不再是世界的主宰，物种变异、生存资源稀缺，面对无法预测的未来和环境，危机迭出。人类为了保护自己建造了一座座壁垒，但也有很多人没有进入壁垒生活，在荒野打猎为生。主人公任小粟和弟弟颜六元就是其中之一。并无血缘关系但却相",
+          "poster_path": "/9MUyDtj7mmWMFmTgIMVm6AzcNOx.jpg",
+          "backdrop_path": "/bimNEAYulIAJUeY8tswd7LBU0Sd.jpg",
+          "poster_urls": [
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938360963.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938360963.jpg"
+          ],
+          "douban_id": "36645838"
         },
         {
           "rank": 7,
@@ -11664,33 +11666,7 @@
         },
         {
           "rank": 8,
-          "rank_delta": 0,
-          "title": "你好、我是受心上人所托来做恋爱药的魔女。",
-          "original_title": "どうも、好きな人に惚れ薬を依頼された魔女です。",
-          "year": 2026,
-          "tmdb_id": 313068,
-          "media_type": "tv",
-          "rating": 7.4,
-          "genres": [
-            "爱情",
-            "动画",
-            "奇幻"
-          ],
-          "countries": [
-            "日本"
-          ],
-          "overview": "“希望你能帮我制作迷情药”隐居在湖畔的魔女萝赛，从她暗恋的骑士哈利玖口中听到了这句话。他心里挂念着别人，而非自己——面对这一现实，萝赛失恋了。即便如此，她依然无法拒绝他的委托。心想哪怕只在迷情药完成前的这段时间里能和他待在一起也好，萝赛将这",
-          "poster_path": "/lWiO7BNH31GOxTFFUOa2fMviFTr.jpg",
-          "backdrop_path": "/hEE9n9tZAjoT3eE5lL4MhZZ2DbB.jpg",
-          "poster_urls": [
-            "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935817685.jpg",
-            "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2935817685.jpg"
-          ],
-          "douban_id": "37937084"
-        },
-        {
-          "rank": 9,
-          "rank_delta": 0,
+          "rank_delta": 1,
           "title": "冰之城墙 第2季",
           "original_title": "氷の城壁",
           "year": 2026,
@@ -11715,32 +11691,34 @@
           "douban_id": "38540867"
         },
         {
-          "rank": 10,
-          "rank_delta": 0,
-          "title": "药屋少女的呢喃 第三季",
-          "original_title": "薬屋のひとりごと",
+          "rank": 9,
+          "rank_delta": -1,
+          "title": "你好、我是受心上人所托来做恋爱药的魔女。",
+          "original_title": "どうも、好きな人に惚れ薬を依頼された魔女です。",
           "year": 2026,
-          "tmdb_id": 220542,
+          "tmdb_id": 313068,
           "media_type": "tv",
-          "rating": 8.3,
+          "rating": 7.4,
           "genres": [
-            "动画"
+            "爱情",
+            "动画",
+            "奇幻"
           ],
           "countries": [
             "日本"
           ],
-          "overview": "花街出身的药师少女猫猫被拐入后宫做下人，凭借对毒药与药物的丰富知识和敏锐的洞察力，卷入宫中接连发生的疑难事件，并与神秘宦官壬氏一同揭开重重谜团。",
-          "poster_path": "/nUFTbH417TqmCbw2b2mPSAESoTb.jpg",
-          "backdrop_path": "/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
+          "overview": "“希望你能帮我制作迷情药”隐居在湖畔的魔女萝赛，从她暗恋的骑士哈利玖口中听到了这句话。他心里挂念着别人，而非自己——面对这一现实，萝赛失恋了。即便如此，她依然无法拒绝他的委托。心想哪怕只在迷情药完成前的这段时间里能和他待在一起也好，萝赛将这",
+          "poster_path": "/lWiO7BNH31GOxTFFUOa2fMviFTr.jpg",
+          "backdrop_path": "/hEE9n9tZAjoT3eE5lL4MhZZ2DbB.jpg",
           "poster_urls": [
-            "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2934974126.jpg",
-            "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2934974126.jpg"
+            "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935817685.jpg",
+            "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2935817685.jpg"
           ],
-          "douban_id": "37426245"
+          "douban_id": "37937084"
         },
         {
-          "rank": 11,
-          "rank_delta": 0,
+          "rank": 10,
+          "rank_delta": 1,
           "title": "学生会也有洞！",
           "original_title": "生徒会にも穴はある！",
           "year": 2026,
@@ -11764,8 +11742,8 @@
           "douban_id": "37193332"
         },
         {
-          "rank": 12,
-          "rank_delta": 0,
+          "rank": 11,
+          "rank_delta": 1,
           "title": "镇魂街 第五季",
           "original_title": "镇魂街",
           "year": 2026,
@@ -11788,6 +11766,30 @@
             "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937712487.jpg"
           ],
           "douban_id": "37660601"
+        },
+        {
+          "rank": 12,
+          "rank_delta": -2,
+          "title": "药屋少女的呢喃 第三季",
+          "original_title": "薬屋のひとりごと",
+          "year": 2026,
+          "tmdb_id": 220542,
+          "media_type": "tv",
+          "rating": 8.3,
+          "genres": [
+            "动画"
+          ],
+          "countries": [
+            "日本"
+          ],
+          "overview": "花街出身的药师少女猫猫被拐入后宫做下人，凭借对毒药与药物的丰富知识和敏锐的洞察力，卷入宫中接连发生的疑难事件，并与神秘宦官壬氏一同揭开重重谜团。",
+          "poster_path": "/nUFTbH417TqmCbw2b2mPSAESoTb.jpg",
+          "backdrop_path": "/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
+          "poster_urls": [
+            "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2934974126.jpg",
+            "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2934974126.jpg"
+          ],
+          "douban_id": "37426245"
         },
         {
           "rank": 13,
@@ -11894,31 +11896,7 @@
         },
         {
           "rank": 17,
-          "rank_delta": 0,
-          "title": "东京复仇者 三天战争篇",
-          "original_title": "東京リベンジャーズ",
-          "year": 2026,
-          "tmdb_id": 105009,
-          "media_type": "tv",
-          "rating": 8.1,
-          "genres": [
-            "动画"
-          ],
-          "countries": [
-            "日本"
-          ],
-          "overview": "东京卍复仇者动画全集改编自同名漫画，2021年4月播出。 主角‧武道做什么事情都不顺，又住在破旧老公寓里，从电视上得知国中时期的前女友‧日向无端卷入帮派火拼而身亡。某天他在月台等车，居然跌落铁轨，正他以为自己死定了，回神之后却发现自己回到1",
-          "poster_path": "/nXsAZCWvsuN2GoGKE2GM625nKx.jpg",
-          "backdrop_path": "/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg",
-          "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935216912.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935216912.jpg"
-          ],
-          "douban_id": "36942777"
-        },
-        {
-          "rank": 18,
-          "rank_delta": 0,
+          "rank_delta": 1,
           "title": "泰迪熊：动画版",
           "original_title": "ted: the animated series",
           "year": 2026,
@@ -11940,6 +11918,30 @@
             "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936280052.jpg"
           ],
           "douban_id": "37347983"
+        },
+        {
+          "rank": 18,
+          "rank_delta": -1,
+          "title": "东京复仇者 三天战争篇",
+          "original_title": "東京リベンジャーズ",
+          "year": 2026,
+          "tmdb_id": 105009,
+          "media_type": "tv",
+          "rating": 8.1,
+          "genres": [
+            "动画"
+          ],
+          "countries": [
+            "日本"
+          ],
+          "overview": "东京卍复仇者动画全集改编自同名漫画，2021年4月播出。 主角‧武道做什么事情都不顺，又住在破旧老公寓里，从电视上得知国中时期的前女友‧日向无端卷入帮派火拼而身亡。某天他在月台等车，居然跌落铁轨，正他以为自己死定了，回神之后却发现自己回到1",
+          "poster_path": "/nXsAZCWvsuN2GoGKE2GM625nKx.jpg",
+          "backdrop_path": "/zYIFOocMfsKAEysBjhZ8akfXFdB.jpg",
+          "poster_urls": [
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935216912.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935216912.jpg"
+          ],
+          "douban_id": "36942777"
         },
         {
           "rank": 19,
@@ -11969,31 +11971,7 @@
         },
         {
           "rank": 20,
-          "rank_delta": 0,
-          "title": "乱马1/2 第三季",
-          "original_title": "らんま1/2",
-          "year": 2026,
-          "tmdb_id": 57706,
-          "media_type": "tv",
-          "rating": 8.8,
-          "genres": [
-            "动画"
-          ],
-          "countries": [
-            "日本"
-          ],
-          "overview": "天道茜和姐姐天道美、天道霞以及父亲天道早云一起经营着属于他们的道场。一天，早乙女乱马和其父玄马的到来打破了道场平静的生活。原来，和父亲在中国修炼的时候，乱马掉入了溺女泉，于是拥有了一碰冷水就会变身成女人的体质。在莫名其妙中，早云居然将小茜许",
-          "poster_path": "/6LmWAQFMD2j8gTUGgmD8vq7xxyA.jpg",
-          "backdrop_path": "/dI2O0d5Dkk8tpuTvCkUKQw3LNMv.jpg",
-          "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2934383070.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934383070.jpg"
-          ],
-          "douban_id": "38396475"
-        },
-        {
-          "rank": 21,
-          "rank_delta": 0,
+          "rank_delta": 1,
           "title": "乱世千金倪亚‧利斯顿转生为娇弱千金的弑神武人华丽无双录",
           "original_title": "凶乱令嬢ニア‧リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録",
           "year": 2026,
@@ -12018,60 +11996,56 @@
           "douban_id": "37667036"
         },
         {
-          "rank": 22,
-          "rank_delta": 0,
-          "title": "七龙珠超：比鲁斯",
-          "original_title": "ドラゴンボール超 ビルス",
+          "rank": 21,
+          "rank_delta": -1,
+          "title": "乱马1/2 第三季",
+          "original_title": "らんま1/2",
           "year": 2026,
-          "tmdb_id": 312359,
+          "tmdb_id": 57706,
           "media_type": "tv",
-          "rating": 8.4,
+          "rating": 8.8,
           "genres": [
-            "剧情",
-            "动作",
             "动画"
           ],
           "countries": [
             "日本"
           ],
-          "overview": "魔人布欧之战结束数年后，地球重归和平。沉睡已久的破坏神比鲁斯苏醒，听闻打败弗利萨的赛亚人孙悟空后，突然现身地球。面对拥有毁灭星球之力的比鲁斯，悟空和伙伴们迎来关乎地球存亡的宇宙级战斗。",
-          "poster_path": "/pXmJoNdWldb43N8P6EdDzDpsb7u.jpg",
-          "backdrop_path": "/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg",
+          "overview": "天道茜和姐姐天道美、天道霞以及父亲天道早云一起经营着属于他们的道场。一天，早乙女乱马和其父玄马的到来打破了道场平静的生活。原来，和父亲在中国修炼的时候，乱马掉入了溺女泉，于是拥有了一碰冷水就会变身成女人的体质。在莫名其妙中，早云居然将小茜许",
+          "poster_path": "/6LmWAQFMD2j8gTUGgmD8vq7xxyA.jpg",
+          "backdrop_path": "/dI2O0d5Dkk8tpuTvCkUKQw3LNMv.jpg",
           "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935478803.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935478803.jpg"
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2934383070.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934383070.jpg"
           ],
-          "douban_id": "38221205"
+          "douban_id": "38396475"
+        },
+        {
+          "rank": 22,
+          "rank_delta": null,
+          "title": "极道寿司次郎！",
+          "original_title": "GET JIRO",
+          "year": 2026,
+          "tmdb_id": 231801,
+          "media_type": "tv",
+          "rating": 7.3,
+          "genres": [
+            "动画"
+          ],
+          "countries": [
+            "美国"
+          ],
+          "overview": "故事背景为近未来的洛杉矶，整座城市被“美食秩序”彻底掌控：顶级主厨的权势堪比黑帮大佬，餐厅就是各方势力的权力中心，为了拿下顶级餐厅的一席位，有人不惜突破底线，不同的烹饪理念更是分化出针锋相对的派系。",
+          "poster_path": "/li3TH09EF6JyHPVoTvub4nPOfwU.jpg",
+          "backdrop_path": "/xe6wbOPKuSMOze4rl48NFWy8PNe.jpg",
+          "poster_urls": [
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936025067.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936025067.jpg"
+          ],
+          "douban_id": "36937276"
         },
         {
           "rank": 23,
-          "rank_delta": 0,
-          "title": "某暗部的少女共栖",
-          "original_title": "とある暗部の少女共棲",
-          "year": 2026,
-          "tmdb_id": 284580,
-          "media_type": "tv",
-          "rating": 7.7,
-          "genres": [
-            "剧情",
-            "喜剧",
-            "科幻"
-          ],
-          "countries": [
-            "日本"
-          ],
-          "overview": "位于东京西部的巨大的“学园都市”，这座总人口达230万的城市中，学生比例约占八成。为了开发学生的超能力，这里实施着特殊的课程体系能力，从“无能力(Level0)”到“超能力(Level5)”，共分为六个等级进行评定。这是一所拥有远超世间常识",
-          "poster_path": "/sQc41tH2TJP2dIiXZtXlfXpVGbc.jpg",
-          "backdrop_path": "/dANKBnapgjG7QmXeRZ6xQg8czX0.jpg",
-          "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2930134572.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2930134572.jpg"
-          ],
-          "douban_id": "37247391"
-        },
-        {
-          "rank": 24,
-          "rank_delta": 0,
+          "rank_delta": 1,
           "title": "巴斯X机甲",
           "original_title": "Bass X Machina",
           "year": 2026,
@@ -12096,30 +12070,57 @@
           "douban_id": "38351300"
         },
         {
-          "rank": 25,
-          "rank_delta": 0,
-          "title": "青之箱 第二季",
-          "original_title": "アオのハコ",
+          "rank": 24,
+          "rank_delta": null,
+          "title": "怪奇物语：1985故事集 第二季",
+          "original_title": "Stranger Things: Tales from '85",
           "year": 2026,
-          "tmdb_id": 207347,
+          "tmdb_id": 224263,
           "media_type": "tv",
-          "rating": 7.7,
+          "rating": 7.1,
           "genres": [
-            "喜剧",
-            "爱情",
+            "科幻",
+            "动画",
+            "悬疑"
+          ],
+          "countries": [
+            "美国",
+            "澳大利亚"
+          ],
+          "overview": "重返霍金斯小镇，观看《怪奇物语：1985 故事集》！这部激动人心的全新动画剧集由剧集主管埃里克·罗夫莱斯和监制达菲兄弟联手打造。",
+          "poster_path": "/yFXcUqN3nQCxWklI35DwffOMNZz.jpg",
+          "backdrop_path": "/ulBGaxq9GmJexyEOi4Xci74g6Vt.jpg",
+          "poster_urls": [
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935705440.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935705440.jpg"
+          ],
+          "douban_id": "38444244"
+        },
+        {
+          "rank": 25,
+          "rank_delta": -3,
+          "title": "七龙珠超：比鲁斯",
+          "original_title": "ドラゴンボール超 ビルス",
+          "year": 2026,
+          "tmdb_id": 312359,
+          "media_type": "tv",
+          "rating": 8.4,
+          "genres": [
+            "剧情",
+            "动作",
             "动画"
           ],
           "countries": [
             "日本"
           ],
-          "overview": "进入中高一贯制体育强校──荣明高校男子羽毛球部的一年级生猪股大喜，每天早晨在晨练时都会遇到比他大一岁的的鹿野千夏学姐，并对她产生了爱慕之情。千夏是女子篮球队的王牌，无论在校内还是校外都是备受瞩目的高岭之花。就这样，忙于社团活动、恋爱和学习的",
-          "poster_path": "/fTt9CEgDgxP8tNiQisNBTnRRpEk.jpg",
-          "backdrop_path": "/8p39Ud6ZKMixBQ7R4frg2o3idzc.jpg",
+          "overview": "魔人布欧之战结束数年后，地球重归和平。沉睡已久的破坏神比鲁斯苏醒，听闻打败弗利萨的赛亚人孙悟空后，突然现身地球。面对拥有毁灭星球之力的比鲁斯，悟空和伙伴们迎来关乎地球存亡的宇宙级战斗。",
+          "poster_path": "/pXmJoNdWldb43N8P6EdDzDpsb7u.jpg",
+          "backdrop_path": "/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg",
           "poster_urls": [
-            "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935264086.jpg",
-            "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2935264086.jpg"
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935478803.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935478803.jpg"
           ],
-          "douban_id": "37291787"
+          "douban_id": "38221205"
         }
       ]
     }
