@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T08:36:37Z",
+  "generated_at": "2026-12-24T08:36:04Z",
   "boards": [
     {
       "id": "netflix_movies",
@@ -11,7 +11,49 @@
       "items": [
         {
           "rank": 1,
-          "rank_delta": 0,
+          "rank_delta": null,
+          "title": "En nombre de otro",
+          "original_title": "En nombre de otro",
+          "year": 2026,
+          "tmdb_id": 1623160,
+          "media_type": "movie",
+          "rating": 7.8,
+          "genres": [
+            "悬疑",
+            "惊悚",
+            "犯罪"
+          ],
+          "countries": [],
+          "overview": "一名男子走进警局自首，却很快揭露一场更大的阴谋，将众人卷入一场与离奇谋杀案有关的诡谲游戏。",
+          "poster_path": "/n4dQX2kYjni6UUHVcgHBJzaGiux.jpg",
+          "backdrop_path": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+          "poster_urls": [],
+          "douban_id": ""
+        },
+        {
+          "rank": 2,
+          "rank_delta": 3,
+          "title": "雷·古恩：黑暗星城",
+          "original_title": "Ray Gunn",
+          "year": 2026,
+          "tmdb_id": 940009,
+          "media_type": "movie",
+          "rating": 7.9,
+          "genres": [
+            "动画",
+            "科幻",
+            "犯罪"
+          ],
+          "countries": [],
+          "overview": "在充满复古未来风格的大都会里，私家侦探雷·古恩被卷入一桩案件，牵涉到外星人、谋杀，以及全方位明星维纳斯·诺娃。",
+          "poster_path": "/ytFdjG6v1gytDfwIMPGcaDp5jJQ.jpg",
+          "backdrop_path": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+          "poster_urls": [],
+          "douban_id": ""
+        },
+        {
+          "rank": 3,
+          "rank_delta": -2,
           "title": "超级倒霉日",
           "original_title": "Bad Day",
           "year": 2026,
@@ -29,14 +71,54 @@
           "douban_id": ""
         },
         {
-          "rank": 2,
+          "rank": 4,
           "rank_delta": null,
+          "title": "痴迷",
+          "original_title": "Obsession",
+          "year": 2026,
+          "tmdb_id": 1339713,
+          "media_type": "movie",
+          "rating": 8.1,
+          "genres": [
+            "恐怖",
+            "惊悚"
+          ],
+          "countries": [],
+          "overview": "一个渴望爱情的浪漫主义者打破神秘的“许愿柳”，希望赢得心仪之人的芳心。当愿望如愿实现，他却发现，有些欲望背后隐藏着黑暗而可怕的代价。",
+          "poster_path": "/32HbiLe4AWBqsM7WrYEYpL3oHmS.jpg",
+          "backdrop_path": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
+          "poster_urls": [],
+          "douban_id": ""
+        },
+        {
+          "rank": 5,
+          "rank_delta": 8,
+          "title": "瞒天劫2",
+          "original_title": "चोर निकल के भागा २",
+          "year": 2026,
+          "tmdb_id": 1417487,
+          "media_type": "movie",
+          "rating": 4.4,
+          "genres": [
+            "动作",
+            "剧情"
+          ],
+          "countries": [],
+          "overview": "身陷绝境、四处逃亡的神偷妮哈被仇家抓住把柄，在胁迫之下执行一项不可能完成的游轮盗窃任务：偷走一顶王冠。",
+          "poster_path": "/op465a8wFHl6Q3NAKq8MFW8PV2g.jpg",
+          "backdrop_path": "/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
+          "poster_urls": [],
+          "douban_id": ""
+        },
+        {
+          "rank": 6,
+          "rank_delta": -4,
           "title": "人生来点甜",
           "original_title": "Give Me Some Sugah",
           "year": 2026,
           "tmdb_id": 1559982,
           "media_type": "movie",
-          "rating": 7.8,
+          "rating": 7.7,
           "genres": [
             "剧情"
           ],
@@ -48,109 +130,153 @@
           "douban_id": ""
         },
         {
-          "rank": 3,
-          "rank_delta": -1,
-          "title": "Dr. Seuss' The Grinch Musical",
-          "original_title": "Dr. Seuss' The Grinch",
-          "year": 2020,
-          "tmdb_id": 762951,
-          "media_type": "movie",
-          "rating": 5.1,
-          "genres": [
-            "家庭",
-            "音乐",
-            "电视电影"
-          ],
-          "countries": [],
-          "overview": "",
-          "poster_path": "/rHJlD4ElNBZmejPATAjkuLUooSB.jpg",
-          "backdrop_path": "/6ClzcSlJLYKsAK1MJ1EhgKvWd3O.jpg",
-          "poster_urls": [],
-          "douban_id": ""
-        },
-        {
-          "rank": 4,
-          "rank_delta": null,
-          "title": "致命婚外情：未成年情人杀夫案",
-          "original_title": "A Deadly Affair: The Pamela Smart Story",
-          "year": 2026,
-          "tmdb_id": 1831555,
-          "media_type": "movie",
-          "rating": 6.8,
-          "genres": [
-            "纪录"
-          ],
-          "countries": [],
-          "overview": "1991 年，格雷格·斯马特在新罕布什尔州他与妻子帕梅拉共同居住的家中中枪身亡。数月之内，帕梅拉和她十几岁的情人比利·弗林被指控谋杀了他。被称为\"美国最受憎恨的女人\"的帕梅拉，成了一场令举国屏息关注的审判的焦点人物。",
-          "poster_path": "/4m2ZAKU3FBRHVjsjnDhZPF9FSZv.jpg",
-          "backdrop_path": "/b8m1SMVRT6GgKwXfmPQ8i2Cm9xN.jpg",
-          "poster_urls": [],
-          "douban_id": ""
-        },
-        {
-          "rank": 5,
-          "rank_delta": null,
-          "title": "雷·古恩：黑暗星城",
-          "original_title": "Ray Gunn",
-          "year": 2026,
-          "tmdb_id": 940009,
-          "media_type": "movie",
-          "rating": 7.9,
-          "genres": [
-            "动画",
-            "科幻",
-            "犯罪"
-          ],
-          "countries": [],
-          "overview": "1939 年的平行未来世界，在地下乌托邦这座巨型城市，私家侦探雷蒙德·古恩被卷入一起牵涉外星人、谋杀和多媒体明星韦努斯·诺瓦的案件。",
-          "poster_path": "/ytFdjG6v1gytDfwIMPGcaDp5jJQ.jpg",
-          "backdrop_path": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
-          "poster_urls": [],
-          "douban_id": ""
-        },
-        {
-          "rank": 6,
-          "rank_delta": null,
-          "title": "又一个灾难级假期",
-          "original_title": "Another Disaster Holiday",
-          "year": 2026,
-          "tmdb_id": 1780021,
-          "media_type": "movie",
-          "rating": 7.6,
-          "genres": [
-            "喜剧"
-          ],
-          "countries": [],
-          "overview": "前妻的新欢深得孩子们的喜爱，倒霉老爸约瑟夫坐不住了。他以现任妻子的产前蜜月为完美掩护，一路搅局，硬是闯进了他们的假期。",
-          "poster_path": "/y0kQOCIydocmtlJTNns83zEKPjv.jpg",
-          "backdrop_path": "/z5zZDTUQxcB1f0aJDlfFbLPTiFI.jpg",
-          "poster_urls": [],
-          "douban_id": ""
-        },
-        {
           "rank": 7,
-          "rank_delta": -4,
-          "title": "重返心动圣诞",
-          "original_title": "In a Holidaze",
+          "rank_delta": null,
+          "title": "黑球",
+          "original_title": "La bola negra",
           "year": 2026,
-          "tmdb_id": 1588626,
+          "tmdb_id": 1422041,
           "media_type": "movie",
-          "rating": 6.1,
+          "rating": 7.8,
           "genres": [
-            "爱情",
-            "喜剧",
-            "奇幻"
+            "剧情",
+            "战争"
           ],
           "countries": [],
-          "overview": "梅被困在圣诞节时间循环中，不断重复与家人的假期。为了找到自己真正想要的未来，她必须鼓起勇气向暗恋多年的对象表白。",
-          "poster_path": "/tUlyr4AKewH4TCW9afjeYgJXpZl.jpg",
-          "backdrop_path": "/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
+          "overview": "灵感源自阿尔韦托·科内赫罗的戏剧《黑石》，以及费德里科·加西亚·洛尔迦未完成的戏剧《黑球》。1932年、1937年、2017年的西班牙，三个男人，三个时代。他们的命运与性、欲望、痛苦和传承紧密相连。",
+          "poster_path": "/lHKAegGSb6LAoS21Wtr9fSjWhQK.jpg",
+          "backdrop_path": "/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
           "poster_urls": [],
           "douban_id": ""
         },
         {
           "rank": 8,
-          "rank_delta": -4,
+          "rank_delta": null,
+          "title": "绿毛怪格林奇",
+          "original_title": "The Grinch",
+          "year": 2018,
+          "tmdb_id": 360920,
+          "media_type": "movie",
+          "rating": 6.9,
+          "genres": [
+            "动画",
+            "喜剧",
+            "家庭"
+          ],
+          "countries": [],
+          "overview": "《圣诞怪杰》根据“苏斯博士”（Dr. Seuss）的著名畅销童书改编，故事主角是一个绿色的怪物格林奇（Grinch），他非常非常痛恨圣诞节，因为他是一个孤儿。为了不让人们过圣诞，他把所有圣诞礼物都偷走了。最后还是一个纯真的小女孩融化了他冷漠",
+          "poster_path": "/b9rYVqq1yfI9rGArsEAGFEO5JtR.jpg",
+          "backdrop_path": "/5lWIYxYEqWi8j3ZloxXntw3ImBo.jpg",
+          "poster_urls": [],
+          "douban_id": ""
+        },
+        {
+          "rank": 9,
+          "rank_delta": null,
+          "title": "爆裂鼓手",
+          "original_title": "Whiplash",
+          "year": 2014,
+          "tmdb_id": 244786,
+          "media_type": "movie",
+          "rating": 8.4,
+          "genres": [
+            "剧情",
+            "音乐",
+            "惊悚"
+          ],
+          "countries": [],
+          "overview": "年轻的爵士鼓手安德鲁·奈曼就读于全国顶尖的音乐学院，师从令人畏惧的爵士乐导师特伦斯·弗莱彻，在成为顶尖爵士鼓手的道路上奋力挣扎。",
+          "poster_path": "/wOBIYg8cJUNumlBGyUk47Sw4olf.jpg",
+          "backdrop_path": "/fRGxZuo7jJUWQsVg9PREb98Aclp.jpg",
+          "poster_urls": [],
+          "douban_id": ""
+        },
+        {
+          "rank": 10,
+          "rank_delta": null,
+          "title": "真爱至上",
+          "original_title": "Love Actually",
+          "year": 2003,
+          "tmdb_id": 508,
+          "media_type": "movie",
+          "rating": 7.1,
+          "genres": [
+            "喜剧",
+            "爱情",
+            "剧情"
+          ],
+          "countries": [],
+          "overview": "这是一出10个爱情故事窜成的喜剧杂烩：失去母亲的小男孩终日郁郁寡欢，继父不知该如何安慰。当他得知继子喜欢上学校里最美的女孩，便热烈地鼓励儿子去追。小男孩为了赢得小女孩的关注，废寝忘食地练习架子鼓，只为了在圣诞节的晚会上能与她同台演出。勇敢的",
+          "poster_path": "/nB8wvhntaWFhIp9HSE1Oan7T858.jpg",
+          "backdrop_path": "/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
+          "poster_urls": [],
+          "douban_id": ""
+        },
+        {
+          "rank": 11,
+          "rank_delta": 3,
+          "title": "O.M：鼹鼠行动",
+          "original_title": "ஓ.ம்: ஆபரேஷன் மோல்",
+          "year": 2026,
+          "tmdb_id": 1384528,
+          "media_type": "movie",
+          "rating": 7.6,
+          "genres": [
+            "犯罪",
+            "动作",
+            "惊悚"
+          ],
+          "countries": [],
+          "overview": "在安得拉邦与泰米尔纳德邦交界的谢沙查拉姆森林，跨国红檀木走私集团长期猖獗。缉毒特别行动组负责人妮塔·雷迪警官（赛·帕拉维 饰）发起\"鼹鼠行动\"，招募卧底特工帕扎尼维尔（丹努什 饰）潜入走私网络。他化名提鲁库马拉恩，逐步取得走私头目\"西亚\"（",
+          "poster_path": "/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
+          "backdrop_path": "/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
+          "poster_urls": [],
+          "douban_id": ""
+        },
+        {
+          "rank": 12,
+          "rank_delta": null,
+          "title": "蜘蛛侠：平行宇宙",
+          "original_title": "Spider-Man: Into the Spider-Verse",
+          "year": 2018,
+          "tmdb_id": 324857,
+          "media_type": "movie",
+          "rating": 8.4,
+          "genres": [
+            "动画",
+            "动作",
+            "冒险"
+          ],
+          "countries": [],
+          "overview": "布鲁克林少年迈尔斯·莫拉莱斯加入蜘蛛侠的行列，开启一个全新的蜘蛛侠宇宙。在这里，拥有蜘蛛侠身份的并非只有一个人。改编自漫威漫画旗下角色蜘蛛侠及相关漫画。",
+          "poster_path": "/ylS5mFW7M6ReUjKhbEI4N4xB5fA.jpg",
+          "backdrop_path": "/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
+          "poster_urls": [],
+          "douban_id": ""
+        },
+        {
+          "rank": 13,
+          "rank_delta": null,
+          "title": "案发现场",
+          "original_title": "சீன்",
+          "year": 2026,
+          "tmdb_id": 1402181,
+          "media_type": "movie",
+          "rating": 7.8,
+          "genres": [
+            "喜剧",
+            "惊悚"
+          ],
+          "countries": [],
+          "overview": "一名性格古怪的警察原本准备辞职，却因接到新的任务，与一群个性迥异的队员共同展开调查，生活也因此发生意想不到的变化。",
+          "poster_path": "/n6dRhVn2c8Em5Eo1vrGdAwIFBoM.jpg",
+          "backdrop_path": "/uCWVDfnITA1vemQ3WlPAafg4F5n.jpg",
+          "poster_urls": [],
+          "douban_id": ""
+        },
+        {
+          "rank": 14,
+          "rank_delta": -6,
           "title": "童话继姐妹",
           "original_title": "Steps",
           "year": 2026,
@@ -170,28 +296,28 @@
           "douban_id": ""
         },
         {
-          "rank": 9,
-          "rank_delta": -3,
-          "title": "天才少女",
-          "original_title": "Gifted",
-          "year": 2017,
-          "tmdb_id": 400928,
+          "rank": 15,
+          "rank_delta": null,
+          "title": "Top Gun: Maverick",
+          "original_title": "Top Gun: Maverick",
+          "year": 2022,
+          "tmdb_id": 361743,
           "media_type": "movie",
-          "rating": 8.0,
+          "rating": 8.2,
           "genres": [
-            "剧情",
-            "喜剧"
+            "动作",
+            "剧情"
           ],
           "countries": [],
-          "overview": "《天才少女》是由马克·伟布导演及Tom Flynn编剧的一部2017年美国剧情片，由克里斯·埃文斯、麦肯娜·格瑞丝 、琳赛·邓肯、珍妮·斯蕾特和奥塔薇亚·史班森主演。剧情围绕着7岁的天才女孩陷于她的舅舅与外婆的监护权之争。",
-          "poster_path": "/ncwNRnd4OmOBMn3ura1olw0bDEI.jpg",
-          "backdrop_path": "/aH63TQfTFgAT8tYZs0CjDsqfMo2.jpg",
+          "overview": "海军顶尖飞行员皮特·“独行侠”·米切尔继续担任试飞员，拒绝晋升。在奉命训练一批顶尖毕业生执行特殊任务时，他遇到了已故战友“笨鹅”的儿子。面对过去的心结与未知的挑战，他必须带领队员完成一项生死任务。",
+          "poster_path": "/aHniPlfAQykMFhmbUzfn5qtorC7.jpg",
+          "backdrop_path": "/AaV1YIdWKnjAIAOe8UUKBFm327v.jpg",
           "poster_urls": [],
           "douban_id": ""
         },
         {
-          "rank": 10,
-          "rank_delta": -3,
+          "rank": 16,
+          "rank_delta": -6,
           "title": "守护星",
           "original_title": "Guarding Stars",
           "year": 2026,
@@ -210,118 +336,56 @@
           "douban_id": ""
         },
         {
-          "rank": 11,
-          "rank_delta": 0,
-          "title": "Proxies",
-          "original_title": "Proxies",
-          "year": 1921,
-          "tmdb_id": 623318,
-          "media_type": "movie",
-          "rating": 9.0,
-          "genres": [
-            "剧情",
-            "犯罪"
-          ],
-          "countries": [],
-          "overview": "",
-          "poster_path": "/eNcY1ooRQjX8xhNVRwJPlcFgwfr.jpg",
-          "backdrop_path": "/bMVyZyhqy3t87KBpfvSWROvBnA4.jpg",
-          "poster_urls": [],
-          "douban_id": ""
-        },
-        {
-          "rank": 12,
+          "rank": 17,
           "rank_delta": 1,
-          "title": "冻土追击",
-          "original_title": "Permafrost",
+          "title": "生日不快乐",
+          "original_title": "Felicidades",
           "year": 2026,
-          "tmdb_id": 1625106,
+          "tmdb_id": 1619544,
           "media_type": "movie",
-          "rating": 6.4,
+          "rating": 5.2,
           "genres": [
-            "动作",
             "喜剧"
           ],
           "countries": [],
-          "overview": "致命病毒落入恶徒之手，两位水火不容的警察必须齐心协力，阻止一场针对斯德哥尔摩诺贝尔奖颁奖典礼的袭击。",
-          "poster_path": "/mNZaZeP0CDPDPxrtfyuoAVzLltb.jpg",
-          "backdrop_path": "/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+          "overview": "一对夫妇面临婚姻危机，决定取消生日派对，谁料不速之客登门造访，其中还来了位灵媒，把众人的秘密通通摊在阳光下。",
+          "poster_path": "/rmUv8hfAhCdThEOWmkhqp8Iz8xb.jpg",
+          "backdrop_path": "/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
           "poster_urls": [],
           "douban_id": ""
         },
         {
-          "rank": 13,
+          "rank": 18,
           "rank_delta": null,
-          "title": "瞒天劫2",
-          "original_title": "Chor Nikal Ke Bhaga 2",
+          "title": "潜伏6：暗界",
+          "original_title": "Insidious: Out of the Further",
           "year": 2026,
-          "tmdb_id": 1417487,
+          "tmdb_id": 1291595,
           "media_type": "movie",
-          "rating": 4.4,
+          "rating": 7.6,
           "genres": [
-            "动作",
-            "剧情"
-          ],
-          "countries": [],
-          "overview": "身陷绝境、四处逃亡的神偷妮哈被仇家抓住把柄，在胁迫之下执行一项不可能完成的游轮盗窃任务：偷走一顶王冠。",
-          "poster_path": "/op465a8wFHl6Q3NAKq8MFW8PV2g.jpg",
-          "backdrop_path": "/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
-          "poster_urls": [],
-          "douban_id": ""
-        },
-        {
-          "rank": 14,
-          "rank_delta": null,
-          "title": "O.M：鼹鼠行动",
-          "original_title": "O.M Operation Mole",
-          "year": 2026,
-          "tmdb_id": 1384528,
-          "media_type": "movie",
-          "rating": 7.5,
-          "genres": [
-            "犯罪",
-            "动作",
+            "恐怖",
             "惊悚"
           ],
           "countries": [],
-          "overview": "在安得拉邦与泰米尔纳德邦交界的谢沙查拉姆森林，跨国红檀木走私集团长期猖獗。缉毒特别行动组负责人妮塔·雷迪警官（赛·帕拉维 饰）发起\"鼹鼠行动\"，招募卧底特工帕扎尼维尔（丹努什 饰）潜入走私网络。他化名提鲁库马拉恩，逐步取得走私头目\"西亚\"（",
-          "poster_path": "/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
-          "backdrop_path": "/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
+          "overview": "一位年轻母亲带着女儿住回儿时的家中，却发现自己能够进入亡魂徘徊的“阴深暗处”。当邪恶力量盯上她，她发现自己不仅能进入其中，还能将其中的存在带回现实世界。",
+          "poster_path": "/5hzLh3TS8XLZpNDlQ6fZGc2TPCn.jpg",
+          "backdrop_path": "/w2xDGa1252imRPgCbiY48AbkRBn.jpg",
           "poster_urls": [],
           "douban_id": ""
         },
         {
-          "rank": 15,
-          "rank_delta": 3,
-          "title": "正义打击：律政英雄尼卡姆",
-          "original_title": "Prahaar - The Nikam Story",
-          "year": 2026,
-          "tmdb_id": 1081010,
-          "media_type": "movie",
-          "rating": 8.9,
-          "genres": [
-            "犯罪",
-            "剧情"
-          ],
-          "countries": [],
-          "overview": "公诉人乌杰瓦尔·尼卡姆接手了印度历史上最受关注的刑事案件之一——26/11 孟买恐怖袭击案后，他主导对阿杰马勒·卡萨布的起诉。在追查真相、寻求正义的过程中，尼卡姆必须承受这起案件带来的巨大个人与职业压力，而它也将定义他的一生。",
-          "poster_path": "/wTrBTNfHHmpPwiB9rpn0tGbSW1m.jpg",
-          "backdrop_path": "/tLhBTwfpQyQTGjR0UqWK6nLsp3k.jpg",
-          "poster_urls": [],
-          "douban_id": ""
-        },
-        {
-          "rank": 16,
-          "rank_delta": null,
+          "rank": 19,
+          "rank_delta": -3,
           "title": "功夫",
-          "original_title": "Kungfu (International Cut)",
+          "original_title": "功夫",
           "year": 2026,
           "tmdb_id": 1272405,
           "media_type": "movie",
           "rating": 6.8,
           "genres": [
             "动作",
-            "剧情",
+            "喜剧",
             "奇幻"
           ],
           "countries": [],
@@ -332,80 +396,23 @@
           "douban_id": ""
         },
         {
-          "rank": 17,
-          "rank_delta": 2,
-          "title": "John Doe",
-          "original_title": "John Doe",
-          "year": 0,
-          "tmdb_id": 1683034,
-          "media_type": "movie",
-          "rating": 0.0,
-          "genres": [
-            "动作",
-            "惊悚"
-          ],
-          "countries": [],
-          "overview": "",
-          "poster_path": "",
-          "backdrop_path": "",
-          "poster_urls": [],
-          "douban_id": ""
-        },
-        {
-          "rank": 18,
-          "rank_delta": null,
-          "title": "生日不快乐",
-          "original_title": "Crappy Birthday To You",
-          "year": 2026,
-          "tmdb_id": 1619544,
-          "media_type": "movie",
-          "rating": 5.2,
-          "genres": [
-            "喜剧"
-          ],
-          "countries": [],
-          "overview": "婚姻陷入危机，生日派对告吹，这对夫妻又迎来了包括灵媒在内的几位不速之客，而这个灵媒迫使所有人的秘密公之于众。",
-          "poster_path": "/rmUv8hfAhCdThEOWmkhqp8Iz8xb.jpg",
-          "backdrop_path": "/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
-          "poster_urls": [],
-          "douban_id": ""
-        },
-        {
-          "rank": 19,
-          "rank_delta": null,
-          "title": "उड़ता तीर",
-          "original_title": "Udta Teer",
-          "year": 2026,
-          "tmdb_id": 1375156,
-          "media_type": "movie",
-          "rating": 5.9,
-          "genres": [
-            "喜剧",
-            "动作"
-          ],
-          "countries": [],
-          "overview": "一名失忆的巴基斯坦间谍醒来后，坚信自己是一名爱国的印度反恐军官。",
-          "poster_path": "/tvICKypVlW7Iio4KVs7NousbSKi.jpg",
-          "backdrop_path": "/kh8Fh3Dj77L3O0LHZeBrisH8jKv.jpg",
-          "poster_urls": [],
-          "douban_id": ""
-        },
-        {
           "rank": 20,
           "rank_delta": null,
-          "title": "The Champ of Champs",
-          "original_title": "The Champs",
-          "year": 2019,
-          "tmdb_id": 1385823,
+          "title": "怪物史瑞克",
+          "original_title": "Shrek",
+          "year": 2001,
+          "tmdb_id": 808,
           "media_type": "movie",
-          "rating": 0.0,
+          "rating": 7.8,
           "genres": [
-            "纪录"
+            "动画",
+            "喜剧",
+            "奇幻"
           ],
           "countries": [],
-          "overview": "",
-          "poster_path": "",
-          "backdrop_path": "",
+          "overview": "从前，在一片遥远的沼泽里，住着一个脾气暴躁的怪物史莱克（迈克·迈尔斯 配音）。他珍贵的独居生活，突然被一群恼人的童话人物入侵而彻底打乱。[梦工厂]",
+          "poster_path": "/40bL9rf34UsinhmlyuiG7OjqPO6.jpg",
+          "backdrop_path": "/2Biv1mSzaaxWOqvcnDZn4GcYEAb.jpg",
           "poster_urls": [],
           "douban_id": ""
         }
@@ -462,7 +469,28 @@
         },
         {
           "rank": 3,
-          "rank_delta": 0,
+          "rank_delta": null,
+          "title": "克里夫·布斯的惊险再冒险",
+          "original_title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+          "year": 2026,
+          "tmdb_id": 1457866,
+          "media_type": "movie",
+          "rating": 7.5,
+          "genres": [
+            "惊悚",
+            "喜剧",
+            "剧情"
+          ],
+          "countries": [],
+          "overview": "1977年的洛杉矶，昔日特技演员克里夫·布斯转行成为好莱坞掮客，专门替圈内名流解决棘手麻烦。一通来自经纪人的电话，将他卷入电视明星、昔日球星与神秘黑帮交织的犯罪风波。",
+          "poster_path": "/9dKbvjMiNHVBCARsyk2r5JEmqCy.jpg",
+          "backdrop_path": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+          "poster_urls": [],
+          "douban_id": ""
+        },
+        {
+          "rank": 4,
+          "rank_delta": -1,
           "title": "雷·古恩：黑暗星城",
           "original_title": "Ray Gunn",
           "year": 2026,
@@ -475,15 +503,15 @@
             "犯罪"
           ],
           "countries": [],
-          "overview": "1939 年的平行未来世界，在地下乌托邦这座巨型城市，私家侦探雷蒙德·古恩被卷入一起牵涉外星人、谋杀和多媒体明星韦努斯·诺瓦的案件。",
+          "overview": "在充满复古未来风格的大都会里，私家侦探雷·古恩被卷入一桩案件，牵涉到外星人、谋杀，以及全方位明星维纳斯·诺娃。",
           "poster_path": "/ytFdjG6v1gytDfwIMPGcaDp5jJQ.jpg",
           "backdrop_path": "/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
           "poster_urls": [],
           "douban_id": ""
         },
         {
-          "rank": 4,
-          "rank_delta": 0,
+          "rank": 5,
+          "rank_delta": -1,
           "title": "蜘蛛侠：崭新之日",
           "original_title": "Spider-Man: Brand New Day",
           "year": 2026,
@@ -503,29 +531,8 @@
           "douban_id": ""
         },
         {
-          "rank": 5,
-          "rank_delta": 1,
-          "title": "戴帽子的猫",
-          "original_title": "The Cat in the Hat",
-          "year": 2026,
-          "tmdb_id": 1117898,
-          "media_type": "movie",
-          "rating": 6.9,
-          "genres": [
-            "动画",
-            "奇幻",
-            "冒险"
-          ],
-          "countries": [],
-          "overview": "改编自苏斯博士创作的同名儿童绘本。一只古灵精怪的猫接到最艰巨的任务：帮助一对因搬家而闷闷不乐的兄妹加比和塞巴斯蒂安重拾快乐。这场充满魔法与恶作剧的冒险，也可能成为他证明自己的最后机会，否则就将失去魔法帽。",
-          "poster_path": "/6qBLbcj7kM2pkrkGHAOwcleVVqy.jpg",
-          "backdrop_path": "/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
-          "poster_urls": [],
-          "douban_id": ""
-        },
-        {
           "rank": 6,
-          "rank_delta": 2,
+          "rank_delta": 0,
           "title": "奥德赛",
           "original_title": "The Odyssey",
           "year": 2026,
@@ -547,6 +554,27 @@
         {
           "rank": 7,
           "rank_delta": -2,
+          "title": "戴帽子的猫",
+          "original_title": "The Cat in the Hat",
+          "year": 2026,
+          "tmdb_id": 1117898,
+          "media_type": "movie",
+          "rating": 6.9,
+          "genres": [
+            "动画",
+            "奇幻",
+            "冒险"
+          ],
+          "countries": [],
+          "overview": "改编自苏斯博士创作的同名儿童绘本。一只古灵精怪的猫接到最艰巨的任务：帮助一对因搬家而闷闷不乐的兄妹加比和塞巴斯蒂安重拾快乐。这场充满魔法与恶作剧的冒险，也可能成为他证明自己的最后机会，否则就将失去魔法帽。",
+          "poster_path": "/6qBLbcj7kM2pkrkGHAOwcleVVqy.jpg",
+          "backdrop_path": "/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
+          "poster_urls": [],
+          "douban_id": ""
+        },
+        {
+          "rank": 8,
+          "rank_delta": -1,
           "title": "我演洛奇",
           "original_title": "I Play Rocky",
           "year": 2026,
@@ -559,20 +587,40 @@
           ],
           "countries": [],
           "overview": "根据西尔维斯特·史泰龙真实经历改编。一位名不见经传的演员西尔维斯特·史泰龙坚信，自己不仅要编写《洛奇》的剧本，更要亲自出演洛奇·巴尔博亚。面对重重阻挠，他押上一切，坚持争取主角机会。",
-          "poster_path": "/eJ8jflQBJsThPkrgOfIgenMKlkf.jpg",
+          "poster_path": "/2gI230xmcsTaVWnvLAnwWhgUItq.jpg",
           "backdrop_path": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
           "poster_urls": [],
           "douban_id": ""
         },
         {
-          "rank": 8,
-          "rank_delta": 3,
+          "rank": 9,
+          "rank_delta": 1,
+          "title": "夜店小子",
+          "original_title": "Club Kid",
+          "year": 2026,
+          "tmdb_id": 1585239,
+          "media_type": "movie",
+          "rating": 7.9,
+          "genres": [
+            "剧情",
+            "喜剧"
+          ],
+          "countries": [],
+          "overview": "一个事业失败的派对发起人被迫照顾一个他此前根本不知道自己有的儿子，人生面临大转折。",
+          "poster_path": "/qqyBaNdquQ7dZAngX50uYBtTElG.jpg",
+          "backdrop_path": "/4gOsPyhL50VaSpmHXffquJsbYQB.jpg",
+          "poster_urls": [],
+          "douban_id": ""
+        },
+        {
+          "rank": 10,
+          "rank_delta": -2,
           "title": "罗摩衍那：传奇崛起",
           "original_title": "रामायणम्",
           "year": 2026,
           "tmdb_id": 656908,
           "media_type": "movie",
-          "rating": 7.3,
+          "rating": 7.4,
           "genres": [
             "动作",
             "冒险",
@@ -586,8 +634,29 @@
           "douban_id": ""
         },
         {
-          "rank": 9,
+          "rank": 11,
           "rank_delta": 0,
+          "title": "En nombre de otro",
+          "original_title": "En nombre de otro",
+          "year": 2026,
+          "tmdb_id": 1623160,
+          "media_type": "movie",
+          "rating": 7.8,
+          "genres": [
+            "悬疑",
+            "惊悚",
+            "犯罪"
+          ],
+          "countries": [],
+          "overview": "一名男子走进警局自首，却很快揭露一场更大的阴谋，将众人卷入一场与离奇谋杀案有关的诡谲游戏。",
+          "poster_path": "/n4dQX2kYjni6UUHVcgHBJzaGiux.jpg",
+          "backdrop_path": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+          "poster_urls": [],
+          "douban_id": ""
+        },
+        {
+          "rank": 12,
+          "rank_delta": -3,
           "title": "纸老虎",
           "original_title": "Paper Tiger",
           "year": 2026,
@@ -603,68 +672,6 @@
           "overview": "1986年的纽约皇后区，两兄弟联手参与一桩与俄罗斯黑手党有关的灰色交易。原本看似美好的致富契机逐渐演变成噩梦，家庭、尊严与兄弟情谊均面临严峻考验。",
           "poster_path": "/t13FqN83IPYGfMAxaRuDt0YiGfn.jpg",
           "backdrop_path": "/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
-          "poster_urls": [],
-          "douban_id": ""
-        },
-        {
-          "rank": 10,
-          "rank_delta": null,
-          "title": "夜店小子",
-          "original_title": "Club Kid",
-          "year": 2026,
-          "tmdb_id": 1585239,
-          "media_type": "movie",
-          "rating": 8.0,
-          "genres": [
-            "剧情",
-            "喜剧"
-          ],
-          "countries": [],
-          "overview": "一个事业失败的派对发起人被迫照顾一个他此前根本不知道自己有的儿子，人生面临大转折。",
-          "poster_path": "/wmUzlsNNWOCwdkDtZz64DMy5gz8.jpg",
-          "backdrop_path": "/4gOsPyhL50VaSpmHXffquJsbYQB.jpg",
-          "poster_urls": [],
-          "douban_id": ""
-        },
-        {
-          "rank": 11,
-          "rank_delta": -4,
-          "title": "以他人之名",
-          "original_title": "En nombre de otro",
-          "year": 2026,
-          "tmdb_id": 1623160,
-          "media_type": "movie",
-          "rating": 7.9,
-          "genres": [
-            "悬疑",
-            "惊悚",
-            "犯罪"
-          ],
-          "countries": [],
-          "overview": "一名男子走进警局自首，却很快揭露一场更大的阴谋，将众人卷入一场与离奇谋杀案有关的诡谲游戏。",
-          "poster_path": "/otf6KSuCRVil4ZkQfNuMd0gYnNF.jpg",
-          "backdrop_path": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
-          "poster_urls": [],
-          "douban_id": ""
-        },
-        {
-          "rank": 12,
-          "rank_delta": 6,
-          "title": "生化危机：爆发夜",
-          "original_title": "Resident Evil",
-          "year": 2026,
-          "tmdb_id": 1423191,
-          "media_type": "movie",
-          "rating": 7.5,
-          "genres": [
-            "恐怖",
-            "科幻",
-            "冒险"
-          ],
-          "countries": [],
-          "overview": "奉命奔赴浣熊市的医疗速递员布莱恩，意外深陷全城失控的病毒浩劫。浣熊市彻底沦陷，异变怪物横行肆虐、嗜血猎捕，身陷末日绝境的他，能否在这场惊魂噩梦中突围求生，搏出一线生机？",
-          "poster_path": "/qMvRqzzDVfQpLi5ZoKwttTQdaJe.jpg",
-          "backdrop_path": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
           "poster_urls": [],
           "douban_id": ""
         },
@@ -691,45 +698,7 @@
         },
         {
           "rank": 14,
-          "rank_delta": 1,
-          "title": "纽约最后的扒手",
-          "original_title": "The Only Living Pickpocket in New York",
-          "year": 2026,
-          "tmdb_id": 1458099,
-          "media_type": "movie",
-          "rating": 7.1,
-          "genres": [
-            "剧情",
-            "惊悚",
-            "犯罪"
-          ],
-          "countries": [],
-          "overview": "哈里·莱曼是一名日渐式微的老派扒手，在科技迅速改变的纽约，他靠行窃勉强维持生计，同时照顾残疾的妻子。一次意外中，他偷走了一件价值不菲的USB设备，并将其转卖给销赃者，由此招惹上一个睚眦必报的犯罪家族，不得不争分夺秒地追回赃物。",
-          "poster_path": "/fRTSvJcrAOiGofHT7TQLJhvijHw.jpg",
-          "backdrop_path": "/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
-          "poster_urls": [],
-          "douban_id": ""
-        },
-        {
-          "rank": 15,
-          "rank_delta": -5,
-          "title": "复仇者联盟5：全球首映礼",
-          "original_title": "Avengers: Doomsday World Premiere",
-          "year": 2026,
-          "tmdb_id": 1870711,
-          "media_type": "movie",
-          "rating": 6.4,
-          "genres": [],
-          "countries": [],
-          "overview": "英雄们齐聚洛杉矶，参加漫威电影《复仇者联盟5》全球首映礼。活动汇集电影主演及特邀嘉宾，通过红毯亮相、现场采访与特别环节，共同庆祝这场漫威电影盛事。",
-          "poster_path": "/d0myMlwmmGuaskGxeSYi16r1SDs.jpg",
-          "backdrop_path": "/yFTlywWh3qYy3HiFajlKfUUJUWw.jpg",
-          "poster_urls": [],
-          "douban_id": ""
-        },
-        {
-          "rank": 16,
-          "rank_delta": -2,
+          "rank_delta": 2,
           "title": "荒野丛林",
           "original_title": "Wildwood",
           "year": 2026,
@@ -749,8 +718,88 @@
           "douban_id": ""
         },
         {
+          "rank": 15,
+          "rank_delta": -3,
+          "title": "生化危机：爆发夜",
+          "original_title": "Resident Evil",
+          "year": 2026,
+          "tmdb_id": 1423191,
+          "media_type": "movie",
+          "rating": 7.5,
+          "genres": [
+            "恐怖",
+            "科幻",
+            "冒险"
+          ],
+          "countries": [],
+          "overview": "奉命奔赴浣熊市的医疗速递员布莱恩，意外深陷全城失控的病毒浩劫。浣熊市彻底沦陷，异变怪物横行肆虐、嗜血猎捕，身陷末日绝境的他，能否在这场惊魂噩梦中突围求生，搏出一线生机？",
+          "poster_path": "/qMvRqzzDVfQpLi5ZoKwttTQdaJe.jpg",
+          "backdrop_path": "/3icyRAqgakNcQn6aDVz9libFmBA.jpg",
+          "poster_urls": [],
+          "douban_id": ""
+        },
+        {
+          "rank": 16,
+          "rank_delta": -1,
+          "title": "复仇者联盟5：全球首映礼",
+          "original_title": "Avengers: Doomsday World Premiere",
+          "year": 2026,
+          "tmdb_id": 1870711,
+          "media_type": "movie",
+          "rating": 6.3,
+          "genres": [],
+          "countries": [],
+          "overview": "英雄们齐聚洛杉矶，参加漫威电影《复仇者联盟5》全球首映礼。活动汇集电影主演及特邀嘉宾，通过红毯亮相、现场采访与特别环节，共同庆祝这场漫威电影盛事。",
+          "poster_path": "/d0myMlwmmGuaskGxeSYi16r1SDs.jpg",
+          "backdrop_path": "/yFTlywWh3qYy3HiFajlKfUUJUWw.jpg",
+          "poster_urls": [],
+          "douban_id": ""
+        },
+        {
           "rank": 17,
-          "rank_delta": -5,
+          "rank_delta": 8,
+          "title": "愤怒的小鸟3",
+          "original_title": "The Angry Birds Movie 3",
+          "year": 2026,
+          "tmdb_id": 1300926,
+          "media_type": "movie",
+          "rating": 6.4,
+          "genres": [
+            "冒险",
+            "动画",
+            "喜剧"
+          ],
+          "countries": [],
+          "overview": "愤怒的小鸟胖红与炫舞银已组建家庭，育有三个性格各异的孩子。面对威胁鸟岛的新危机，胖红必须在应对父亲职责的同时，与飞镖黄、炸弹黑等好友并肩作战，守护家人并拯救世界。",
+          "poster_path": "/8arjWHYY8BcHEZ3qO7Jk35pRGT1.jpg",
+          "backdrop_path": "/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+          "poster_urls": [],
+          "douban_id": ""
+        },
+        {
+          "rank": 18,
+          "rank_delta": 2,
+          "title": "勇敢者游戏3：失控世界",
+          "original_title": "Jumanji: Open World",
+          "year": 2026,
+          "tmdb_id": 1260649,
+          "media_type": "movie",
+          "rating": 7.6,
+          "genres": [
+            "冒险",
+            "喜剧",
+            "奇幻"
+          ],
+          "countries": [],
+          "overview": "游戏程序崩盘破次元入侵，经典角色闯入现实，结果因卡在“试玩模式”疯狂出bug。大型野兽加各路NPC组团进城 “撒野团建”，都市秒变真人冒险副本！为拯救虚实两个世界的命运，斯宾塞率领小队重返游戏，这一次，他们将直面前所未有的致命危机。",
+          "poster_path": "/50vd3yjoLEr9bI7ATAgdNzLD8sa.jpg",
+          "backdrop_path": "/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+          "poster_urls": [],
+          "douban_id": ""
+        },
+        {
+          "rank": 19,
+          "rank_delta": -2,
           "title": "超级倒霉日",
           "original_title": "Bad Day",
           "year": 2026,
@@ -768,69 +817,28 @@
           "douban_id": ""
         },
         {
-          "rank": 18,
-          "rank_delta": 4,
-          "title": "寒夜怪谈",
-          "original_title": "Ebenezer",
+          "rank": 20,
+          "rank_delta": null,
+          "title": "国王",
+          "original_title": "किंग",
           "year": 2026,
-          "tmdb_id": 1567605,
+          "tmdb_id": 1145110,
           "media_type": "movie",
-          "rating": 7.5,
-          "genres": [
-            "奇幻",
-            "喜剧"
-          ],
-          "countries": [],
-          "overview": "一位年迈的吝啬商人遭遇故友亡灵及圣诞过去、现在与未来的幽灵造访，被迫直面自己的过往，并踏上一段寻求幸福与救赎的超自然旅程。改编自查尔斯·狄更斯小说《圣诞颂歌》。",
-          "poster_path": "/gphvlHoe0lAmVVK0lpyhlnFTZl4.jpg",
-          "backdrop_path": "/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-          "poster_urls": [],
-          "douban_id": ""
-        },
-        {
-          "rank": 19,
-          "rank_delta": 2,
-          "title": "瞒天劫2",
-          "original_title": "चोर निकल के भागा २",
-          "year": 2026,
-          "tmdb_id": 1417487,
-          "media_type": "movie",
-          "rating": 4.4,
+          "rating": 5.0,
           "genres": [
             "动作",
-            "剧情"
+            "惊悚"
           ],
           "countries": [],
-          "overview": "身陷绝境、四处逃亡的神偷妮哈被仇家抓住把柄，在胁迫之下执行一项不可能完成的游轮盗窃任务：偷走一顶王冠。",
-          "poster_path": "/op465a8wFHl6Q3NAKq8MFW8PV2g.jpg",
-          "backdrop_path": "/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
-          "poster_urls": [],
-          "douban_id": ""
-        },
-        {
-          "rank": 20,
-          "rank_delta": -3,
-          "title": "勇敢者游戏3：失控世界",
-          "original_title": "Jumanji: Open World",
-          "year": 2026,
-          "tmdb_id": 1260649,
-          "media_type": "movie",
-          "rating": 7.9,
-          "genres": [
-            "冒险",
-            "喜剧",
-            "奇幻"
-          ],
-          "countries": [],
-          "overview": "游戏程序崩盘破次元入侵，经典角色闯入现实，结果因卡在“试玩模式”疯狂出bug。大型野兽加各路NPC组团进城 “撒野团建”，都市秒变真人冒险副本！为拯救虚实两个世界的命运，斯宾塞率领小队重返游戏，这一次，他们将直面前所未有的致命危机。",
-          "poster_path": "/50vd3yjoLEr9bI7ATAgdNzLD8sa.jpg",
-          "backdrop_path": "/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+          "overview": "导师和弟子踏上了危险的旅程，在压倒性的困难和无情的环境中，将他们的生存技能推到了极限。",
+          "poster_path": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+          "backdrop_path": "/tInyP783MTHruydmJMSo7mfag1U.jpg",
           "poster_urls": [],
           "douban_id": ""
         },
         {
           "rank": 21,
-          "rank_delta": null,
+          "rank_delta": 0,
           "title": "痴迷",
           "original_title": "Obsession",
           "year": 2026,
@@ -850,81 +858,82 @@
         },
         {
           "rank": 22,
-          "rank_delta": -2,
-          "title": "人生来点甜",
-          "original_title": "Give Me Some Sugah",
+          "rank_delta": null,
+          "title": "狼人",
+          "original_title": "Werwulf",
           "year": 2026,
-          "tmdb_id": 1559982,
+          "tmdb_id": 1421903,
           "media_type": "movie",
-          "rating": 7.7,
+          "rating": 7.8,
           "genres": [
-            "剧情"
+            "恐怖"
           ],
           "countries": [],
-          "overview": "改编自莱诺雷·林赛的真实故事。一名来自芝加哥的女子放手一搏，开设了自己梦想中的烘焙店，而一次命中注定的邂逅让她的勇敢尝试获得了回报。",
-          "poster_path": "/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
-          "backdrop_path": "/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+          "overview": "1305年的英格兰，一名哑巴农民每逢月圆便会诅咒般地变成嗜血狼人。当国王派遣猎狼队清剿狼群，他被迫加入队伍，在竭力隐藏秘密的同时，挣扎于拯救家人与自身灵魂的命运之间。",
+          "poster_path": "/2rnCOUzwymilUMstsBOPsGCL1rR.jpg",
+          "backdrop_path": "/jmW9NkzbpI9vhyxJU2x644Nj7VU.jpg",
           "poster_urls": [],
           "douban_id": ""
         },
         {
           "rank": 23,
-          "rank_delta": -7,
-          "title": "饥饿游戏：收获日出",
-          "original_title": "The Hunger Games: Sunrise on the Reaping",
+          "rank_delta": -9,
+          "title": "纽约最后的扒手",
+          "original_title": "The Only Living Pickpocket in New York",
           "year": 2026,
-          "tmdb_id": 1300968,
+          "tmdb_id": 1458099,
           "media_type": "movie",
-          "rating": 7.6,
+          "rating": 7.1,
           "genres": [
-            "科幻",
-            "动作",
-            "冒险"
+            "剧情",
+            "惊悚",
+            "犯罪"
           ],
           "countries": [],
-          "overview": "故事设定在《饥饿游戏》事件发生前24年。第十二区少年海姆伊奇·阿伯纳西入选第50届饥饿游戏，亦称第二次四分区叛乱纪念赛。在这场参赛人数翻倍的残酷竞赛中，他与其他贡品结盟，试图挑战斯诺总统对国会区的统治。改编自苏珊·柯林斯的同名小说。",
-          "poster_path": "/r47dh8cGfgJ7yCq07oBY7bS1sKs.jpg",
-          "backdrop_path": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+          "overview": "哈里·莱曼是一名日渐式微的老派扒手，在科技迅速改变的纽约，他靠行窃勉强维持生计，同时照顾残疾的妻子。一次意外中，他偷走了一件价值不菲的USB设备，并将其转卖给销赃者，由此招惹上一个睚眦必报的犯罪家族，不得不争分夺秒地追回赃物。",
+          "poster_path": "/fRTSvJcrAOiGofHT7TQLJhvijHw.jpg",
+          "backdrop_path": "/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
           "poster_urls": [],
           "douban_id": ""
         },
         {
           "rank": 24,
-          "rank_delta": null,
-          "title": "一切如你所见",
-          "original_title": "You Can See Everything",
+          "rank_delta": -5,
+          "title": "瞒天劫2",
+          "original_title": "चोर निकल के भागा २",
           "year": 2026,
-          "tmdb_id": 1765072,
+          "tmdb_id": 1417487,
           "media_type": "movie",
-          "rating": 8.3,
+          "rating": 4.4,
           "genres": [
-            "纪录"
+            "动作",
+            "剧情"
           ],
           "countries": [],
-          "overview": "在被判入狱前的34天，臭名昭著的硅谷创始人伊丽莎白·霍姆斯邀请了一支持怀疑态度的摄制组记录她的一举一动。起初这是一部关于神秘罪犯的私密肖像，却演变成一场持续3年、坠入深渊的迷幻之旅。",
-          "poster_path": "/rqYy3OvpmJL7ENAld0QCZJmhmPY.jpg",
-          "backdrop_path": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+          "overview": "身陷绝境、四处逃亡的神偷妮哈被仇家抓住把柄，在胁迫之下执行一项不可能完成的游轮盗窃任务：偷走一顶王冠。",
+          "poster_path": "/op465a8wFHl6Q3NAKq8MFW8PV2g.jpg",
+          "backdrop_path": "/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
           "poster_urls": [],
           "douban_id": ""
         },
         {
           "rank": 25,
           "rank_delta": null,
-          "title": "愤怒的小鸟3",
-          "original_title": "The Angry Birds Movie 3",
+          "title": "护肝人",
+          "original_title": "Runner",
           "year": 2026,
-          "tmdb_id": 1300926,
+          "tmdb_id": 1377237,
           "media_type": "movie",
-          "rating": 6.4,
+          "rating": 8.1,
           "genres": [
-            "冒险",
-            "动画",
-            "喜剧"
+            "动作",
+            "喜剧",
+            "惊悚"
           ],
           "countries": [],
-          "overview": "愤怒的小鸟胖红与炫舞银已组建家庭，育有三个性格各异的孩子。面对威胁鸟岛的新危机，胖红必须在应对父亲职责的同时，与飞镖黄、炸弹黑等好友并肩作战，守护家人并拯救世界。",
-          "poster_path": "/8arjWHYY8BcHEZ3qO7Jk35pRGT1.jpg",
-          "backdrop_path": "/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+          "overview": "高端特种押运员汉克·马龙必须在三小时内，将一颗肝脏从洛杉矶国际机场运往圣巴巴拉的一家医院，用于一台紧急移植手术。受赠者是一名濒危的七岁女孩，她拥有全球极为罕见的血型。偏偏南加州最危险犯罪集团的头目，也急需这颗器官。",
+          "poster_path": "/bou3s9jCvcZ1iGPiYilD7C0LdLo.jpg",
+          "backdrop_path": "/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg",
           "poster_urls": [],
           "douban_id": ""
         }
@@ -939,7 +948,7 @@
       "items": [
         {
           "rank": 1,
-          "rank_delta": 1,
+          "rank_delta": 0,
           "title": "功夫",
           "original_title": "功夫",
           "year": 2026,
@@ -964,7 +973,7 @@
         },
         {
           "rank": 2,
-          "rank_delta": -1,
+          "rank_delta": 0,
           "title": "去你的岛",
           "original_title": "去你的岛",
           "year": 2026,
@@ -1012,7 +1021,7 @@
         },
         {
           "rank": 4,
-          "rank_delta": null,
+          "rank_delta": 0,
           "title": "心迷宫之三重罪",
           "original_title": "心迷宫之三重罪",
           "year": 2026,
@@ -1036,7 +1045,7 @@
         },
         {
           "rank": 5,
-          "rank_delta": -1,
+          "rank_delta": 0,
           "title": "欢迎来龙餐馆",
           "original_title": "欢迎来龙餐馆",
           "year": 2026,
@@ -1085,7 +1094,7 @@
         },
         {
           "rank": 7,
-          "rank_delta": -2,
+          "rank_delta": 0,
           "title": "金哲",
           "original_title": "金哲",
           "year": 2026,
@@ -1110,7 +1119,7 @@
         },
         {
           "rank": 8,
-          "rank_delta": -1,
+          "rank_delta": 0,
           "title": "空枪",
           "original_title": "空枪",
           "year": 2026,
@@ -1135,7 +1144,7 @@
         },
         {
           "rank": 9,
-          "rank_delta": -1,
+          "rank_delta": 0,
           "title": "杯雪·一战成名",
           "original_title": "杯雪·一战成名",
           "year": 2026,
@@ -1160,7 +1169,7 @@
         },
         {
           "rank": 10,
-          "rank_delta": -1,
+          "rank_delta": 0,
           "title": "一个部门的诞生",
           "original_title": "一個部門的誕生",
           "year": 2026,
@@ -1186,7 +1195,7 @@
         },
         {
           "rank": 11,
-          "rank_delta": 1,
+          "rank_delta": 0,
           "title": "燃烧吧！爸爸",
           "original_title": "燃烧吧！爸爸",
           "year": 2026,
@@ -1210,7 +1219,7 @@
         },
         {
           "rank": 12,
-          "rank_delta": -1,
+          "rank_delta": 0,
           "title": "给阿嬷的情书",
           "original_title": "给阿嬷的情书",
           "year": 2026,
@@ -1234,7 +1243,7 @@
         },
         {
           "rank": 13,
-          "rank_delta": -3,
+          "rank_delta": 0,
           "title": "敦煌英雄",
           "original_title": "敦煌英雄",
           "year": 2026,
@@ -1258,7 +1267,7 @@
         },
         {
           "rank": 14,
-          "rank_delta": -1,
+          "rank_delta": 0,
           "title": "夜王",
           "original_title": "夜王",
           "year": 2026,
@@ -1273,8 +1282,8 @@
             "中国大陆",
             "中国香港"
           ],
-          "overview": "2012年，昔日风光一时的东日夜总会被收购，在尖东打滚数十年的大经理欢哥（黄子华 饰）面临时代转变的挑战。公司新任CEO竟是欢哥狠辣的前妻V姐（郑秀文 饰），强迫欢哥及众女公关转型，业绩渐有起色。怎料背后原来是大财团的操控游戏，东日随时关灯",
-          "poster_path": "/mYGhDzTRB8n45En5BQZVXcvE2p.jpg",
+          "overview": "2012年，尖东老牌夜总会“东日”遭收购，资深经理欢哥被迫接受新任CEO、昔日前妻V姐的领导。面对行业转型与大财团的暗中操控，两人放下旧怨，联手带领团队守住夜总会。",
+          "poster_path": "/516gY3oxUrfZzJqc7AIi7Yf1vgG.jpg",
           "backdrop_path": "/i9ptnJUIQkMqAe2XBDiFYDYEHn7.jpg",
           "poster_urls": [
             "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2929673775.jpg"
@@ -1283,30 +1292,7 @@
         },
         {
           "rank": 15,
-          "rank_delta": 0,
-          "title": "抓特务",
-          "original_title": "抓特务",
-          "year": 2026,
-          "tmdb_id": 1305672,
-          "media_type": "movie",
-          "rating": 7.1,
-          "genres": [
-            "剧情"
-          ],
-          "countries": [
-            "中国大陆"
-          ],
-          "overview": "中华人民共和国成立初期，派出所所长肖大力（雷佳音 饰）初见冯静波（胡歌 饰）便对其身份心生疑虑，他为了查清真相，举家迁入冯静波居住的院落。肖大力站在政治和道德的制高点上，试图揪出冯静波的特务身份，却始终未能亲自揭开真相；而冯静波站在学识和智",
-          "poster_path": "/ozQe6oNmGHvwk2zdCQilMikUTBZ.jpg",
-          "backdrop_path": "/8Jjl0CUOt2T6Wf2hYcii4pd0SDR.jpg",
-          "poster_urls": [
-            "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2933198755.jpg"
-          ],
-          "douban_id": "36812879"
-        },
-        {
-          "rank": 16,
-          "rank_delta": -2,
+          "rank_delta": 1,
           "title": "特立独行",
           "original_title": "特立独行",
           "year": 2026,
@@ -1329,8 +1315,31 @@
           "douban_id": "36953973"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "rank_delta": -1,
+          "title": "抓特务",
+          "original_title": "抓特务",
+          "year": 2026,
+          "tmdb_id": 1305672,
+          "media_type": "movie",
+          "rating": 7.1,
+          "genres": [
+            "剧情"
+          ],
+          "countries": [
+            "中国大陆"
+          ],
+          "overview": "中华人民共和国成立初期，派出所所长肖大力（雷佳音 饰）初见冯静波（胡歌 饰）便对其身份心生疑虑，他为了查清真相，举家迁入冯静波居住的院落。肖大力站在政治和道德的制高点上，试图揪出冯静波的特务身份，却始终未能亲自揭开真相；而冯静波站在学识和智",
+          "poster_path": "/ozQe6oNmGHvwk2zdCQilMikUTBZ.jpg",
+          "backdrop_path": "/8Jjl0CUOt2T6Wf2hYcii4pd0SDR.jpg",
+          "poster_urls": [
+            "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2933198755.jpg"
+          ],
+          "douban_id": "36812879"
+        },
+        {
+          "rank": 17,
+          "rank_delta": 0,
           "title": "功夫女足",
           "original_title": "功夫女足",
           "year": 2026,
@@ -1356,7 +1365,7 @@
         },
         {
           "rank": 18,
-          "rank_delta": -1,
+          "rank_delta": 0,
           "title": "年会不能停！2",
           "original_title": "年会不能停！2",
           "year": 2026,
@@ -1379,7 +1388,7 @@
         },
         {
           "rank": 19,
-          "rank_delta": -1,
+          "rank_delta": 0,
           "title": "什么意思夫妇",
           "original_title": "什么意思夫妇",
           "year": 2026,
@@ -1404,7 +1413,7 @@
         },
         {
           "rank": 20,
-          "rank_delta": 1,
+          "rank_delta": 0,
           "title": "哪吒之魔童闹海",
           "original_title": "哪吒之魔童闹海",
           "year": 2025,
@@ -1430,7 +1439,7 @@
         },
         {
           "rank": 21,
-          "rank_delta": -1,
+          "rank_delta": 0,
           "title": "我不是药神",
           "original_title": "我不是药神",
           "year": 2018,
@@ -1508,7 +1517,7 @@
         },
         {
           "rank": 24,
-          "rank_delta": 1,
+          "rank_delta": 0,
           "title": "流浪地球",
           "original_title": "流浪地球",
           "year": 2019,
@@ -1534,7 +1543,7 @@
         },
         {
           "rank": 25,
-          "rank_delta": -1,
+          "rank_delta": 0,
           "title": "霸王别姬",
           "original_title": "霸王别姬",
           "year": 1993,
@@ -1586,7 +1595,7 @@
             "西班牙"
           ],
           "overview": "一名男子走进警局自首，却很快揭露一场更大的阴谋，将众人卷入一场与离奇谋杀案有关的诡谲游戏。",
-          "poster_path": "/otf6KSuCRVil4ZkQfNuMd0gYnNF.jpg",
+          "poster_path": "/n4dQX2kYjni6UUHVcgHBJzaGiux.jpg",
           "backdrop_path": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
           "poster_urls": [
             "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2938352566.jpg",
@@ -1639,8 +1648,8 @@
           "poster_path": "/sB8X1wwLIXCul2DHgXuVGqqUHd7.jpg",
           "backdrop_path": "/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
           "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938519399.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938519399.jpg"
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935822327.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935822327.jpg"
           ],
           "douban_id": "37199698"
         },
@@ -1816,7 +1825,7 @@
             "美国"
           ],
           "overview": "根据西尔维斯特·史泰龙真实经历改编。一位名不见经传的演员西尔维斯特·史泰龙坚信，自己不仅要编写《洛奇》的剧本，更要亲自出演洛奇·巴尔博亚。面对重重阻挠，他押上一切，坚持争取主角机会。",
-          "poster_path": "/eJ8jflQBJsThPkrgOfIgenMKlkf.jpg",
+          "poster_path": "/2gI230xmcsTaVWnvLAnwWhgUItq.jpg",
           "backdrop_path": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
           "poster_urls": [
             "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2935832341.jpg",
@@ -8351,7 +8360,7 @@
           "year": 2026,
           "tmdb_id": 1170608,
           "media_type": "movie",
-          "rating": 7.4,
+          "rating": 7.5,
           "genres": [
             "剧情",
             "动作",
@@ -8396,7 +8405,31 @@
         },
         {
           "rank": 4,
-          "rank_delta": 0,
+          "rank_delta": null,
+          "title": "世界的主人",
+          "original_title": "세계의 주인",
+          "year": 2025,
+          "tmdb_id": 1317512,
+          "media_type": "movie",
+          "rating": 9.0,
+          "genres": [
+            "剧情"
+          ],
+          "countries": [
+            "韩国"
+          ],
+          "overview": "18岁的优等生‌李主人（徐秀彬 饰）是班长、模范生兼校园风云人物，但恋爱是她最大的兴趣。某日，当全班同学响应朋友‌姜秀浩（金正植‌ 饰）发起的联署活动时，唯独‌李主人拒绝签字，并声称“只有李主人有权决定是否同意”。‌姜秀浩试图说服‌李主人，",
+          "poster_path": "/AbFQgIp26cnvdPbSWRkOb4wHJW1.jpg",
+          "backdrop_path": "/uj2i84ojPuhOCsiWqBOSzAyeRcd.jpg",
+          "poster_urls": [
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2924183583.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2924183583.jpg"
+          ],
+          "douban_id": "37116612"
+        },
+        {
+          "rank": 5,
+          "rank_delta": -1,
           "title": "以他人之名",
           "original_title": "En nombre de otro",
           "year": 2026,
@@ -8412,7 +8445,7 @@
             "西班牙"
           ],
           "overview": "一名男子走进警局自首，却很快揭露一场更大的阴谋，将众人卷入一场与离奇谋杀案有关的诡谲游戏。",
-          "poster_path": "/otf6KSuCRVil4ZkQfNuMd0gYnNF.jpg",
+          "poster_path": "/n4dQX2kYjni6UUHVcgHBJzaGiux.jpg",
           "backdrop_path": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
           "poster_urls": [
             "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2938352566.jpg",
@@ -8421,58 +8454,133 @@
           "douban_id": "37854570"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "rank_delta": null,
-          "title": "廊桥遗梦",
-          "original_title": "The Bridges of Madison County",
-          "year": 1995,
-          "tmdb_id": 688,
+          "title": "黑球",
+          "original_title": "La bola negra",
+          "year": 2026,
+          "tmdb_id": 1422041,
           "media_type": "movie",
-          "rating": 8.8,
+          "rating": 8.7,
           "genres": [
             "剧情",
-            "爱情"
+            "同性",
+            "历史"
+          ],
+          "countries": [
+            "西班牙",
+            "法国"
+          ],
+          "overview": "灵感源自阿尔韦托·科内赫罗的戏剧《黑石》，以及费德里科·加西亚·洛尔迦未完成的戏剧《黑球》。1932年、1937年、2017年的西班牙，三个男人，三个时代。他们的命运与性、欲望、痛苦和传承紧密相连。",
+          "poster_path": "/lHKAegGSb6LAoS21Wtr9fSjWhQK.jpg",
+          "backdrop_path": "/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
+          "poster_urls": [
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936994837.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936994837.jpg"
+          ],
+          "douban_id": "37215318"
+        },
+        {
+          "rank": 7,
+          "rank_delta": null,
+          "title": "大蒙",
+          "original_title": "A Royal Montana Christmas",
+          "year": 2025,
+          "tmdb_id": 1535223,
+          "media_type": "movie",
+          "rating": 8.2,
+          "genres": [
+            "剧情"
+          ],
+          "countries": [
+            "中国台湾"
+          ],
+          "overview": "一位公主希望在节日前卸下重担，她来到蒙大拿的牧场散心，在此邂逅了一位风度翩翩的当地向导。",
+          "poster_path": "/uZAlg4qaZONhLcco7n8hFzWLBsU.jpg",
+          "backdrop_path": "/jgntePPlBxbZPeM77Ig5j5yP5zU.jpg",
+          "poster_urls": [
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2925804842.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2925804842.jpg"
+          ],
+          "douban_id": "36680492"
+        },
+        {
+          "rank": 8,
+          "rank_delta": null,
+          "title": "可能的爱",
+          "original_title": "가능한 사랑",
+          "year": 2026,
+          "tmdb_id": 1483525,
+          "media_type": "movie",
+          "rating": 8.6,
+          "genres": [
+            "剧情"
+          ],
+          "countries": [
+            "韩国"
+          ],
+          "overview": "一对失业夫妻遇上一对纪录片导演夫妇，并直面他们内心深处的渴望。",
+          "poster_path": "/7o6hwgUhpWjm1UqLu5IKuXXfxvP.jpg",
+          "backdrop_path": "/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
+          "poster_urls": [
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935488630.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935488630.jpg"
+          ],
+          "douban_id": "36847425"
+        },
+        {
+          "rank": 9,
+          "rank_delta": null,
+          "title": "克里夫·布斯的惊险再冒险",
+          "original_title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+          "year": 2026,
+          "tmdb_id": 1457866,
+          "media_type": "movie",
+          "rating": 7.6,
+          "genres": [
+            "剧情",
+            "喜剧",
+            "惊悚"
           ],
           "countries": [
             "美国"
           ],
-          "overview": "弗朗西斯卡（Meryl Streep 饰）的子女翻看母亲的旧信，揭开了母亲生前不为人知的一段动人感情。1965年的一天，弗朗西斯卡独自在家，最后一个牛仔——摄影记者罗伯特•金凯（Clint Eastwood 饰）把车停在她门口，向她打听曼迪",
-          "poster_path": "/lsi3wfSvWxyqDk5pi2788lVSgli.jpg",
-          "backdrop_path": "/70N7NT8JPiOD2gr9BzRX8uXwcng.jpg",
+          "overview": "1977年的洛杉矶，昔日特技演员克里夫·布斯转行成为好莱坞掮客，专门替圈内名流解决棘手麻烦。一通来自经纪人的电话，将他卷入电视明星、昔日球星与神秘黑帮交织的犯罪风波。",
+          "poster_path": "/9dKbvjMiNHVBCARsyk2r5JEmqCy.jpg",
+          "backdrop_path": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
           "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2190558219.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2190558219.jpg"
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937172632.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937172632.jpg"
           ],
-          "douban_id": "1293929"
+          "douban_id": "37296243"
         },
         {
-          "rank": 6,
-          "rank_delta": 11,
-          "title": "偷偷藏不住",
-          "original_title": "偷偷藏不住",
-          "year": 2026,
-          "tmdb_id": 1609560,
+          "rank": 10,
+          "rank_delta": null,
+          "title": "生日快乐",
+          "original_title": "عيد ميلاد سعيد",
+          "year": 2025,
+          "tmdb_id": 1303034,
           "media_type": "movie",
-          "rating": 6.0,
+          "rating": 8.9,
           "genres": [
-            "剧情",
-            "爱情"
+            "剧情"
           ],
           "countries": [
-            "中国大陆"
+            "埃及"
           ],
-          "overview": "暗恋这件事，偷偷藏不住。  　　桑稚青春里最隐秘的少女心事，是喜欢上哥哥桑延的大学室友段嘉许。这份因为年龄差距不敢言说的青涩暗恋，被小桑稚笨拙地藏了起来，不敢让任何人发现。  　　几年后再度重逢，桑稚长大成为明媚阳光的模样，而段嘉许也在相处",
-          "poster_path": "/fPP5X3xlc94r5JsGBmrQYdNb9Xv.jpg",
-          "backdrop_path": "/2xbcQOwsef0CXToyoKozDB4Y9hc.jpg",
+          "overview": "八岁的小女孩托哈在开罗一个富裕家庭当童工女仆，并与雇主的女儿奈莉建立了特殊的联系。从未庆祝过自己生日的托哈下定决心要为奈莉举办一场完美的生日派对，她暗自希望借此体验到自己从未感受过的快乐。",
+          "poster_path": "/4BL6RXKImeTkh7dffmHkopIIFZd.jpg",
+          "backdrop_path": "/A0qsoBy3S4SzmPOVv6AwpIMLxdq.jpg",
           "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937345697.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937345697.jpg"
+            "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935834896.jpg",
+            "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2935834896.jpg"
           ],
-          "douban_id": "37452950"
+          "douban_id": "37322586"
         },
         {
-          "rank": 7,
-          "rank_delta": -2,
+          "rank": 11,
+          "rank_delta": -4,
           "title": "泥面人",
           "original_title": "Clayface",
           "year": 2026,
@@ -8491,89 +8599,13 @@
           "poster_path": "/8AKvV4bJsfUBUZ7cgW41iv3EYaG.jpg",
           "backdrop_path": "/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
           "poster_urls": [
-            "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2937582871.jpg",
-            "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2937582871.jpg"
+            "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2937582871.jpg"
           ],
           "douban_id": "37154591"
         },
         {
-          "rank": 8,
-          "rank_delta": null,
-          "title": "完美的世界",
-          "original_title": "A Perfect World",
-          "year": 1993,
-          "tmdb_id": 9559,
-          "media_type": "movie",
-          "rating": 9.1,
-          "genres": [
-            "剧情",
-            "犯罪"
-          ],
-          "countries": [
-            "美国"
-          ],
-          "overview": "单亲孩子菲利普·佩里的母亲对他管教甚严，8岁的小菲利普甚至从未参加过一次鬼节讨糖果的游戏。附近州监狱的两名罪犯越狱成功，劫持了菲利普作为人质，向德州边界逃窜。途中，罪犯之一的布奇干掉了鲁莽愚蠢的同伙，却对小菲利普照顾有佳。与此同时，德州警探",
-          "poster_path": "/wt4YoYgNaMGMHDR6McEnpb8UZRZ.jpg",
-          "backdrop_path": "/xTZvY5qVsOKinCuYgx9GZ9opXiM.jpg",
-          "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2190556408.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2190556408.jpg"
-          ],
-          "douban_id": "1300992"
-        },
-        {
-          "rank": 9,
-          "rank_delta": null,
-          "title": "百万美元宝贝",
-          "original_title": "Million Dollar Baby",
-          "year": 2004,
-          "tmdb_id": 70,
-          "media_type": "movie",
-          "rating": 8.8,
-          "genres": [
-            "剧情",
-            "运动"
-          ],
-          "countries": [
-            "美国"
-          ],
-          "overview": "两名退休拳击手在洛杉矶经营一家拳馆，当一位怀揣拳击梦想的女性突然出现、渴望登上拳台时，他们的平静生活就此被打破。",
-          "poster_path": "/2XThNbOmO5iMbpLwgsJ3nVVWuWJ.jpg",
-          "backdrop_path": "/oGMomeS7bE43eN8SGJUaKvQnmud.jpg",
-          "poster_urls": [
-            "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p1734930026.jpg",
-            "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p1734930026.jpg"
-          ],
-          "douban_id": "1309016"
-        },
-        {
-          "rank": 10,
-          "rank_delta": null,
-          "title": "不可饶恕",
-          "original_title": "Unforgiven",
-          "year": 1992,
-          "tmdb_id": 33,
-          "media_type": "movie",
-          "rating": 8.5,
-          "genres": [
-            "剧情",
-            "西部"
-          ],
-          "countries": [
-            "美国"
-          ],
-          "overview": "在这部荣获奥斯卡奖的西部片中，伊斯特伍德与弗里曼饰演穷途末路的法外之徒，为获取怀俄明州偏远大威士忌镇几名复仇心切的妓女悬赏的赏金，他们最后一次拔枪上阵。",
-          "poster_path": "/lQlN4xwc0it85GE6OEulSa454G3.jpg",
-          "backdrop_path": "/rvRGFevvZK48onX0PYI1eQLbuJd.jpg",
-          "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p1083392613.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p1083392613.jpg"
-          ],
-          "douban_id": "1293566"
-        },
-        {
-          "rank": 11,
-          "rank_delta": -5,
+          "rank": 12,
+          "rank_delta": -1,
           "title": "目击者约瑟芬",
           "original_title": "Josephine",
           "year": 2026,
@@ -8597,8 +8629,8 @@
           "douban_id": "36963105"
         },
         {
-          "rank": 12,
-          "rank_delta": -2,
+          "rank": 13,
+          "rank_delta": -1,
           "title": "戴高乐之战：淬炼时代",
           "original_title": "La Bataille de Gaulle : L’Âge de fer",
           "year": 2026,
@@ -8614,7 +8646,7 @@
             "法国"
           ],
           "overview": "1940年6月，法国战败并签署停战协定。戴高乐将军拒绝投降，独自前往伦敦，试图说服世界继续抵抗。面对重重困境，英国、法国和非洲各地逐渐集结起反抗力量，为自由而战。传记片《戴高乐之战》两部曲第一部。改编自朱利安·杰克逊书籍《戴高乐将军》。",
-          "poster_path": "/2duzH0D6gKsuvTxOtr96tPNuEpg.jpg",
+          "poster_path": "/2IZciUJOqEZPZzOF3Jm09EGZefI.jpg",
           "backdrop_path": "/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
           "poster_urls": [
             "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938023287.jpg"
@@ -8622,8 +8654,8 @@
           "douban_id": "35524329"
         },
         {
-          "rank": 13,
-          "rank_delta": -2,
+          "rank": 14,
+          "rank_delta": -1,
           "title": "沧海琴声",
           "original_title": "The Violinist",
           "year": 2026,
@@ -8646,8 +8678,8 @@
           "douban_id": "36575404"
         },
         {
-          "rank": 14,
-          "rank_delta": -2,
+          "rank": 15,
+          "rank_delta": -1,
           "title": "编个丈夫",
           "original_title": "Wicker",
           "year": 2026,
@@ -8672,8 +8704,8 @@
           "douban_id": "36618556"
         },
         {
-          "rank": 15,
-          "rank_delta": -2,
+          "rank": 16,
+          "rank_delta": -1,
           "title": "西游记之真假美猴王",
           "original_title": "西游记之真假美猴王",
           "year": 2026,
@@ -8697,7 +8729,7 @@
           "douban_id": "35496649"
         },
         {
-          "rank": 16,
+          "rank": 17,
           "rank_delta": -1,
           "title": "王俊凯“当·潮汐漫溢”演唱会",
           "original_title": "王俊凯 “当·潮汐漫溢”演唱会",
@@ -8721,8 +8753,8 @@
           "douban_id": "39049133"
         },
         {
-          "rank": 17,
-          "rank_delta": -3,
+          "rank": 18,
+          "rank_delta": -1,
           "title": "心迷宫之三重罪",
           "original_title": "心迷宫之三重罪",
           "year": 2026,
@@ -8745,8 +8777,8 @@
           "douban_id": "37295792"
         },
         {
-          "rank": 18,
-          "rank_delta": -2,
+          "rank": 19,
+          "rank_delta": -1,
           "title": "饥饿游戏：收获日出",
           "original_title": "The Hunger Games: Sunrise on the Reaping",
           "year": 2026,
@@ -8770,32 +8802,31 @@
           "douban_id": "36915988"
         },
         {
-          "rank": 19,
-          "rank_delta": -1,
-          "title": "金哲",
-          "original_title": "金哲",
+          "rank": 20,
+          "rank_delta": -14,
+          "title": "偷偷藏不住",
+          "original_title": "偷偷藏不住",
           "year": 2026,
-          "tmdb_id": 1822400,
+          "tmdb_id": 1609560,
           "media_type": "movie",
-          "rating": 8.1,
+          "rating": 6.0,
           "genres": [
             "剧情",
-            "喜剧",
-            "家庭"
+            "爱情"
           ],
           "countries": [
             "中国大陆"
           ],
-          "overview": "1983年夏，七岁的尚民到吉童村姥姥家过暑假，遇见了被全村叫作\"傻子\"的金哲。山野间的疯跑嬉戏，抓河蚌、捉迷藏，让尚民读懂了他藏在\"傻\"背后的孤独，而这份不掺杂质的陪伴，也让长久被轻视的金哲，第一次萌生出了为自己赢一次的勇气。夏末，村里摔跤",
-          "poster_path": "/FBcloDR9qkTyxHOjmwAinYhPMr.jpg",
-          "backdrop_path": "/gAsZJaQ16P8NnBBUIUPAow63Btg.jpg",
+          "overview": "暗恋这件事，偷偷藏不住。  　　桑稚青春里最隐秘的少女心事，是喜欢上哥哥桑延的大学室友段嘉许。这份因为年龄差距不敢言说的青涩暗恋，被小桑稚笨拙地藏了起来，不敢让任何人发现。  　　几年后再度重逢，桑稚长大成为明媚阳光的模样，而段嘉许也在相处",
+          "poster_path": "/fPP5X3xlc94r5JsGBmrQYdNb9Xv.jpg",
+          "backdrop_path": "/2xbcQOwsef0CXToyoKozDB4Y9hc.jpg",
           "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937372163.jpg"
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937345697.jpg"
           ],
-          "douban_id": "39031675"
+          "douban_id": "37452950"
         },
         {
-          "rank": 20,
+          "rank": 21,
           "rank_delta": -1,
           "title": "魔法秘境",
           "original_title": "Hexed",
@@ -8820,8 +8851,33 @@
           "douban_id": "37503053"
         },
         {
-          "rank": 21,
-          "rank_delta": -1,
+          "rank": 22,
+          "rank_delta": -3,
+          "title": "金哲",
+          "original_title": "金哲",
+          "year": 2026,
+          "tmdb_id": 1822400,
+          "media_type": "movie",
+          "rating": 8.1,
+          "genres": [
+            "剧情",
+            "喜剧",
+            "家庭"
+          ],
+          "countries": [
+            "中国大陆"
+          ],
+          "overview": "1983年夏，七岁的尚民到吉童村姥姥家过暑假，遇见了被全村叫作\"傻子\"的金哲。山野间的疯跑嬉戏，抓河蚌、捉迷藏，让尚民读懂了他藏在\"傻\"背后的孤独，而这份不掺杂质的陪伴，也让长久被轻视的金哲，第一次萌生出了为自己赢一次的勇气。夏末，村里摔跤",
+          "poster_path": "/FBcloDR9qkTyxHOjmwAinYhPMr.jpg",
+          "backdrop_path": "/gAsZJaQ16P8NnBBUIUPAow63Btg.jpg",
+          "poster_urls": [
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937372163.jpg"
+          ],
+          "douban_id": "39031675"
+        },
+        {
+          "rank": 23,
+          "rank_delta": -2,
           "title": "雨季诗章",
           "original_title": "雨季诗章",
           "year": 2026,
@@ -8843,8 +8899,8 @@
           "douban_id": "38934586"
         },
         {
-          "rank": 22,
-          "rank_delta": 0,
+          "rank": 24,
+          "rank_delta": -2,
           "title": "奥德赛",
           "original_title": "The Odyssey",
           "year": 2026,
@@ -8869,59 +8925,8 @@
           "douban_id": "36808876"
         },
         {
-          "rank": 23,
-          "rank_delta": -2,
-          "title": "蛛楼",
-          "original_title": "Crawlers",
-          "year": 2026,
-          "tmdb_id": 1376400,
-          "media_type": "movie",
-          "rating": 6.4,
-          "genres": [
-            "惊悚",
-            "恐怖",
-            "灾难"
-          ],
-          "countries": [
-            "美国",
-            "英国"
-          ],
-          "overview": "一种剧毒蜘蛛入侵高层公寓，警方紧急封锁整栋大楼，住户全部被困。公寓管理员赛琳娜熟悉楼宇每一处通道，但她本身极度惧怕蜘蛛。毒虫不断增殖，在墙体与管道间四处猎捕幸存者，她只能凭借对大楼的了解，带领居民在封闭牢笼里拼死求生。",
-          "poster_path": "/gVkcQybYz3Xj48TyEu086PelFhw.jpg",
-          "backdrop_path": "/nLOXUrCKxCbQtezUbXWUZbOlX7T.jpg",
-          "poster_urls": [
-            "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2937751196.jpg"
-          ],
-          "douban_id": "36886420"
-        },
-        {
-          "rank": 24,
-          "rank_delta": 0,
-          "title": "请不走的门神",
-          "original_title": "请不走的门神",
-          "year": 2026,
-          "tmdb_id": 1546991,
-          "media_type": "movie",
-          "rating": 8.0,
-          "genres": [
-            "剧情",
-            "家庭"
-          ],
-          "countries": [
-            "中国大陆",
-            "中国香港"
-          ],
-          "overview": "年关将至，债主武争良为追回一笔赛鸽生意的借款，上门讨债，然而对方早已潜逃，只留下还在上小学的姐弟李银秀、李金龙在家。武争良整日围堵在姐弟家中，逼迫二人交代其父亲的下落，不料姐弟俩反给他造成一系列啼笑皆非的麻烦，债主变成了“保姆”。除夕夜，姐",
-          "poster_path": "/44oNqC16lky6IU4DJyXTML6RV2O.jpg",
-          "backdrop_path": "/t2tUThq8UdQ7uQvHbS6F8I8QR9d.jpg",
-          "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937775720.jpg"
-          ],
-          "douban_id": "35115882"
-        },
-        {
           "rank": 25,
-          "rank_delta": -2,
+          "rank_delta": 0,
           "title": "珠穆朗玛：云中彼岸",
           "original_title": "Everest: The Other Side",
           "year": 2026,
@@ -8937,7 +8942,7 @@
             "中国大陆"
           ],
           "overview": "真实记录登山滑雪运动员吉姆·莫里森于2025年10月成功沿珠穆朗玛峰北坡霍恩拜因雪沟登顶，并成为全球首位在该危险路线完成滑雪速降的历史性壮举。",
-          "poster_path": "/cWbDLsCIChns73qh5Gd6u2e5zQ4.jpg",
+          "poster_path": "/vhVhroBSRezWdtL56lMNnRypC2h.jpg",
           "backdrop_path": "/ySbav9wRhnA1yGadMIpoQnLgTq6.jpg",
           "poster_urls": [
             "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2937280981.jpg"
@@ -8955,183 +8960,117 @@
       "items": [
         {
           "rank": 1,
-          "rank_delta": 2,
-          "title": "头条背后：琼贝尼特·拉姆齐谋杀案",
-          "original_title": "The Murder of JonBenét Ramsey",
-          "year": 2026,
-          "tmdb_id": 270596,
+          "rank_delta": 19,
+          "title": "法律与秩序",
+          "original_title": "Law & Order",
+          "year": 1990,
+          "tmdb_id": 549,
           "media_type": "tv",
-          "rating": 7.1,
+          "rating": 7.3,
           "genres": [
-            "剧情",
-            "犯罪"
+            "犯罪",
+            "剧情"
           ],
           "countries": [
             "美国"
           ],
-          "overview": "女儿遇害后，佩茜和约翰·拉姆齐在悲痛中承受着外界的审视与质疑，而一场漏洞百出的调查也在各方冲突和媒体狂热的裹挟下逐渐失控。",
-          "poster_path": "/eWA3mbTQx1kTvo70cwYSiJmq3BY.jpg",
-          "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
+          "overview": "本片融警匪与法庭于一体的电视剧，片中讲述的犯罪基本原于真实生活，往往是近期报纸上的头条新闻。节目分为两部分，上半部分介绍警察研究现场，征询证人，提审嫌疑犯等一系列的侦破活动，后半部分详尽记录了案件侦破的后期工作，案件转交到检查官手里，检查官",
+          "poster_path": "/lI6PP0ct9PV87MQweejpBIPzWOU.jpg",
+          "backdrop_path": "/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg",
           "poster_urls": [],
           "douban_id": ""
         },
         {
           "rank": 2,
-          "rank_delta": -1,
-          "title": "核潜密令",
-          "original_title": "Trinity",
-          "year": 2026,
-          "tmdb_id": 294607,
+          "rank_delta": null,
+          "title": "刑事侦查局",
+          "original_title": "सीआईडी",
+          "year": 1998,
+          "tmdb_id": 15226,
           "media_type": "tv",
-          "rating": 6.0,
+          "rating": 5.4,
           "genres": [
-            "战争政治",
-            "剧情",
-            "犯罪"
+            "动作冒险",
+            "犯罪",
+            "剧情"
           ],
           "countries": [
-            "英国",
-            "美国"
+            "印度"
           ],
-          "overview": "一位英勇的女海军军官与外表魅力十足的国防部长产生了感情，却渐渐发现他可能是一场危险阴谋的核心人物。",
-          "poster_path": "/57HDehyGb3HDLah0infmvT8padS.jpg",
-          "backdrop_path": "/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
+          "overview": "刑事侦缉处的敬业团队致力于破解孟买最棘手、最复杂的案件，为此甘愿顶着巨大的风险。",
+          "poster_path": "/3UymnlLfLMKxG8OcFhSnAlnhQfZ.jpg",
+          "backdrop_path": "/1gZrOa2E9DOohEvSLLBJqus2zGu.jpg",
           "poster_urls": [],
           "douban_id": ""
         },
         {
           "rank": 3,
-          "rank_delta": 6,
-          "title": "梦魇绝镇",
-          "original_title": "From",
-          "year": 2022,
-          "tmdb_id": 124364,
+          "rank_delta": null,
+          "title": "海军罪案调查处",
+          "original_title": "NCIS",
+          "year": 2003,
+          "tmdb_id": 4614,
           "media_type": "tv",
-          "rating": 8.5,
+          "rating": 7.6,
           "genres": [
-            "悬疑",
+            "犯罪",
             "剧情",
-            "科幻奇幻"
+            "动作冒险"
           ],
           "countries": [
             "美国"
           ],
-          "overview": "一群陌生人误入一座无法逃离的小镇，白天寻找出路，夜晚则必须躲避森林中出现的怪物。博伊德带领居民求生，同时调查小镇的诡异规则、失踪者与隐藏在背后的神秘力量。",
-          "poster_path": "/y8ZYIY6YCNZMIkqjqNFIZlo9xt8.jpg",
-          "backdrop_path": "/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+          "overview": "NCIS（海军犯罪调查机构）是一部关于一支特工小组的动作剧集，这支小组隶属五角大楼的特别部门，肩负着调查任何有一丝证据证明与海军及海军陆战队人员有关的犯罪，且不论其级别或职位的高低。领导这支小组并独立于海军指挥系统的是NCIS特工Leroy",
+          "poster_path": "/eNvZwtRpfdCFRECiaRfuC1DrVIu.jpg",
+          "backdrop_path": "/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
           "poster_urls": [],
           "douban_id": ""
         },
         {
           "rank": 4,
-          "rank_delta": -2,
-          "title": "Pride and Prejudice",
-          "original_title": "Pride and Prejudice",
-          "year": 2026,
-          "tmdb_id": 288672,
+          "rank_delta": null,
+          "title": "实习医生格蕾",
+          "original_title": "Grey's Anatomy",
+          "year": 2005,
+          "tmdb_id": 1416,
           "media_type": "tv",
-          "rating": 6.2,
+          "rating": 8.2,
           "genres": [
             "剧情"
           ],
           "countries": [
-            "英国"
+            "美国"
           ],
-          "overview": "富有的宾利先生来到庄园，贝内特家的五姐妹必须在爱情与世俗期待中抉择。简与宾利渐生好感，伊丽莎白则和傲慢的达西先生冲突不断。接连的变故，让伊丽莎白重新认清心意，读懂爱情。改编自简·奥斯汀的同名小说。",
-          "poster_path": "/aiUV408gBo2yuKhLg5YoVs3Z6TU.jpg",
-          "backdrop_path": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
+          "overview": "西雅图格雷斯医院迎来新一批实习生，梅雷迪斯·格雷、克里斯蒂娜·杨、伊泽贝尔·斯蒂文、乔治·梅利 、亚里克斯·卡莱，五个医学院好友同期毕业，需要以良好表现争夺住院医师正式席位。进入医院伊始，梅雷迪斯崩溃地发现前晚在酒吧和她发生一夜情的男人，竟",
+          "poster_path": "/3kI8vHDly1RVE5FrWDozY2Km8fI.jpg",
+          "backdrop_path": "/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg",
           "poster_urls": [],
           "douban_id": ""
         },
         {
           "rank": 5,
           "rank_delta": null,
-          "title": "尼克·卡农当爸趣",
-          "original_title": "Raising The Cannons",
-          "year": 2026,
-          "tmdb_id": 342511,
+          "title": "早晨神话",
+          "original_title": "Good Mythical Morning",
+          "year": 2012,
+          "tmdb_id": 65701,
           "media_type": "tv",
-          "rating": 3.0,
+          "rating": 6.9,
           "genres": [
-            "真人秀"
+            "喜剧"
           ],
           "countries": [
             "美国"
           ],
-          "overview": "尼克·卡农数十年以来一直为全球观众带去欢乐。如今，镜头将聚焦于他心中最重要的身份：父亲。\n\n这部纪录剧集，将带观众近距离窥见他极具颠覆性的非常规生活：他要抚养 12 名孩子，和六位不同的母亲共同育儿。你将见到一个前所未见的尼克・卡农：内心柔",
-          "poster_path": "/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
-          "backdrop_path": "/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg",
+          "overview": "两位“网络娱乐者”（Rhett 和 Link）不断尝试各种奇特的事情，每周一至周五为你带来每日份的轻松喜剧内容。",
+          "poster_path": "/jMpBQr2aNOFAI6wsC47zsOG6qOh.jpg",
+          "backdrop_path": "/hvFCS0dMeC3ffiF4uYTKzUAkvYL.jpg",
           "poster_urls": [],
           "douban_id": ""
         },
         {
           "rank": 6,
-          "rank_delta": -2,
-          "title": "狩猎之妻",
-          "original_title": "The Hunting Wives",
-          "year": 2025,
-          "tmdb_id": 244447,
-          "media_type": "tv",
-          "rating": 6.9,
-          "genres": [
-            "剧情",
-            "悬疑"
-          ],
-          "countries": [
-            "美国"
-          ],
-          "overview": "改编自美国作家梅·科布的同名小说。苏菲和家人从波士顿搬到德克萨斯州，在那里结识了一位魅力十足的富有名媛。两人关系日渐亲密，苏菲逐渐沉迷于欲望、诱惑与谋杀交织的危险世界。",
-          "poster_path": "/8gRqvSL011aAODoKv3WHpKl5KR0.jpg",
-          "backdrop_path": "/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
-          "poster_urls": [],
-          "douban_id": ""
-        },
-        {
-          "rank": 7,
-          "rank_delta": 0,
-          "title": "青春共体",
-          "original_title": "The Body",
-          "year": 2026,
-          "tmdb_id": 291507,
-          "media_type": "tv",
-          "rating": 8.0,
-          "genres": [
-            "悬疑",
-            "剧情"
-          ],
-          "countries": [
-            "美国"
-          ],
-          "overview": "万圣夜当晚，一场入队仪式沦为人间炼狱，天主教女子舞团因而陷入叛教的罪咎、不洁的欲望与鬼魅的幻影之中。",
-          "poster_path": "/nJ88PfR5ah5PAbybxMfeCvxJ5Yy.jpg",
-          "backdrop_path": "/hCQox3jyaNTpdGAaBQFAfgOV8v7.jpg",
-          "poster_urls": [],
-          "douban_id": ""
-        },
-        {
-          "rank": 8,
-          "rank_delta": null,
-          "title": "Danny Go!",
-          "original_title": "Danny Go!",
-          "year": 2019,
-          "tmdb_id": 258124,
-          "media_type": "tv",
-          "rating": 8.0,
-          "genres": [
-            "儿童"
-          ],
-          "countries": [
-            "美国"
-          ],
-          "overview": "谁准备好跳舞、唱歌和玩耍了？快来加入 Danny Go 和小伙伴们，一起体验户外冒险、放松身心的活动以及孩子们喜爱的互动学习游戏吧！",
-          "poster_path": "/fB0oxr8ewSr7Cb37sRZ3LHCg970.jpg",
-          "backdrop_path": "/kdf8S6J2z4FfXKhlM5x8UUeJCjD.jpg",
-          "poster_urls": [],
-          "douban_id": ""
-        },
-        {
-          "rank": 9,
-          "rank_delta": -1,
+          "rank_delta": 3,
           "title": "WWE Raw",
           "original_title": "Raw",
           "year": 1993,
@@ -9151,238 +9090,318 @@
           "douban_id": ""
         },
         {
-          "rank": 10,
-          "rank_delta": 0,
-          "title": "骗世同盟",
-          "original_title": "Grifters",
-          "year": 2026,
-          "tmdb_id": 336108,
+          "rank": 7,
+          "rank_delta": null,
+          "title": "宝可梦",
+          "original_title": "ポケットモンスター",
+          "year": 1997,
+          "tmdb_id": 60572,
           "media_type": "tv",
-          "rating": 6.8,
+          "rating": 8.0,
           "genres": [
-            "剧情",
-            "犯罪"
+            "动画",
+            "动作冒险",
+            "科幻奇幻"
           ],
           "countries": [
-            "巴西"
+            "日本"
           ],
-          "overview": "身无分文又深陷家庭债务的加布里埃尔受够了这样的日子，于是忍不住想和一帮薅客朋友同流合污，靠网络诈骗过上奢华的生活。",
-          "poster_path": "/pAl63daEmh67C66aXSQMMGWt93E.jpg",
-          "backdrop_path": "/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
+          "overview": "真新镇的少年年满10岁之后，就可以得到训练宝可梦的资格。10岁的少年小智以成为最厉害的宝可梦大师为目标，即将踏上修行之旅。小智因为早上赖床迟到，险些失去挑选最初的宝可梦的资格，无奈下他领走了一只被挑剩下的宝可梦——皮卡丘。皮卡丘又名电鼠，虽",
+          "poster_path": "/gemtXLOh5qM39jrLxYFPt7knrUU.jpg",
+          "backdrop_path": "/yYpQV25I7XB6S0POJOScPjxYWV5.jpg",
+          "poster_urls": [],
+          "douban_id": ""
+        },
+        {
+          "rank": 8,
+          "rank_delta": -5,
+          "title": "梦魇绝镇",
+          "original_title": "FROM",
+          "year": 2022,
+          "tmdb_id": 124364,
+          "media_type": "tv",
+          "rating": 8.5,
+          "genres": [
+            "悬疑",
+            "剧情",
+            "科幻奇幻"
+          ],
+          "countries": [
+            "美国"
+          ],
+          "overview": "一群陌生人误入一座无法逃离的小镇，白天寻找出路，夜晚则必须躲避森林中出现的怪物。博伊德带领居民求生，同时调查小镇的诡异规则、失踪者与隐藏在背后的神秘力量。",
+          "poster_path": "/y8ZYIY6YCNZMIkqjqNFIZlo9xt8.jpg",
+          "backdrop_path": "/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+          "poster_urls": [],
+          "douban_id": ""
+        },
+        {
+          "rank": 9,
+          "rank_delta": null,
+          "title": "维京传奇",
+          "original_title": "Vikings",
+          "year": 2013,
+          "tmdb_id": 44217,
+          "media_type": "tv",
+          "rating": 8.1,
+          "genres": [
+            "动作冒险",
+            "剧情",
+            "战争政治"
+          ],
+          "countries": [
+            "加拿大"
+          ],
+          "overview": "本剧描述了维京人鼎盛时期的故事，他们在当时的北欧地区处于统治地位，因为喜好海上劫掠并不断对外扩张，被人们冠以“北欧海盗”的别号。该剧将侧重于描写维京人的生活、贸易、探索及对外侵袭。",
+          "poster_path": "/rcYBePrpIPTQkfRkTvwDWE9Eh2O.jpg",
+          "backdrop_path": "/13kblIK8DnxMurcRDkeyy2sGR7v.jpg",
+          "poster_urls": [],
+          "douban_id": ""
+        },
+        {
+          "rank": 10,
+          "rank_delta": null,
+          "title": "芝麻街",
+          "original_title": "Sesame Street",
+          "year": 1969,
+          "tmdb_id": 502,
+          "media_type": "tv",
+          "rating": 7.1,
+          "genres": [
+            "儿童",
+            "喜剧"
+          ],
+          "countries": [
+            "美国"
+          ],
+          "overview": "《芝麻街》于1969年10月10日，在美国的国家教育电视台上（National Educational Television）首次播出，并于当年底，转到公共电视台（Public Broadcasting Service）播出。它是迄今为止，",
+          "poster_path": "/cO4raNOhKSHA2UMNiXkcYgr6Qrm.jpg",
+          "backdrop_path": "/tNi2aJPdCKfielGYzIi3IKxStz9.jpg",
           "poster_urls": [],
           "douban_id": ""
         },
         {
           "rank": 11,
-          "rank_delta": 4,
-          "title": "梦响年代",
-          "original_title": "Tantara",
-          "year": 2026,
-          "tmdb_id": 256726,
+          "rank_delta": null,
+          "title": "绝命毒师",
+          "original_title": "Breaking Bad",
+          "year": 2008,
+          "tmdb_id": 1396,
           "media_type": "tv",
-          "rating": 7.8,
+          "rating": 9.0,
           "genres": [
-            "剧情"
+            "剧情",
+            "犯罪"
           ],
           "countries": [
-            "韩国"
+            "美国"
           ],
-          "overview": "几个出身平凡的好友抓住机会，闯荡 20 世纪 70 年代韩国光鲜亮丽的演艺圈，凭借一股不服输的韧劲，力争闯出一番名堂。",
-          "poster_path": "/oZ9F9MB1zQFBIpJQ1CMm6G5filQ.jpg",
-          "backdrop_path": "/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
+          "overview": "高中化学教师沃尔特·怀特被诊断患有晚期癌症，为保障家人经济生活，他与学生杰西制毒贩毒，并逐渐坠落至万劫不复的深渊。",
+          "poster_path": "/rqliuvX7NdknSHu5qaSDfESplQi.jpg",
+          "backdrop_path": "/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg",
           "poster_urls": [],
           "douban_id": ""
         },
         {
           "rank": 12,
           "rank_delta": null,
-          "title": "谜藏真相",
-          "original_title": "Hide and See!",
-          "year": 2026,
-          "tmdb_id": 320759,
+          "title": "汪汪队立大功",
+          "original_title": "PAW Patrol",
+          "year": 2013,
+          "tmdb_id": 57532,
           "media_type": "tv",
-          "rating": 6.1,
+          "rating": 7.0,
           "genres": [
-            "剧情",
-            "悬疑",
-            "犯罪"
+            "动画",
+            "儿童"
           ],
           "countries": [
-            "TR"
+            "美国"
           ],
-          "overview": "知名女记者Ezgi Sezgin多年后回到自己成长的北爱琴海小镇Yenibelde。一名年轻女性神秘死亡，打破了小镇表面的平静。随着Ezgi深入调查，她逐渐揭开当地居民长期隐瞒的秘密，也发现这起案件与自己尘封的过去有着千丝万缕的联系。在寻找",
-          "poster_path": "/iUvi21M0MDU4AQRWcAU6nwkZ7j4.jpg",
-          "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg",
+          "overview": "精通科技的10岁男孩Ryder在拯救了6条小狗之后，将他们训练成了一组本领高强的狗狗巡逻队。每个小狗都性格鲜明，也各有特长。斑点狗Marshall擅长火中急救；斗牛犬Rubble精通工程机械；牧羊犬Chase是个超级特工；混血儿Rocky是",
+          "poster_path": "/5z1SHaAvQNqb7aWn2aI9qLirFe1.jpg",
+          "backdrop_path": "/7OrV2aAH5Yp7hA9zCCvUloLvZtl.jpg",
           "poster_urls": [],
           "douban_id": ""
         },
         {
           "rank": 13,
           "rank_delta": null,
-          "title": "百万秘宝攻防战：墨西哥",
-          "original_title": "Million Dollar Secret: Mexico",
-          "year": 2026,
-          "tmdb_id": 344510,
+          "title": "名侦探柯南",
+          "original_title": "名探偵コナン",
+          "year": 1996,
+          "tmdb_id": 30983,
           "media_type": "tv",
-          "rating": 7.0,
+          "rating": 8.0,
           "genres": [
-            "真人秀"
+            "动画",
+            "犯罪",
+            "悬疑"
           ],
           "countries": [
-            "墨西哥"
+            "日本"
           ],
-          "overview": "在这个竞争激烈的竞赛节目中，12 位嘉宾必须找到隐藏在他们中间的神秘百万富翁，并避免被淘汰，才能保住奖金并赢得比赛。",
-          "poster_path": "/cN26jthgkprVTUOtoQsafuhnQQ7.jpg",
-          "backdrop_path": "/2uZeCrSksjdlXjZXlVD9Ykabxx1.jpg",
+          "overview": "高中生侦探工藤新一与毛利兰在游乐园游玩时发现两个行动诡异的黑衣男子，便跟踪他们，不料被灌下一种叫「APTX4869」的神秘毒药，然而因为药物副作用，新一的身体竟回到孩童状态。为不使周围的人受到牵连，他化名为「江户川柯南」，寄住在毛利兰家中，",
+          "poster_path": "/mCfswh8wgMW8rzUrSEdviUGu5Ax.jpg",
+          "backdrop_path": "/z67lpMtm8YGykJO4p89meuNMvj8.jpg",
           "poster_urls": [],
           "douban_id": ""
         },
         {
           "rank": 14,
           "rank_delta": null,
-          "title": "笼中格斗王",
-          "original_title": "The Cage",
-          "year": 2026,
-          "tmdb_id": 287230,
+          "title": "奇迹少女",
+          "original_title": "Miraculous, les aventures de Ladybug et Chat Noir",
+          "year": 2015,
+          "tmdb_id": 65334,
           "media_type": "tv",
-          "rating": 7.4,
+          "rating": 8.1,
           "genres": [
-            "剧情",
-            "犯罪"
+            "动作冒险",
+            "动画",
+            "儿童"
           ],
           "countries": [
-            "英国"
+            "法国"
           ],
-          "overview": "",
-          "poster_path": "/hAcICUwR1wuP4PzGaVWlMVhD50l.jpg",
-          "backdrop_path": "/biL1DowUN0htUUnldrsFz828A7M.jpg",
+          "overview": "《奇迹少女》是一部以“超级英雄”为主题的三维动作喜剧动画系列片。自2015年9月首播以来，系列动画片已发行至在120多个国家，在Disney、Netflix、Gloob、Televisa、TFI、POP、ABC等国际知名主流媒体平台热播，长",
+          "poster_path": "/wpHrxkJzXJAFOeNUh2phKdxdJ6L.jpg",
+          "backdrop_path": "/lH22EnM0ofC7GsVGU8dAA2RXV1c.jpg",
           "poster_urls": [],
           "douban_id": ""
         },
         {
           "rank": 15,
-          "rank_delta": 2,
-          "title": "翻案人生",
-          "original_title": "Alicia's Law",
-          "year": 2026,
-          "tmdb_id": 338562,
+          "rank_delta": null,
+          "title": "少年泰坦出击",
+          "original_title": "Teen Titans Go!",
+          "year": 2013,
+          "tmdb_id": 45140,
           "media_type": "tv",
-          "rating": 6.9,
+          "rating": 6.4,
           "genres": [
-            "剧情"
+            "动画",
+            "动作冒险",
+            "喜剧"
           ],
           "countries": [
-            "墨西哥"
+            "美国"
           ],
-          "overview": "在苦心经营的生活分崩离析后，阿莉西亚重返律政行业，并发现重振事业也意味着重新定义自我。",
-          "poster_path": "/wYIvIX9JNKoJ4x178GvqeBB62KK.jpg",
-          "backdrop_path": "/lLe33xZHo18XofkJqyBtJbsypXO.jpg",
+          "overview": "罗宾、星火、渡鸦、野兽小子和钢骨带着全新的搞笑冒险回归。他们或许是每天拯救世界的超级英雄……但总得有人洗衣服！",
+          "poster_path": "/gh1jgxzwaWAbHMcGyJF2kAwspET.jpg",
+          "backdrop_path": "/bIHCUqaapZdRjd2kzSDiwzYyrpC.jpg",
           "poster_urls": [],
           "douban_id": ""
         },
         {
           "rank": 16,
-          "rank_delta": -4,
-          "title": "The Riot and the Dance",
-          "original_title": "The Riot",
-          "year": 2024,
-          "tmdb_id": 278035,
+          "rank_delta": null,
+          "title": "宋飞正传",
+          "original_title": "Seinfeld",
+          "year": 1989,
+          "tmdb_id": 1400,
           "media_type": "tv",
-          "rating": 0.0,
+          "rating": 8.2,
           "genres": [
-            "纪录"
+            "喜剧"
           ],
           "countries": [
             "美国"
           ],
-          "overview": "",
-          "poster_path": "/GRhmux8qyEIxVEnR6GrgO0Y8QO.jpg",
-          "backdrop_path": "/4AXKL8pGvDdvZgoZgSQokks22xX.jpg",
+          "overview": "没有主题，没有主线，却造就了一部里程碑般的情景喜剧。喜剧演员杰里和他的三位尖刻而幽默的朋友就这样在无聊与荒谬里不断发现乐趣。",
+          "poster_path": "/zEBkqVPrSr4xaWDy2lhhqh2999K.jpg",
+          "backdrop_path": "/tMRdEsMg9MyXAkcufK9YJEeIaNW.jpg",
           "poster_urls": [],
           "douban_id": ""
         },
         {
           "rank": 17,
-          "rank_delta": -4,
-          "title": "礼物",
-          "original_title": "Gift",
-          "year": 2026,
-          "tmdb_id": 314647,
+          "rank_delta": null,
+          "title": "药屋少女的呢喃",
+          "original_title": "薬屋のひとりごと",
+          "year": 2023,
+          "tmdb_id": 220542,
           "media_type": "tv",
-          "rating": 8.2,
+          "rating": 8.7,
           "genres": [
+            "动画",
+            "悬疑",
             "剧情"
           ],
           "countries": [
             "日本"
           ],
-          "overview": "本剧以轮椅橄榄球为舞台，讲述性格孤僻的天才宇宙物理学家伍铁文人（堤真一 饰），意外接触到由表姐执教的弱旅“烈焰公牛”。球队长期无胜、矛盾重重，他却把“问题成堆”视为最有趣的难题，夸口要带队夺冠。从不懂规则到深入其中，他在为球队拆解战术与人心",
-          "poster_path": "/bgKswg3Ra1wBOMnpGiIk16p60zG.jpg",
-          "backdrop_path": "/4C8nlqPrcZwwScTtdkPQKul4K8V.jpg",
+          "overview": "花街出身的药师少女猫猫被拐入后宫做下人，凭借对毒药与药物的丰富知识和敏锐的洞察力，卷入宫中接连发生的疑难事件，并与神秘宦官壬氏一同揭开重重谜团。",
+          "poster_path": "/nUFTbH417TqmCbw2b2mPSAESoTb.jpg",
+          "backdrop_path": "/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
           "poster_urls": [],
           "douban_id": ""
         },
         {
           "rank": 18,
-          "rank_delta": -7,
-          "title": "十二月风起时",
-          "original_title": "The December Breeze",
-          "year": 2026,
-          "tmdb_id": 340516,
+          "rank_delta": null,
+          "title": "无耻之徒",
+          "original_title": "Shameless",
+          "year": 2011,
+          "tmdb_id": 34307,
           "media_type": "tv",
-          "rating": 9.0,
+          "rating": 8.2,
           "genres": [
-            "剧情"
+            "剧情",
+            "喜剧"
           ],
           "countries": [
-            "CO"
+            "美国"
           ],
-          "overview": "四位来自哥伦比亚上流社会的女子挑战传统规范，发现唯有正视欲望，才能主宰自己的命运。",
-          "poster_path": "/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-          "backdrop_path": "/l7KG8m41ykzUsdQawemmptBRtBw.jpg",
+          "overview": "拥有六个孩子的单身父亲弗兰克和孩子们生活在周围到处是酒鬼、乞丐和罪犯的最底层社区。他收入不高，整天酗酒，根本不管儿女们的死活，不到20岁的大女儿菲欧娜不得不承担起照顾五个弟妹以及养家糊口的责任。跨过宿醉的父亲身体争抢着偷来的早餐；凌晨4点大",
+          "poster_path": "/4nHMIFszYhqI4rg4EsYBQ0UhCrQ.jpg",
+          "backdrop_path": "/3w1iNNuMiFVDDUyycJoSAFksjc7.jpg",
           "poster_urls": [],
           "douban_id": ""
         },
         {
           "rank": 19,
           "rank_delta": null,
-          "title": "Chiranjeevi's Megaverse",
-          "original_title": "Chiranjeevi’s Megaverse",
-          "year": 2026,
-          "tmdb_id": 340391,
+          "title": "罪恶黑名单",
+          "original_title": "The Blacklist",
+          "year": 2013,
+          "tmdb_id": 46952,
           "media_type": "tv",
-          "rating": 0.0,
+          "rating": 7.6,
           "genres": [
-            "脱口秀"
+            "剧情",
+            "犯罪",
+            "悬疑"
           ],
           "countries": [
-            "印度"
+            "美国"
           ],
-          "overview": "",
-          "poster_path": "/lFflaQ1IRzf4nmHrp6M6voqFXQt.jpg",
-          "backdrop_path": "/rWITTWzAFe71WanMicnz6tgdXaE.jpg",
+          "overview": "号称“红魔”的雷蒙德一直以来都是联邦调查局通缉名单上的“常驻人员”，某一日，这位控制了犯罪市场中大部分信息与资源的传奇人物突然现身自首，并且声称能够提供关于恐怖分子兰科的最新线索，条件只有一个，那就是让初出茅庐的菜鸟探员莉兹做他的搭档和联络",
+          "poster_path": "/202TAvxnNdbRjS0VgBQx7cBjc07.jpg",
+          "backdrop_path": "/2eIlCirgcvEwmCSYh2wDfz5Sxvz.jpg",
           "poster_urls": [],
           "douban_id": ""
         },
         {
           "rank": 20,
-          "rank_delta": 0,
-          "title": "法律与秩序",
-          "original_title": "Law & Order",
-          "year": 1990,
-          "tmdb_id": 549,
+          "rank_delta": null,
+          "title": "JOJO的奇妙冒险",
+          "original_title": "ジョジョの奇妙な冒険",
+          "year": 2012,
+          "tmdb_id": 45790,
           "media_type": "tv",
-          "rating": 7.3,
+          "rating": 8.5,
           "genres": [
-            "犯罪",
-            "剧情"
+            "动画",
+            "动作冒险",
+            "科幻奇幻"
           ],
           "countries": [
-            "美国"
+            "日本"
           ],
-          "overview": "本片融警匪与法庭于一体的电视剧，片中讲述的犯罪基本原于真实生活，往往是近期报纸上的头条新闻。节目分为两部分，上半部分介绍警察研究现场，征询证人，提审嫌疑犯等一系列的侦破活动，后半部分详尽记录了案件侦破的后期工作，案件转交到检查官手里，检查官",
-          "poster_path": "/lI6PP0ct9PV87MQweejpBIPzWOU.jpg",
-          "backdrop_path": "/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg",
+          "overview": "乔斯达家族的数代人都有一个相同的绰号“JOJO”，他们在不同的时代与各种拥有超自然力量的反派战斗不休。",
+          "poster_path": "/v3tg5I7DkyXjSVgV0MINbNaeR12.jpg",
+          "backdrop_path": "/l2gc2dPRUPe3bAfYCRTjc6uAMmB.jpg",
           "poster_urls": [],
           "douban_id": ""
         }
@@ -9397,7 +9416,7 @@
       "items": [
         {
           "rank": 1,
-          "rank_delta": 3,
+          "rank_delta": 0,
           "title": "镀金时代 第四季",
           "original_title": "The Gilded Age",
           "year": 2026,
@@ -9421,7 +9440,7 @@
         },
         {
           "rank": 2,
-          "rank_delta": -1,
+          "rank_delta": 0,
           "title": "幻视任务",
           "original_title": "VisionQuest",
           "year": 2026,
@@ -9454,7 +9473,7 @@
           "year": 2026,
           "tmdb_id": 296244,
           "media_type": "tv",
-          "rating": 8.3,
+          "rating": 8.6,
           "genres": [
             "剧情",
             "犯罪"
@@ -9473,7 +9492,7 @@
         },
         {
           "rank": 4,
-          "rank_delta": -2,
+          "rank_delta": 0,
           "title": "青春共体 第一季",
           "original_title": "The Body",
           "year": 2026,
@@ -9523,7 +9542,7 @@
         },
         {
           "rank": 6,
-          "rank_delta": 1,
+          "rank_delta": 0,
           "title": "库比蒂诺 第一季",
           "original_title": "Cupertino",
           "year": 2026,
@@ -9547,11 +9566,11 @@
         },
         {
           "rank": 7,
-          "rank_delta": -1,
+          "rank_delta": 0,
           "title": "流人 第六季",
-          "original_title": "流星のロックマン",
+          "original_title": "潮流合伙人",
           "year": 2026,
-          "tmdb_id": 38597,
+          "tmdb_id": 100289,
           "media_type": "tv",
           "rating": 7.1,
           "genres": [
@@ -9562,9 +9581,9 @@
             "英国",
             "美国"
           ],
-          "overview": "220X年，网络技术已经不再是新鲜事物，取而代之的是，世界被电波化的网络联结在一起。尽管电脑世界和网络领航员仍然出现在《流星》之中，人类依赖它们的机会却变少了，也不再与它们相伴。三台环绕地球的大型人造卫星——冰天马、火狮子、绿青龙——驱动着",
-          "poster_path": "/iH4xNrzcyrUQCEQhJj34CUiEGFW.jpg",
-          "backdrop_path": "/8FjDqFPPFJQPfm0D1a1VgOnNtsR.jpg",
+          "overview": "爱奇艺自制的原创潮流经营体验节目。 节目由主理人吴亦凡，及合伙人杨颖Angelababy、潘玮柏、赵今麦、福克斯共赴亚洲潮流中心日本东京，经营“FOURTRY”潮流集合店。主理人和合伙 人将通过对潮店的经营表达属于中国年轻人的潮流态度，与世",
+          "poster_path": "/r6WaCHNlhkxsp88HciK4IgGOsTF.jpg",
+          "backdrop_path": "/jEXev7lQf5OCBOgQPzSZFlwIoXi.jpg",
           "poster_urls": [
             "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935313967.jpg",
             "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935313967.jpg"
@@ -9573,33 +9592,7 @@
         },
         {
           "rank": 8,
-          "rank_delta": 0,
-          "title": "怪物：丽兹·波顿的故事",
-          "original_title": "Monster: The Lizzie Borden Story",
-          "year": 2026,
-          "tmdb_id": 299939,
-          "media_type": "tv",
-          "rating": 7.3,
-          "genres": [
-            "剧情",
-            "惊悚",
-            "传记"
-          ],
-          "countries": [
-            "美国"
-          ],
-          "overview": "本季将聚焦丽兹·波顿和一起著名的血腥杀人案，“鹅妈妈童谣”里《丽兹波顿拿起斧头》所渲染的：“丽兹波顿拿起斧头/砍了她爸爸四十下/当她意识到自己做了什么/她砍了她妈妈四十一下。”\n\n波顿居住在19世纪的美国马萨诸塞州，1892年，时年33岁的",
-          "poster_path": "/4Uk0MaEEx0bO418rhM7B8gqeFPy.jpg",
-          "backdrop_path": "/gaew60NXUxok3Vmls7gkAT7lYW0.jpg",
-          "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935880473.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935880473.jpg"
-          ],
-          "douban_id": "37413245"
-        },
-        {
-          "rank": 9,
-          "rank_delta": 0,
+          "rank_delta": 1,
           "title": "伦敦只有谋杀",
           "original_title": "",
           "year": 2026,
@@ -9622,6 +9615,32 @@
             "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937588599.jpg"
           ],
           "douban_id": "37809855"
+        },
+        {
+          "rank": 9,
+          "rank_delta": -1,
+          "title": "怪物：丽兹·波顿的故事",
+          "original_title": "Monster: The Lizzie Borden Story",
+          "year": 2026,
+          "tmdb_id": 299939,
+          "media_type": "tv",
+          "rating": 7.3,
+          "genres": [
+            "剧情",
+            "惊悚",
+            "传记"
+          ],
+          "countries": [
+            "美国"
+          ],
+          "overview": "本季将聚焦丽兹·波顿和一起著名的血腥杀人案，“鹅妈妈童谣”里《丽兹波顿拿起斧头》所渲染的：“丽兹波顿拿起斧头/砍了她爸爸四十下/当她意识到自己做了什么/她砍了她妈妈四十一下。”\n\n波顿居住在19世纪的美国马萨诸塞州，1892年，时年33岁的",
+          "poster_path": "/4Uk0MaEEx0bO418rhM7B8gqeFPy.jpg",
+          "backdrop_path": "/gaew60NXUxok3Vmls7gkAT7lYW0.jpg",
+          "poster_urls": [
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935880473.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935880473.jpg"
+          ],
+          "douban_id": "37413245"
         },
         {
           "rank": 10,
@@ -9676,33 +9695,7 @@
         },
         {
           "rank": 12,
-          "rank_delta": 2,
-          "title": "指环王：力量之戒 第三季",
-          "original_title": "The Lord of the Rings: The Rings of Power",
-          "year": 2026,
-          "tmdb_id": 84773,
-          "media_type": "tv",
-          "rating": 7.4,
-          "genres": [
-            "剧情",
-            "动作",
-            "奇幻"
-          ],
-          "countries": [
-            "美国"
-          ],
-          "overview": "强大的力量锻造成型，王国辉煌崛起又陨落成尘，让人意想不到的英雄遭受考验，而强大的反派势要让整个世界蒙上黑暗。\n\n一组为人熟悉的人物和全新的角色，他们必须对抗邪恶势力在中土世界再度崛起。从迷雾山脉的最深处、林顿壮丽的森林、努曼诺尔的海岛王国到",
-          "poster_path": "/x4puqjv2DJL5JnicLzEl8YmEkNc.jpg",
-          "backdrop_path": "/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
-          "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936827360.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936827360.jpg"
-          ],
-          "douban_id": "36801678"
-        },
-        {
-          "rank": 13,
-          "rank_delta": -1,
+          "rank_delta": 1,
           "title": "魔女嘉莉 第一季",
           "original_title": "Carrie",
           "year": 2026,
@@ -9727,8 +9720,34 @@
           "douban_id": "37083974"
         },
         {
+          "rank": 13,
+          "rank_delta": 11,
+          "title": "12 12 12",
+          "original_title": "12 12 12",
+          "year": 2026,
+          "tmdb_id": 254630,
+          "media_type": "tv",
+          "rating": 6.4,
+          "genres": [
+            "剧情",
+            "惊悚",
+            "犯罪"
+          ],
+          "countries": [
+            "美国"
+          ],
+          "overview": "一宗劫案，经历12个月密谋、12小时行动。盗贼若在12天内逃过法网，就会从此逍遥法外。故事横跨三条惊心动魄的时间线，一名联邦探员与一名职业罪犯在欧洲展开生死追逐。",
+          "poster_path": "/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+          "backdrop_path": "/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
+          "poster_urls": [
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936648118.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936648118.jpg"
+          ],
+          "douban_id": "36894893"
+        },
+        {
           "rank": 14,
-          "rank_delta": -1,
+          "rank_delta": 0,
           "title": "银翼杀手2099",
           "original_title": "Blade Runner 2099",
           "year": 2026,
@@ -9755,31 +9774,58 @@
         },
         {
           "rank": 15,
-          "rank_delta": 0,
-          "title": "伊甸园之东",
-          "original_title": "East of Eden",
+          "rank_delta": -3,
+          "title": "指环王：力量之戒 第三季",
+          "original_title": "The Lord of the Rings: The Rings of Power",
           "year": 2026,
-          "tmdb_id": 258165,
+          "tmdb_id": 84773,
           "media_type": "tv",
-          "rating": 7.8,
+          "rating": 7.4,
           "genres": [
-            "剧情"
+            "剧情",
+            "动作",
+            "奇幻"
           ],
           "countries": [
             "美国"
           ],
-          "overview": "这部剧集对史坦贝克的经典之作进行了全新诠释，讲述特拉斯克家族跨越数代的传奇故事，特别聚焦于那个难以磨灭的反英雄人物——凯茜·埃姆斯。",
-          "poster_path": "/slYjlpkFnaCSZJICqj2G158Eoqg.jpg",
-          "backdrop_path": "/4NTBRl66VLpp5N88wxPaxpvwRMj.jpg",
+          "overview": "强大的力量锻造成型，王国辉煌崛起又陨落成尘，让人意想不到的英雄遭受考验，而强大的反派势要让整个世界蒙上黑暗。\n\n一组为人熟悉的人物和全新的角色，他们必须对抗邪恶势力在中土世界再度崛起。从迷雾山脉的最深处、林顿壮丽的森林、努曼诺尔的海岛王国到",
+          "poster_path": "/x4puqjv2DJL5JnicLzEl8YmEkNc.jpg",
+          "backdrop_path": "/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
           "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2932395369.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2932395369.jpg"
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936827360.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936827360.jpg"
           ],
-          "douban_id": "35936742"
+          "douban_id": "36801678"
         },
         {
           "rank": 16,
-          "rank_delta": 1,
+          "rank_delta": 3,
+          "title": "嗜血法医：杀魔复生 第二季",
+          "original_title": "Dexter: Resurrection",
+          "year": 2026,
+          "tmdb_id": 259909,
+          "media_type": "tv",
+          "rating": 9.1,
+          "genres": [
+            "剧情",
+            "犯罪"
+          ],
+          "countries": [
+            "美国"
+          ],
+          "overview": "迈阿密血迹分析师德克斯特·摩根以连环杀手为目标，在隐藏真实身份的同时，继续遵循自己的杀戮准则，并面对儿子哈里森及过往带来的种种纠葛。",
+          "poster_path": "/7VEnzLC07bIlOtSxnNKrXd5vMWO.jpg",
+          "backdrop_path": "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+          "poster_urls": [
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936372578.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936372578.jpg"
+          ],
+          "douban_id": "37412992"
+        },
+        {
+          "rank": 17,
+          "rank_delta": -1,
           "title": "黑帮领地 第二季",
           "original_title": "MobLand",
           "year": 2026,
@@ -9803,8 +9849,57 @@
           "douban_id": "37403692"
         },
         {
-          "rank": 17,
-          "rank_delta": 1,
+          "rank": 18,
+          "rank_delta": -3,
+          "title": "伊甸园之东",
+          "original_title": "East of Eden",
+          "year": 2026,
+          "tmdb_id": 258165,
+          "media_type": "tv",
+          "rating": 7.8,
+          "genres": [
+            "剧情"
+          ],
+          "countries": [
+            "美国"
+          ],
+          "overview": "这部剧集对史坦贝克的经典之作进行了全新诠释，讲述特拉斯克家族跨越数代的传奇故事，特别聚焦于那个难以磨灭的反英雄人物——凯茜·埃姆斯。",
+          "poster_path": "/slYjlpkFnaCSZJICqj2G158Eoqg.jpg",
+          "backdrop_path": "/4NTBRl66VLpp5N88wxPaxpvwRMj.jpg",
+          "poster_urls": [
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2932395369.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2932395369.jpg"
+          ],
+          "douban_id": "35936742"
+        },
+        {
+          "rank": 19,
+          "rank_delta": -1,
+          "title": "一支叫西班牙的球队：世界冠军",
+          "original_title": "Un equipo llamado España: Campeones del mundo 2026",
+          "year": 2026,
+          "tmdb_id": 345397,
+          "media_type": "tv",
+          "rating": 8.9,
+          "genres": [
+            "纪录片",
+            "运动"
+          ],
+          "countries": [
+            "西班牙"
+          ],
+          "overview": "西班牙队出征2026年世界杯，目标只有一个：夺取队史第二座世界杯冠军奖杯。在一个多月的时间里，我们深入幕后，全程跟拍路易斯·德拉富恩特及其麾下的26名球员；我们得以进入更衣室，捕捉那些不为人知的关键瞬间——正是这些时刻，将决定他们本届世界杯",
+          "poster_path": "/ya84NwhfY3kwSgxnCc10BENBhcz.jpg",
+          "backdrop_path": "/zDLKDTG6ZW5QB5sLFkeSqjATuxc.jpg",
+          "poster_urls": [
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938235972.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938235972.jpg"
+          ],
+          "douban_id": "39110075"
+        },
+        {
+          "rank": 20,
+          "rank_delta": -3,
           "title": "终极名单 第二季",
           "original_title": "The Terminal List: Dark Wolf",
           "year": 2026,
@@ -9829,58 +9924,34 @@
           "douban_id": "36227197"
         },
         {
-          "rank": 18,
-          "rank_delta": 1,
-          "title": "一支叫西班牙的球队：世界冠军",
-          "original_title": "Un equipo llamado España: Campeones del mundo 2026",
+          "rank": 21,
+          "rank_delta": 4,
+          "title": "夜行杀机 第一季",
+          "original_title": "Nocturne",
           "year": 2026,
-          "tmdb_id": 345397,
+          "tmdb_id": 292741,
           "media_type": "tv",
-          "rating": 9.0,
-          "genres": [
-            "纪录片",
-            "运动"
-          ],
-          "countries": [
-            "西班牙"
-          ],
-          "overview": "西班牙队出征2026年世界杯，目标只有一个：夺取队史第二座世界杯冠军奖杯。在一个多月的时间里，我们深入幕后，全程跟拍路易斯·德拉富恩特及其麾下的26名球员；我们得以进入更衣室，捕捉那些不为人知的关键瞬间——正是这些时刻，将决定他们本届世界杯",
-          "poster_path": "/ya84NwhfY3kwSgxnCc10BENBhcz.jpg",
-          "backdrop_path": "/zDLKDTG6ZW5QB5sLFkeSqjATuxc.jpg",
-          "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938235972.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938235972.jpg"
-          ],
-          "douban_id": "39110075"
-        },
-        {
-          "rank": 19,
-          "rank_delta": -3,
-          "title": "嗜血法医：杀魔复生 第二季",
-          "original_title": "Dexter: Resurrection",
-          "year": 2026,
-          "tmdb_id": 259909,
-          "media_type": "tv",
-          "rating": 9.1,
+          "rating": 6.9,
           "genres": [
             "剧情",
-            "犯罪"
+            "动作",
+            "悬疑"
           ],
           "countries": [
             "美国"
           ],
-          "overview": "迈阿密血迹分析师德克斯特·摩根以连环杀手为目标，在隐藏真实身份的同时，继续遵循自己的杀戮准则，并面对儿子哈里森及过往带来的种种纠葛。",
-          "poster_path": "/7VEnzLC07bIlOtSxnNKrXd5vMWO.jpg",
-          "backdrop_path": "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+          "overview": "恶名昭彰的连环杀手尤里克·沃尔特的一名受害者意外生还，警探乔纳·林分秒必争务求找出唯一仍然失踪的人，同时他的徒弟萨加·鲍尔则充当卧底，试图从杀手身上获得答案。改编自拉尔斯·克卜勒的小说《拉撒路》和《睡魔》。",
+          "poster_path": "/8mUgCj3ucAt2gzf5lb23EfM2HjH.jpg",
+          "backdrop_path": "/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
           "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936372578.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936372578.jpg"
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936243002.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936243002.jpg"
           ],
-          "douban_id": "37412992"
+          "douban_id": "36229588"
         },
         {
-          "rank": 20,
-          "rank_delta": 3,
+          "rank": 22,
+          "rank_delta": -2,
           "title": "水晶湖 第一季",
           "original_title": "Crystal Lake",
           "year": 2026,
@@ -9903,39 +9974,38 @@
           "douban_id": "37274570"
         },
         {
-          "rank": 21,
-          "rank_delta": -1,
-          "title": "校园接送恋曲 第一季",
-          "original_title": "Campus Drivers",
+          "rank": 23,
+          "rank_delta": null,
+          "title": "贵族高中：我们之间的鸿沟 第三季",
+          "original_title": "Maxton Hall – Die Welt zwischen uns",
           "year": 2026,
-          "tmdb_id": 303044,
+          "tmdb_id": 250670,
           "media_type": "tv",
-          "rating": 6.7,
+          "rating": 8.3,
           "genres": [
-            "剧情",
-            "爱情"
+            "剧情"
           ],
           "countries": [
-            "法国"
+            "德国"
           ],
-          "overview": "改编自法国作家 C.S. Quill 创作的同名系列小说。露易丝和她一生的挚爱麦克斯来到了贝尔罗斯。莱恩是校园里最火的应用\"校园司机\"的创始人，以从不与人产生感情牵绊而闻名。他们的人生轨迹原本不该有交集，但有些相遇会改变一切，重新揭开旧日伤",
-          "poster_path": "/iKvLvUrwLo34FeNVH72y6ONGChS.jpg",
-          "backdrop_path": "/oaWJm4brEMSWBmQIB73DFxsU683.jpg",
+          "overview": "改编自德国作家莫娜·卡斯滕的《拯救你》三部曲。出身普通家庭的奖学金生鲁比·贝尔进入贵族私立学校马克斯顿霍尔就读，一心希望考入牛津大学。一次意外让她撞破豪门继承人詹姆斯·博福特的秘密，两人因此产生交集。尽管身份悬殊，他们却逐渐陷入爱情。",
+          "poster_path": "/wwbkgshCd8uKslOG5iEyI4gPQMg.jpg",
+          "backdrop_path": "/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
           "poster_urls": [
-            "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2936440106.jpg",
-            "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2936440106.jpg"
+            "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2936411306.jpg",
+            "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2936411306.jpg"
           ],
-          "douban_id": "38360996"
+          "douban_id": "37384503"
         },
         {
-          "rank": 22,
-          "rank_delta": 0,
+          "rank": 24,
+          "rank_delta": -2,
           "title": "好女儿",
           "original_title": "The Good Daughter",
           "year": 2026,
           "tmdb_id": 249565,
           "media_type": "tv",
-          "rating": 7.6,
+          "rating": 7.7,
           "genres": [
             "剧情",
             "惊悚",
@@ -9954,39 +10024,14 @@
           "douban_id": "36820520"
         },
         {
-          "rank": 23,
-          "rank_delta": -2,
-          "title": "头条背后：琼贝妮·拉姆齐谋杀案",
-          "original_title": "The Murder of JonBenét Ramsey",
+          "rank": 25,
+          "rank_delta": null,
+          "title": "造雨人 第二季",
+          "original_title": "The Rainmaker",
           "year": 2026,
-          "tmdb_id": 270596,
+          "tmdb_id": 256711,
           "media_type": "tv",
-          "rating": 6.6,
-          "genres": [
-            "剧情",
-            "犯罪"
-          ],
-          "countries": [
-            "美国"
-          ],
-          "overview": "女儿遇害后，佩茜和约翰·拉姆齐在悲痛中承受着外界的审视与质疑，而一场漏洞百出的调查也在各方冲突和媒体狂热的裹挟下逐渐失控。",
-          "poster_path": "/eWA3mbTQx1kTvo70cwYSiJmq3BY.jpg",
-          "backdrop_path": "/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
-          "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937771542.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937771542.jpg"
-          ],
-          "douban_id": "36806761"
-        },
-        {
-          "rank": 24,
-          "rank_delta": 0,
-          "title": "12 12 12",
-          "original_title": "12 12 12",
-          "year": 2026,
-          "tmdb_id": 254630,
-          "media_type": "tv",
-          "rating": 6.4,
+          "rating": 8.1,
           "genres": [
             "剧情",
             "惊悚",
@@ -9995,40 +10040,14 @@
           "countries": [
             "美国"
           ],
-          "overview": "一宗劫案，经历12个月密谋、12小时行动。盗贼若在12天内逃过法网，就会从此逍遥法外。故事横跨三条惊心动魄的时间线，一名联邦探员与一名职业罪犯在欧洲展开生死追逐。",
-          "poster_path": "/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-          "backdrop_path": "/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
+          "overview": "改编自约翰·格里森姆的同名小说。年轻律师鲁迪·贝勒与布鲁瑟·斯通、迪克·希夫莱特联手，在复杂的法律纠纷中挑战强大势力，揭露案件背后的阴谋，在法庭上为委托人争取正义。",
+          "poster_path": "/vGS1c4kCI4NnWGsDiflgq8EGyQx.jpg",
+          "backdrop_path": "/hDJbcLaY3YU7BaJDVE70gMyOdV6.jpg",
           "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936648118.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936648118.jpg"
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935674182.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935674182.jpg"
           ],
-          "douban_id": "36894893"
-        },
-        {
-          "rank": 25,
-          "rank_delta": null,
-          "title": "夜行杀机 第一季",
-          "original_title": "Nocturne",
-          "year": 2026,
-          "tmdb_id": 292741,
-          "media_type": "tv",
-          "rating": 7.0,
-          "genres": [
-            "剧情",
-            "动作",
-            "悬疑"
-          ],
-          "countries": [
-            "美国"
-          ],
-          "overview": "恶名昭彰的连环杀手尤里克·沃尔特的一名受害者意外生还，警探乔纳·林分秒必争务求找出唯一仍然失踪的人，同时他的徒弟萨加·鲍尔则充当卧底，试图从杀手身上获得答案。改编自拉尔斯·克卜勒的小说《拉撒路》和《睡魔》。",
-          "poster_path": "/8mUgCj3ucAt2gzf5lb23EfM2HjH.jpg",
-          "backdrop_path": "/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
-          "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936243002.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936243002.jpg"
-          ],
-          "douban_id": "36229588"
+          "douban_id": "37806465"
         }
       ]
     },
@@ -10070,9 +10089,9 @@
           "rank": 2,
           "rank_delta": 0,
           "title": "流人 第六季",
-          "original_title": "流星のロックマン",
+          "original_title": "潮流合伙人",
           "year": 2026,
-          "tmdb_id": 38597,
+          "tmdb_id": 100289,
           "media_type": "tv",
           "rating": 7.1,
           "genres": [
@@ -10083,9 +10102,9 @@
             "英国",
             "美国"
           ],
-          "overview": "220X年，网络技术已经不再是新鲜事物，取而代之的是，世界被电波化的网络联结在一起。尽管电脑世界和网络领航员仍然出现在《流星》之中，人类依赖它们的机会却变少了，也不再与它们相伴。三台环绕地球的大型人造卫星——冰天马、火狮子、绿青龙——驱动着",
-          "poster_path": "/iH4xNrzcyrUQCEQhJj34CUiEGFW.jpg",
-          "backdrop_path": "/8FjDqFPPFJQPfm0D1a1VgOnNtsR.jpg",
+          "overview": "爱奇艺自制的原创潮流经营体验节目。 节目由主理人吴亦凡，及合伙人杨颖Angelababy、潘玮柏、赵今麦、福克斯共赴亚洲潮流中心日本东京，经营“FOURTRY”潮流集合店。主理人和合伙 人将通过对潮店的经营表达属于中国年轻人的潮流态度，与世",
+          "poster_path": "/r6WaCHNlhkxsp88HciK4IgGOsTF.jpg",
+          "backdrop_path": "/jEXev7lQf5OCBOgQPzSZFlwIoXi.jpg",
           "poster_urls": [
             "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935313967.jpg",
             "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935313967.jpg"
@@ -10112,14 +10131,39 @@
           "poster_path": "/aiUV408gBo2yuKhLg5YoVs3Z6TU.jpg",
           "backdrop_path": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
           "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937070469.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937070469.jpg"
+            "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2938395351.jpg",
+            "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2938395351.jpg"
           ],
           "douban_id": "37070173"
         },
         {
           "rank": 4,
-          "rank_delta": 0,
+          "rank_delta": 2,
+          "title": "万物生灵 第七季",
+          "original_title": "All Creatures Great & Small",
+          "year": 2026,
+          "tmdb_id": 108255,
+          "media_type": "tv",
+          "rating": 9.1,
+          "genres": [
+            "剧情",
+            "喜剧"
+          ],
+          "countries": [
+            "英国"
+          ],
+          "overview": "改编自英国兽医、作家詹姆斯·赫里奥特的系列作品，故事从1937年开始，随着时间推进至二战结束。1930年代的约克郡，年轻兽医詹姆斯·赫里奥特来到乡间，在法农兄弟经营的兽医诊所工作。他与同事、农户及各种动物共同经历生活、爱情、战争与离别。",
+          "poster_path": "/l4ILps4izoFtPZccwtM5rxTByk3.jpg",
+          "backdrop_path": "/zWOhdkAgyo0HVDDHE5ZsztaPtCQ.jpg",
+          "poster_urls": [
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936108030.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936108030.jpg"
+          ],
+          "douban_id": "37433948"
+        },
+        {
+          "rank": 5,
+          "rank_delta": -1,
           "title": "斯特莱克探案集：奔跑的坟墓",
           "original_title": "Strike",
           "year": 2026,
@@ -10144,8 +10188,8 @@
           "douban_id": "37110833"
         },
         {
-          "rank": 5,
-          "rank_delta": 0,
+          "rank": 6,
+          "rank_delta": -1,
           "title": "蜜谍",
           "original_title": "Honey",
           "year": 2026,
@@ -10169,31 +10213,6 @@
             "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938408822.jpg"
           ],
           "douban_id": "35857367"
-        },
-        {
-          "rank": 6,
-          "rank_delta": 0,
-          "title": "万物生灵 第七季",
-          "original_title": "All Creatures Great & Small",
-          "year": 2026,
-          "tmdb_id": 108255,
-          "media_type": "tv",
-          "rating": 9.1,
-          "genres": [
-            "剧情",
-            "喜剧"
-          ],
-          "countries": [
-            "英国"
-          ],
-          "overview": "改编自英国兽医、作家詹姆斯·赫里奥特的系列作品，故事从1937年开始，随着时间推进至二战结束。1930年代的约克郡，年轻兽医詹姆斯·赫里奥特来到乡间，在法农兄弟经营的兽医诊所工作。他与同事、农户及各种动物共同经历生活、爱情、战争与离别。",
-          "poster_path": "/l4ILps4izoFtPZccwtM5rxTByk3.jpg",
-          "backdrop_path": "/zWOhdkAgyo0HVDDHE5ZsztaPtCQ.jpg",
-          "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936108030.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936108030.jpg"
-          ],
-          "douban_id": "37433948"
         },
         {
           "rank": 7,
@@ -10349,7 +10368,7 @@
         },
         {
           "rank": 13,
-          "rank_delta": 1,
+          "rank_delta": 0,
           "title": "律界战争 第一季",
           "original_title": "WAR",
           "year": 2026,
@@ -10374,32 +10393,7 @@
         },
         {
           "rank": 14,
-          "rank_delta": -1,
-          "title": "嫌疑爱人",
-          "original_title": "The Blame",
-          "year": 2026,
-          "tmdb_id": 319851,
-          "media_type": "tv",
-          "rating": 7.3,
-          "genres": [
-            "惊悚",
-            "犯罪"
-          ],
-          "countries": [
-            "英国"
-          ],
-          "overview": "一名青少年花样滑冰运动员遇害后，两名警探踏上一条黑暗而危险的调查之路，最终不得不将矛头指向自己的警队。",
-          "poster_path": "/50xR19XqlafgJ1kM74Ebi7tyCDF.jpg",
-          "backdrop_path": "/s5LxNwZbxxAXzycv3EOCe1NeslO.jpg",
-          "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937091208.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937091208.jpg"
-          ],
-          "douban_id": "37344486"
-        },
-        {
-          "rank": 15,
-          "rank_delta": 0,
+          "rank_delta": 1,
           "title": "警之光 第四季",
           "original_title": "Blue Lights",
           "year": 2026,
@@ -10423,8 +10417,8 @@
           "douban_id": "36781597"
         },
         {
-          "rank": 16,
-          "rank_delta": null,
+          "rank": 15,
+          "rank_delta": 1,
           "title": "金银岛",
           "original_title": "Treasure Island",
           "year": 2026,
@@ -10449,8 +10443,8 @@
           "douban_id": "38368248"
         },
         {
-          "rank": 17,
-          "rank_delta": 0,
+          "rank": 16,
+          "rank_delta": 1,
           "title": "翠鸟谋杀案",
           "original_title": "Marble Hall Murders",
           "year": 2026,
@@ -10475,8 +10469,8 @@
           "douban_id": "37218278"
         },
         {
-          "rank": 18,
-          "rank_delta": 0,
+          "rank": 17,
+          "rank_delta": 1,
           "title": "扯淡电影史",
           "original_title": "Cunk on Cinema",
           "year": 2026,
@@ -10498,6 +10492,32 @@
             "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937797772.jpg"
           ],
           "douban_id": "38422419"
+        },
+        {
+          "rank": 18,
+          "rank_delta": 2,
+          "title": "神探夏洛克 第一季",
+          "original_title": "Sherlock",
+          "year": 2010,
+          "tmdb_id": 19885,
+          "media_type": "tv",
+          "rating": 9.5,
+          "genres": [
+            "剧情",
+            "悬疑",
+            "犯罪"
+          ],
+          "countries": [
+            "英国"
+          ],
+          "overview": "改编自阿瑟·柯南·道尔创作的侦探小说《福尔摩斯探案集》。在21世纪的伦敦，退伍军医约翰·华生与天才侦探夏洛克·福尔摩斯相遇并成为搭档，两人凭借各自的能力联手破解一系列离奇案件。",
+          "poster_path": "/qb77352yrXWMnTx5zSPAoqRHHha.jpg",
+          "backdrop_path": "/8rvLEmdI4gLrMO1rLqbNdnNcPFE.jpg",
+          "poster_urls": [
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p1461954452.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p1461954452.jpg"
+          ],
+          "douban_id": "3986493"
         },
         {
           "rank": 19,
@@ -10526,29 +10546,28 @@
         },
         {
           "rank": 20,
-          "rank_delta": 0,
-          "title": "神探夏洛克 第一季",
-          "original_title": "Sherlock",
-          "year": 2010,
-          "tmdb_id": 19885,
+          "rank_delta": null,
+          "title": "踮起脚尖",
+          "original_title": "Tip Toe",
+          "year": 2026,
+          "tmdb_id": 286617,
           "media_type": "tv",
-          "rating": 9.5,
+          "rating": 9.0,
           "genres": [
             "剧情",
-            "悬疑",
-            "犯罪"
+            "惊悚"
           ],
           "countries": [
             "英国"
           ],
-          "overview": "改编自阿瑟·柯南·道尔创作的侦探小说《福尔摩斯探案集》。在21世纪的伦敦，退伍军医约翰·华生与天才侦探夏洛克·福尔摩斯相遇并成为搭档，两人凭借各自的能力联手破解一系列离奇案件。",
-          "poster_path": "/qb77352yrXWMnTx5zSPAoqRHHha.jpg",
-          "backdrop_path": "/8rvLEmdI4gLrMO1rLqbNdnNcPFE.jpg",
+          "overview": "电工克莱夫与邻居利奥及一位LGBTQ+酒吧老板之间的关系迅速恶化，起因是利奥被锁在门外时，克莱夫允许他使用了手机。本剧由拉塞尔·T·戴维斯创作，共五集。",
+          "poster_path": "/Amo8TyKaRBk5iMJVFOcwfLTEMsX.jpg",
+          "backdrop_path": "/8oPvHyKO9wjs8ZDyDlq270r3OKu.jpg",
           "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p1461954452.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p1461954452.jpg"
+            "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935666066.jpg",
+            "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2935666066.jpg"
           ],
-          "douban_id": "3986493"
+          "douban_id": "37235098"
         }
       ]
     },
@@ -10585,31 +10604,7 @@
         },
         {
           "rank": 2,
-          "rank_delta": 0,
-          "title": "此刻的生活",
-          "original_title": "此刻的生活",
-          "year": 2026,
-          "tmdb_id": 304083,
-          "media_type": "tv",
-          "rating": 5.9,
-          "genres": [
-            "剧情"
-          ],
-          "countries": [
-            "中国大陆"
-          ],
-          "overview": "北京中产夫妻陈岩与宋河为提升家庭生活品质，决定贷款购买别墅。精于投资的陈岩借此进入上流社交圈，却逐渐发现光鲜生活背后的种种隐情。",
-          "poster_path": "/fAbq9BIAipy7NrxX6nPJS0zGNbI.jpg",
-          "backdrop_path": "/k9KsRE7JHrzg1Hb7tfLNxOFF7CL.jpg",
-          "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937989359.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937989359.jpg"
-          ],
-          "douban_id": "36449466"
-        },
-        {
-          "rank": 3,
-          "rank_delta": 0,
+          "rank_delta": 1,
           "title": "两京十五日",
           "original_title": "两京十五日",
           "year": 2026,
@@ -10633,6 +10628,32 @@
           "douban_id": "35235320"
         },
         {
+          "rank": 3,
+          "rank_delta": 6,
+          "title": "隐瞒之事",
+          "original_title": "隐瞒之事",
+          "year": 2026,
+          "tmdb_id": 254364,
+          "media_type": "tv",
+          "rating": 9.0,
+          "genres": [
+            "剧情",
+            "爱情",
+            "悬疑"
+          ],
+          "countries": [
+            "中国大陆"
+          ],
+          "overview": "以爱为由隐匿故事真相，敌对博弈试探真情假意，暗潮涌动中如何窥见真心？",
+          "poster_path": "/6yqLx6PUdKptrjfgKIAfpGCZex6.jpg",
+          "backdrop_path": "/h6DWV2OsrX6Bzg7ngZKg3CsWs68.jpg",
+          "poster_urls": [
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2921305953.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2921305953.jpg"
+          ],
+          "douban_id": "36528284"
+        },
+        {
           "rank": 4,
           "rank_delta": 0,
           "title": "新聊斋",
@@ -10640,7 +10661,7 @@
           "year": 2026,
           "tmdb_id": 284200,
           "media_type": "tv",
-          "rating": 7.7,
+          "rating": 7.8,
           "genres": [
             "剧情",
             "爱情",
@@ -10660,29 +10681,27 @@
         },
         {
           "rank": 5,
-          "rank_delta": 0,
-          "title": "疾风劲草",
-          "original_title": "疾风劲草",
+          "rank_delta": -3,
+          "title": "此刻的生活",
+          "original_title": "此刻的生活",
           "year": 2026,
-          "tmdb_id": 300451,
+          "tmdb_id": 304083,
           "media_type": "tv",
-          "rating": 6.6,
+          "rating": 5.9,
           "genres": [
-            "剧情",
-            "悬疑",
-            "犯罪"
+            "剧情"
           ],
           "countries": [
             "中国大陆"
           ],
-          "overview": "该剧以国安战线的运筹帷幄为主线，讲述了平凡的通讯销售员沈放，曾因为父亲治病误入境外安保机构，假死脱身后隐匿市井生活十余年，最终在国家安全机关引导下配合侦破“青芜计划”，守护国家机密、重归安稳生活的故事。",
-          "poster_path": "/dci4QWWraGDgVFIHzQBa2wx8JaA.jpg",
-          "backdrop_path": "/7bS7XLNAZIBAEohIQd0al6rFx4b.jpg",
+          "overview": "北京中产夫妻陈岩与宋河为提升家庭生活品质，决定贷款购买别墅。精于投资的陈岩借此进入上流社交圈，却逐渐发现光鲜生活背后的种种隐情。",
+          "poster_path": "/fAbq9BIAipy7NrxX6nPJS0zGNbI.jpg",
+          "backdrop_path": "/k9KsRE7JHrzg1Hb7tfLNxOFF7CL.jpg",
           "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937884538.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937884538.jpg"
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937989359.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937989359.jpg"
           ],
-          "douban_id": "37463990"
+          "douban_id": "36449466"
         },
         {
           "rank": 6,
@@ -10711,7 +10730,33 @@
         },
         {
           "rank": 7,
-          "rank_delta": 2,
+          "rank_delta": -2,
+          "title": "疾风劲草",
+          "original_title": "疾风劲草",
+          "year": 2026,
+          "tmdb_id": 300451,
+          "media_type": "tv",
+          "rating": 6.6,
+          "genres": [
+            "剧情",
+            "悬疑",
+            "犯罪"
+          ],
+          "countries": [
+            "中国大陆"
+          ],
+          "overview": "该剧以国安战线的运筹帷幄为主线，讲述了平凡的通讯销售员沈放，曾因为父亲治病误入境外安保机构，假死脱身后隐匿市井生活十余年，最终在国家安全机关引导下配合侦破“青芜计划”，守护国家机密、重归安稳生活的故事。",
+          "poster_path": "/dci4QWWraGDgVFIHzQBa2wx8JaA.jpg",
+          "backdrop_path": "/7bS7XLNAZIBAEohIQd0al6rFx4b.jpg",
+          "poster_urls": [
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937884538.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937884538.jpg"
+          ],
+          "douban_id": "37463990"
+        },
+        {
+          "rank": 8,
+          "rank_delta": -1,
           "title": "小城良方",
           "original_title": "小城良方",
           "year": 2026,
@@ -10734,8 +10779,8 @@
           "douban_id": "36675942"
         },
         {
-          "rank": 8,
-          "rank_delta": 0,
+          "rank": 9,
+          "rank_delta": -1,
           "title": "今天是太阳雨",
           "original_title": "今天是太阳雨",
           "year": 2026,
@@ -10759,60 +10804,8 @@
           "douban_id": "36689621"
         },
         {
-          "rank": 9,
-          "rank_delta": 1,
-          "title": "隐瞒之事",
-          "original_title": "隐瞒之事",
-          "year": 2026,
-          "tmdb_id": 254364,
-          "media_type": "tv",
-          "rating": 9.0,
-          "genres": [
-            "剧情",
-            "爱情",
-            "悬疑"
-          ],
-          "countries": [
-            "中国大陆"
-          ],
-          "overview": "以爱为由隐匿故事真相，敌对博弈试探真情假意，暗潮涌动中如何窥见真心？",
-          "poster_path": "/6yqLx6PUdKptrjfgKIAfpGCZex6.jpg",
-          "backdrop_path": "/h6DWV2OsrX6Bzg7ngZKg3CsWs68.jpg",
-          "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2921305953.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2921305953.jpg"
-          ],
-          "douban_id": "36528284"
-        },
-        {
           "rank": 10,
-          "rank_delta": -3,
-          "title": "火场追凶",
-          "original_title": "火场追凶",
-          "year": 2026,
-          "tmdb_id": 254480,
-          "media_type": "tv",
-          "rating": 8.0,
-          "genres": [
-            "剧情",
-            "悬疑",
-            "犯罪"
-          ],
-          "countries": [
-            "中国大陆"
-          ],
-          "overview": "青都市消防支队的火灾调查员俞瞳，初上任就遇到离奇的湖中自燃案，用高超的火场调查手段震住了协同调查的天才刑警林耀耀。两人性格迥异却又必须联合办案，自此携手侦破多起火场奇案。随着彼此了解的加深，俞瞳表象之下的另一面也开始浮现，深埋在他心底的一桩",
-          "poster_path": "/xOwZ8FaIiYUqqbnpY3vYi9alIrv.jpg",
-          "backdrop_path": "/yRx6ufbdq4xsvEMMOSrBNV1qlna.jpg",
-          "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938188902.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938188902.jpg"
-          ],
-          "douban_id": "36779981"
-        },
-        {
-          "rank": 11,
-          "rank_delta": 0,
+          "rank_delta": 1,
           "title": "蒸蒸日上",
           "original_title": "蒸蒸日上",
           "year": 2026,
@@ -10836,8 +10829,8 @@
           "douban_id": "37296949"
         },
         {
-          "rank": 12,
-          "rank_delta": 0,
+          "rank": 11,
+          "rank_delta": 1,
           "title": "嫁金钗",
           "original_title": "嫁金钗",
           "year": 2026,
@@ -10860,6 +10853,32 @@
             "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936594583.jpg"
           ],
           "douban_id": "37191789"
+        },
+        {
+          "rank": 12,
+          "rank_delta": -2,
+          "title": "火场追凶",
+          "original_title": "火场追凶",
+          "year": 2026,
+          "tmdb_id": 254480,
+          "media_type": "tv",
+          "rating": 8.0,
+          "genres": [
+            "剧情",
+            "悬疑",
+            "犯罪"
+          ],
+          "countries": [
+            "中国大陆"
+          ],
+          "overview": "青都市消防支队的火灾调查员俞瞳，初上任就遇到离奇的湖中自燃案，用高超的火场调查手段震住了协同调查的天才刑警林耀耀。两人性格迥异却又必须联合办案，自此携手侦破多起火场奇案。随着彼此了解的加深，俞瞳表象之下的另一面也开始浮现，深埋在他心底的一桩",
+          "poster_path": "/xOwZ8FaIiYUqqbnpY3vYi9alIrv.jpg",
+          "backdrop_path": "/yRx6ufbdq4xsvEMMOSrBNV1qlna.jpg",
+          "poster_urls": [
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938188902.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938188902.jpg"
+          ],
+          "douban_id": "36779981"
         },
         {
           "rank": 13,
@@ -10914,7 +10933,32 @@
         },
         {
           "rank": 15,
-          "rank_delta": 1,
+          "rank_delta": 4,
+          "title": "请再好好活1次",
+          "original_title": "",
+          "year": 2026,
+          "tmdb_id": 0,
+          "media_type": "tv",
+          "rating": 0.0,
+          "genres": [
+            "喜剧",
+            "科幻"
+          ],
+          "countries": [
+            "中国大陆"
+          ],
+          "overview": "",
+          "poster_path": "",
+          "backdrop_path": "",
+          "poster_urls": [
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938341779.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938341779.jpg"
+          ],
+          "douban_id": "37561649"
+        },
+        {
+          "rank": 16,
+          "rank_delta": -1,
           "title": "余红旧事",
           "original_title": "余红旧事",
           "year": 2026,
@@ -10938,8 +10982,8 @@
           "douban_id": "37560173"
         },
         {
-          "rank": 16,
-          "rank_delta": 1,
+          "rank": 17,
+          "rank_delta": -1,
           "title": "古乐风华录",
           "original_title": "古乐风华录",
           "year": 2026,
@@ -10961,30 +11005,6 @@
             "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2922758741.jpg"
           ],
           "douban_id": "35235327"
-        },
-        {
-          "rank": 17,
-          "rank_delta": -2,
-          "title": "多喜一家人",
-          "original_title": "多喜一家人",
-          "year": 2026,
-          "tmdb_id": 294498,
-          "media_type": "tv",
-          "rating": 5.5,
-          "genres": [
-            "家庭"
-          ],
-          "countries": [
-            "中国大陆"
-          ],
-          "overview": "2008年中国经济腾飞的时代，生活在胶东半岛的赛多喜一家迎来了生活剧变，一笔不菲的拆迁款将赛家原本的沉疴旧疾放到了台面上：跋扈专制的父亲赛多喜为维护自己的家庭统治地位搅得儿女鸡飞狗跳，赛家的五对儿女又是五幅众生相，而突如其来的变故让赛多喜“",
-          "poster_path": "/oEHYm8uzdqbfD5aIe1YBJLq2ko3.jpg",
-          "backdrop_path": "/4FvpXjrYGlzoVL2H4WP4iUaFMPm.jpg",
-          "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937033477.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937033477.jpg"
-          ],
-          "douban_id": "36155994"
         },
         {
           "rank": 18,
@@ -11013,31 +11033,56 @@
         },
         {
           "rank": 19,
-          "rank_delta": null,
-          "title": "请再好好活1次",
-          "original_title": "",
+          "rank_delta": -2,
+          "title": "多喜一家人",
+          "original_title": "多喜一家人",
           "year": 2026,
-          "tmdb_id": 0,
+          "tmdb_id": 294498,
           "media_type": "tv",
-          "rating": 0.0,
+          "rating": 5.5,
           "genres": [
-            "喜剧",
-            "科幻"
+            "家庭"
           ],
           "countries": [
             "中国大陆"
           ],
-          "overview": "",
-          "poster_path": "",
-          "backdrop_path": "",
+          "overview": "2008年中国经济腾飞的时代，生活在胶东半岛的赛多喜一家迎来了生活剧变，一笔不菲的拆迁款将赛家原本的沉疴旧疾放到了台面上：跋扈专制的父亲赛多喜为维护自己的家庭统治地位搅得儿女鸡飞狗跳，赛家的五对儿女又是五幅众生相，而突如其来的变故让赛多喜“",
+          "poster_path": "/oEHYm8uzdqbfD5aIe1YBJLq2ko3.jpg",
+          "backdrop_path": "/4FvpXjrYGlzoVL2H4WP4iUaFMPm.jpg",
           "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938341779.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938341779.jpg"
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937033477.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937033477.jpg"
           ],
-          "douban_id": "37561649"
+          "douban_id": "36155994"
         },
         {
           "rank": 20,
+          "rank_delta": 1,
+          "title": "谷雨",
+          "original_title": "谷雨",
+          "year": 2026,
+          "tmdb_id": 279155,
+          "media_type": "tv",
+          "rating": 6.3,
+          "genres": [
+            "剧情",
+            "悬疑",
+            "犯罪"
+          ],
+          "countries": [
+            "中国大陆"
+          ],
+          "overview": "1994年，春江市税务稽查欧阳煦、刑警严平安与寻妻的周海洋，因一桩假发票案相识。时代浪潮之下，三人境遇迴异，命运逐渐分化。多年后，谷雨行动让他们再度相逢，昔日兄弟已然站在对立面。欧阳煦直面以周海洋为首骗税团伙及其背后保护伞，在情与法理之间艰",
+          "poster_path": "/tIPP497RKNKxbBATEziGHjciS35.jpg",
+          "backdrop_path": "/o86BFQMuXs0v0eZpAhlzj81Gp6U.jpg",
+          "poster_urls": [
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936897680.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936897680.jpg"
+          ],
+          "douban_id": "37109676"
+        },
+        {
+          "rank": 21,
           "rank_delta": -1,
           "title": "十万狂花入梦来",
           "original_title": "十万狂花入梦来",
@@ -11063,59 +11108,8 @@
           "douban_id": "36977822"
         },
         {
-          "rank": 21,
-          "rank_delta": -1,
-          "title": "谷雨",
-          "original_title": "谷雨",
-          "year": 2026,
-          "tmdb_id": 279155,
-          "media_type": "tv",
-          "rating": 6.3,
-          "genres": [
-            "剧情",
-            "悬疑",
-            "犯罪"
-          ],
-          "countries": [
-            "中国大陆"
-          ],
-          "overview": "1994年，春江市税务稽查欧阳煦、刑警严平安与寻妻的周海洋，因一桩假发票案相识。时代浪潮之下，三人境遇迴异，命运逐渐分化。多年后，谷雨行动让他们再度相逢，昔日兄弟已然站在对立面。欧阳煦直面以周海洋为首骗税团伙及其背后保护伞，在情与法理之间艰",
-          "poster_path": "/tIPP497RKNKxbBATEziGHjciS35.jpg",
-          "backdrop_path": "/o86BFQMuXs0v0eZpAhlzj81Gp6U.jpg",
-          "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936897680.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936897680.jpg"
-          ],
-          "douban_id": "37109676"
-        },
-        {
           "rank": 22,
-          "rank_delta": 0,
-          "title": "无声的回响",
-          "original_title": "无声的回响",
-          "year": 2026,
-          "tmdb_id": 270429,
-          "media_type": "tv",
-          "rating": 7.0,
-          "genres": [
-            "剧情",
-            "犯罪"
-          ],
-          "countries": [
-            "中国大陆"
-          ],
-          "overview": "2011年，西平市九菇湖发生一起命案。刑警马雪松与新人女警孟雯展开调查，发现案件与骆雪失踪案存在关联，并牵涉德利集团等多方人员。随着多起命案浮出水面，一个涉及毒品、洗钱及虐待的犯罪网络逐渐显现。两人在侦查过程中不断接近真相，也各自经历成长与",
-          "poster_path": "/wgm7LIcS7BpYj0zk0TWhsKnH5sw.jpg",
-          "backdrop_path": "/eE1mgVSWHndxnqxLnld517AAU4g.jpg",
-          "poster_urls": [
-            "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2908208835.jpg",
-            "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2908208835.jpg"
-          ],
-          "douban_id": "36618936"
-        },
-        {
-          "rank": 23,
-          "rank_delta": -2,
+          "rank_delta": 1,
           "title": "宝珠",
           "original_title": "宝珠",
           "year": 2026,
@@ -11139,8 +11133,33 @@
           "douban_id": "38356260"
         },
         {
-          "rank": 24,
+          "rank": 23,
           "rank_delta": -1,
+          "title": "无声的回响",
+          "original_title": "无声的回响",
+          "year": 2026,
+          "tmdb_id": 270429,
+          "media_type": "tv",
+          "rating": 7.0,
+          "genres": [
+            "剧情",
+            "犯罪"
+          ],
+          "countries": [
+            "中国大陆"
+          ],
+          "overview": "2011年，西平市九菇湖发生一起命案。刑警马雪松与新人女警孟雯展开调查，发现案件与骆雪失踪案存在关联，并牵涉德利集团等多方人员。随着多起命案浮出水面，一个涉及毒品、洗钱及虐待的犯罪网络逐渐显现。两人在侦查过程中不断接近真相，也各自经历成长与",
+          "poster_path": "/wgm7LIcS7BpYj0zk0TWhsKnH5sw.jpg",
+          "backdrop_path": "/eE1mgVSWHndxnqxLnld517AAU4g.jpg",
+          "poster_urls": [
+            "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2908208835.jpg",
+            "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2908208835.jpg"
+          ],
+          "douban_id": "36618936"
+        },
+        {
+          "rank": 24,
+          "rank_delta": 0,
           "title": "醉梦",
           "original_title": "醉梦",
           "year": 2026,
@@ -11165,28 +11184,28 @@
         },
         {
           "rank": 25,
-          "rank_delta": -1,
-          "title": "我不是大师",
-          "original_title": "我不是大师",
+          "rank_delta": null,
+          "title": "玉簟秋",
+          "original_title": "玉簟秋",
           "year": 2026,
-          "tmdb_id": 289078,
+          "tmdb_id": 304452,
           "media_type": "tv",
-          "rating": 7.3,
+          "rating": 6.5,
           "genres": [
             "剧情",
-            "悬疑"
+            "爱情"
           ],
           "countries": [
             "中国大陆"
           ],
-          "overview": "上官诚明全家惨遭天相派设局灭门，他化名潜伏，以牙还牙，以眼还眼，联手身陷泥淖却势要逆天改命的江飞燕，用连环骗局反噬仇敌，一路揭露骗术黑幕，最终瓦解天相派，解救受控者，惩恶扬善终彰善念。\n\n改编自易之小说《我是个算命先生》。",
-          "poster_path": "/eZmV0ziikof0upIm8s6Vz2pC9pp.jpg",
-          "backdrop_path": "/eTlMy2amueTqJBFZm5x14GGhZxH.jpg",
+          "overview": "20世纪20年代的乱世中，少帅虞昶轩与女学生叶平君因一场邂逅深陷爱恨漩涡，彻底改写二人的人生轨迹。纵然身份悬殊、前路艰险，二人仍毅然冲破一切阻隔，在战火与命运的洪流中坚定携手，沙场硝烟与儿女情长交织，将热血、信仰与挚爱，共同谱写成一段荡气回",
+          "poster_path": "/r5N8g3WEes9x1z76Sil614Do9Bv.jpg",
+          "backdrop_path": "/vD84yLJVVd7cC2lKF8sEukQG2A3.jpg",
           "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935858538.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935858538.jpg"
+            "https://img2.doubanio.com/view/photo/m_ratio_poster/public/p2926678761.jpg",
+            "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2926678761.jpg"
           ],
-          "douban_id": "37297001"
+          "douban_id": "37070518"
         }
       ]
     },
@@ -11199,13 +11218,13 @@
       "items": [
         {
           "rank": 1,
-          "rank_delta": 1,
+          "rank_delta": 0,
           "title": "梦响年代",
           "original_title": "천천히 강렬하게",
           "year": 2026,
           "tmdb_id": 256726,
           "media_type": "tv",
-          "rating": 9.1,
+          "rating": 9.0,
           "genres": [
             "剧情",
             "爱情",
@@ -11225,13 +11244,13 @@
         },
         {
           "rank": 2,
-          "rank_delta": -1,
+          "rank_delta": 0,
           "title": "第二个信号",
           "original_title": "시그널",
           "year": 2026,
           "tmdb_id": 64840,
           "media_type": "tv",
-          "rating": 9.2,
+          "rating": 9.1,
           "genres": [
             "剧情",
             "悬疑",
@@ -11300,7 +11319,7 @@
         },
         {
           "rank": 5,
-          "rank_delta": null,
+          "rank_delta": 0,
           "title": "镀金时代 第四季",
           "original_title": "The Gilded Age",
           "year": 2026,
@@ -11324,7 +11343,7 @@
         },
         {
           "rank": 6,
-          "rank_delta": null,
+          "rank_delta": 0,
           "title": "斯特莱克探案集：奔跑的坟墓",
           "original_title": "Strike",
           "year": 2026,
@@ -11350,7 +11369,7 @@
         },
         {
           "rank": 7,
-          "rank_delta": -2,
+          "rank_delta": 0,
           "title": "伦敦只有谋杀",
           "original_title": "",
           "year": 2026,
@@ -11376,7 +11395,7 @@
         },
         {
           "rank": 8,
-          "rank_delta": 1,
+          "rank_delta": 0,
           "title": "库比蒂诺 第一季",
           "original_title": "Cupertino",
           "year": 2026,
@@ -11400,7 +11419,7 @@
         },
         {
           "rank": 9,
-          "rank_delta": null,
+          "rank_delta": 0,
           "title": "塔尔萨之王 第四季",
           "original_title": "Tulsa King",
           "year": 2026,
@@ -11425,7 +11444,7 @@
         },
         {
           "rank": 10,
-          "rank_delta": -2,
+          "rank_delta": 0,
           "title": "百日谎言",
           "original_title": "100일의 거짓말",
           "year": 2026,
@@ -11486,7 +11505,33 @@
         },
         {
           "rank": 2,
-          "rank_delta": 2,
+          "rank_delta": 12,
+          "title": "三体短篇集：平行之境",
+          "original_title": "三体短篇集：平行之境",
+          "year": 2026,
+          "tmdb_id": 346619,
+          "media_type": "tv",
+          "rating": 0.0,
+          "genres": [
+            "科幻",
+            "动画",
+            "奇幻"
+          ],
+          "countries": [
+            "中国大陆"
+          ],
+          "overview": "《三体短篇集：平行之境》基于刘慈欣原著宏阔的科幻世界观，以六个独立成章、风格各异的动画短片，从原著的哲理寓言、历史缝隙与未来推演中延展全新叙事，共同聚焦极端环境下人性的抉择，开拓中式科幻的多元视觉表达。故事或叩问科学信仰重建之勇，或以大时代",
+          "poster_path": "/gUwZWmOO5rsRQPooHqa3HT6w5lY.jpg",
+          "backdrop_path": "/wENLL5wI8irpGSd2NbSC99Cg4b9.jpg",
+          "poster_urls": [
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937713949.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937713949.jpg"
+          ],
+          "douban_id": "38594602"
+        },
+        {
+          "rank": 3,
+          "rank_delta": -1,
           "title": "愚者之夜",
           "original_title": "フールナイト",
           "year": 2026,
@@ -11511,107 +11556,8 @@
           "douban_id": "37813694"
         },
         {
-          "rank": 3,
-          "rank_delta": 0,
-          "title": "人生想的美",
-          "original_title": "",
-          "year": 2026,
-          "tmdb_id": 0,
-          "media_type": "tv",
-          "rating": 0.0,
-          "genres": [
-            "喜剧",
-            "动画"
-          ],
-          "countries": [
-            "英国",
-            "爱尔兰"
-          ],
-          "overview": "",
-          "poster_path": "",
-          "backdrop_path": "",
-          "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938384669.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938384669.jpg"
-          ],
-          "douban_id": "37835961"
-        },
-        {
           "rank": 4,
-          "rank_delta": -2,
-          "title": "药屋少女的呢喃 第三季",
-          "original_title": "薬屋のひとりごと",
-          "year": 2026,
-          "tmdb_id": 220542,
-          "media_type": "tv",
-          "rating": 8.0,
-          "genres": [
-            "动画"
-          ],
-          "countries": [
-            "日本"
-          ],
-          "overview": "花街出身的药师少女猫猫被拐入后宫做下人，凭借对毒药与药物的丰富知识和敏锐的洞察力，卷入宫中接连发生的疑难事件，并与神秘宦官壬氏一同揭开重重谜团。",
-          "poster_path": "/nUFTbH417TqmCbw2b2mPSAESoTb.jpg",
-          "backdrop_path": "/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
-          "poster_urls": [
-            "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2934974126.jpg",
-            "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2934974126.jpg"
-          ],
-          "douban_id": "37426245"
-        },
-        {
-          "rank": 5,
-          "rank_delta": 0,
-          "title": "FX战士久留美",
-          "original_title": "FX戦士くるみちゃん",
-          "year": 2026,
-          "tmdb_id": 311842,
-          "media_type": "tv",
-          "rating": 7.9,
-          "genres": [
-            "动画"
-          ],
-          "countries": [
-            "日本"
-          ],
-          "overview": "“这个是，一名美少女开始接触FX的故事……”大学生福贺久留美终于迎来了梦寐以求的FX（外汇保证金交易）出道，她的目标是夺回过世母亲因为FX赔掉的2000万日圆。“区区2000万，看我轻松把它赚回来！”发下豪语的她，一头栽进了这个随时从天堂跌",
-          "poster_path": "/fm6Mzk8e1sGvuOasuCtWhdKl7xx.jpg",
-          "backdrop_path": "/qFELvRyy0C0vxYcKBQEX7BDe4vO.jpg",
-          "poster_urls": [
-            "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935924656.jpg",
-            "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2935924656.jpg"
-          ],
-          "douban_id": "37923549"
-        },
-        {
-          "rank": 6,
-          "rank_delta": 0,
-          "title": "青之芦苇 第二季",
-          "original_title": "アオアシ",
-          "year": 2026,
-          "tmdb_id": 126437,
-          "media_type": "tv",
-          "rating": 9.1,
-          "genres": [
-            "动画",
-            "运动"
-          ],
-          "countries": [
-            "日本"
-          ],
-          "overview": "“我来带你走向世界。”\n\n生活在爱媛县的中学生青井苇人是弱小足球部的王牌。\n\n在中学最后一场比赛中输了的那一天，青井在海边奔跑发泄他的不满。此时，青井遇到了一名来观看比赛的男人。\n\n那个男人——福田达也，来自J联赛屈指可数的俱乐部「Espe",
-          "poster_path": "/hHAieX1kcUIMi7KmOT3RtGQdBK8.jpg",
-          "backdrop_path": "/87IQdOn34p1z2KTdM4IZ1N8bWaH.jpg",
-          "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2933571707.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2933571707.jpg"
-          ],
-          "douban_id": "37317360"
-        },
-        {
-          "rank": 7,
-          "rank_delta": 2,
+          "rank_delta": 3,
           "title": "你好、我是受心上人所托来做恋爱药的魔女。",
           "original_title": "どうも、好きな人に惚れ薬を依頼された魔女です。",
           "year": 2026,
@@ -11636,8 +11582,133 @@
           "douban_id": "37937084"
         },
         {
-          "rank": 8,
+          "rank": 5,
           "rank_delta": -1,
+          "title": "药屋少女的呢喃 第三季",
+          "original_title": "薬屋のひとりごと",
+          "year": 2026,
+          "tmdb_id": 220542,
+          "media_type": "tv",
+          "rating": 8.0,
+          "genres": [
+            "动画"
+          ],
+          "countries": [
+            "日本"
+          ],
+          "overview": "花街出身的药师少女猫猫被拐入后宫做下人，凭借对毒药与药物的丰富知识和敏锐的洞察力，卷入宫中接连发生的疑难事件，并与神秘宦官壬氏一同揭开重重谜团。",
+          "poster_path": "/nUFTbH417TqmCbw2b2mPSAESoTb.jpg",
+          "backdrop_path": "/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg",
+          "poster_urls": [
+            "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2934974126.jpg",
+            "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2934974126.jpg"
+          ],
+          "douban_id": "37426245"
+        },
+        {
+          "rank": 6,
+          "rank_delta": -1,
+          "title": "FX战士久留美",
+          "original_title": "FX戦士くるみちゃん",
+          "year": 2026,
+          "tmdb_id": 311842,
+          "media_type": "tv",
+          "rating": 7.9,
+          "genres": [
+            "动画"
+          ],
+          "countries": [
+            "日本"
+          ],
+          "overview": "“这个是，一名美少女开始接触FX的故事……”大学生福贺久留美终于迎来了梦寐以求的FX（外汇保证金交易）出道，她的目标是夺回过世母亲因为FX赔掉的2000万日圆。“区区2000万，看我轻松把它赚回来！”发下豪语的她，一头栽进了这个随时从天堂跌",
+          "poster_path": "/fm6Mzk8e1sGvuOasuCtWhdKl7xx.jpg",
+          "backdrop_path": "/qFELvRyy0C0vxYcKBQEX7BDe4vO.jpg",
+          "poster_urls": [
+            "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935924656.jpg",
+            "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2935924656.jpg"
+          ],
+          "douban_id": "37923549"
+        },
+        {
+          "rank": 7,
+          "rank_delta": -1,
+          "title": "青之芦苇 第二季",
+          "original_title": "アオアシ",
+          "year": 2026,
+          "tmdb_id": 126437,
+          "media_type": "tv",
+          "rating": 9.1,
+          "genres": [
+            "动画",
+            "运动"
+          ],
+          "countries": [
+            "日本"
+          ],
+          "overview": "“我来带你走向世界。”\n\n生活在爱媛县的中学生青井苇人是弱小足球部的王牌。\n\n在中学最后一场比赛中输了的那一天，青井在海边奔跑发泄他的不满。此时，青井遇到了一名来观看比赛的男人。\n\n那个男人——福田达也，来自J联赛屈指可数的俱乐部「Espe",
+          "poster_path": "/hHAieX1kcUIMi7KmOT3RtGQdBK8.jpg",
+          "backdrop_path": "/87IQdOn34p1z2KTdM4IZ1N8bWaH.jpg",
+          "poster_urls": [
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2933571707.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2933571707.jpg"
+          ],
+          "douban_id": "37317360"
+        },
+        {
+          "rank": 8,
+          "rank_delta": 4,
+          "title": "被放逐的作弊赋予魔术师享受随心所欲的第二人生。",
+          "original_title": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 ～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
+          "year": 2026,
+          "tmdb_id": 313346,
+          "media_type": "tv",
+          "rating": 7.1,
+          "genres": [
+            "动画",
+            "奇幻",
+            "冒险"
+          ],
+          "countries": [
+            "日本"
+          ],
+          "overview": "强化赋予魔术师雷恩，某天突然被公会流放。但他非但没有绝望，反而觉得“现在我什么都能做了”，于是收回了之前赋予在公会成员装备上的大量强化点数，作为冒险者踏上了新的人生道路。聚集在他身边的，有同伴被杀尽而封闭内心的天才冒险者、被夺走家人的战士、",
+          "poster_path": "/oVANcZHwfWRtnZF0UEtJeesRWiy.jpg",
+          "backdrop_path": "/j7KrALvuZgBdwVZkOIRc9Xaeyt4.jpg",
+          "poster_urls": [
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935646070.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935646070.jpg"
+          ],
+          "douban_id": "38239691"
+        },
+        {
+          "rank": 9,
+          "rank_delta": -6,
+          "title": "人生想的美",
+          "original_title": "",
+          "year": 2026,
+          "tmdb_id": 0,
+          "media_type": "tv",
+          "rating": 0.0,
+          "genres": [
+            "喜剧",
+            "动画"
+          ],
+          "countries": [
+            "英国",
+            "爱尔兰"
+          ],
+          "overview": "",
+          "poster_path": "",
+          "backdrop_path": "",
+          "poster_urls": [
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938384669.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938384669.jpg"
+          ],
+          "douban_id": "37835961"
+        },
+        {
+          "rank": 10,
+          "rank_delta": -2,
           "title": "乱马1/2 第三季",
           "original_title": "らんま1/2",
           "year": 2026,
@@ -11660,8 +11731,34 @@
           "douban_id": "38396475"
         },
         {
-          "rank": 9,
+          "rank": 11,
           "rank_delta": -1,
+          "title": "冰之城墙 第2季",
+          "original_title": "氷の城壁",
+          "year": 2026,
+          "tmdb_id": 283428,
+          "media_type": "tv",
+          "rating": 8.3,
+          "genres": [
+            "喜剧",
+            "爱情",
+            "动画"
+          ],
+          "countries": [
+            "日本"
+          ],
+          "overview": "冰川小雪不擅长与人接触，与他人之间竖起了一堵城墙。尽管在高中里不与人扯上关系独自度过，却和不知为何不停逼近的雨宫凑相遇了……孤高的女子小雪，学校里的人气之人美姬，毫无距离感男子凑，有着悠哉温柔氛围的阳太。有些问题的四人的，令人着急的青春混线",
+          "poster_path": "/7hVGp1KlPvxtYufq8kTdCKu2cWS.jpg",
+          "backdrop_path": "/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
+          "poster_urls": [
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935297047.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935297047.jpg"
+          ],
+          "douban_id": "38540867"
+        },
+        {
+          "rank": 12,
+          "rank_delta": -3,
           "title": "火旺",
           "original_title": "火旺",
           "year": 2026,
@@ -11685,34 +11782,8 @@
           "douban_id": "36912925"
         },
         {
-          "rank": 10,
-          "rank_delta": 0,
-          "title": "冰之城墙 第2季",
-          "original_title": "氷の城壁",
-          "year": 2026,
-          "tmdb_id": 283428,
-          "media_type": "tv",
-          "rating": 8.2,
-          "genres": [
-            "喜剧",
-            "爱情",
-            "动画"
-          ],
-          "countries": [
-            "日本"
-          ],
-          "overview": "冰川小雪不擅长与人接触，与他人之间竖起了一堵城墙。尽管在高中里不与人扯上关系独自度过，却和不知为何不停逼近的雨宫凑相遇了……孤高的女子小雪，学校里的人气之人美姬，毫无距离感男子凑，有着悠哉温柔氛围的阳太。有些问题的四人的，令人着急的青春混线",
-          "poster_path": "/7hVGp1KlPvxtYufq8kTdCKu2cWS.jpg",
-          "backdrop_path": "/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
-          "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935297047.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935297047.jpg"
-          ],
-          "douban_id": "38540867"
-        },
-        {
-          "rank": 11,
-          "rank_delta": 0,
+          "rank": 13,
+          "rank_delta": -2,
           "title": "赛博朋克：边缘行者 第二季",
           "original_title": "Cyberpunk: Edgerunners",
           "year": 2026,
@@ -11738,34 +11809,8 @@
           "douban_id": "37421775"
         },
         {
-          "rank": 12,
-          "rank_delta": 12,
-          "title": "被放逐的作弊赋予魔术师享受随心所欲的第二人生。",
-          "original_title": "追放されたチート付与魔術師は気ままなセカンドライフを謳歌する。 ～俺は武器だけじゃなく、あらゆるものに『強化ポイント』を付与できるし、俺の意思でいつでも効果を解除できるけど、残った人たち大丈夫？～",
-          "year": 2026,
-          "tmdb_id": 313346,
-          "media_type": "tv",
-          "rating": 7.1,
-          "genres": [
-            "动画",
-            "奇幻",
-            "冒险"
-          ],
-          "countries": [
-            "日本"
-          ],
-          "overview": "强化赋予魔术师雷恩，某天突然被公会流放。但他非但没有绝望，反而觉得“现在我什么都能做了”，于是收回了之前赋予在公会成员装备上的大量强化点数，作为冒险者踏上了新的人生道路。聚集在他身边的，有同伴被杀尽而封闭内心的天才冒险者、被夺走家人的战士、",
-          "poster_path": "/oVANcZHwfWRtnZF0UEtJeesRWiy.jpg",
-          "backdrop_path": "/j7KrALvuZgBdwVZkOIRc9Xaeyt4.jpg",
-          "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935646070.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935646070.jpg"
-          ],
-          "douban_id": "38239691"
-        },
-        {
-          "rank": 13,
-          "rank_delta": 0,
+          "rank": 14,
+          "rank_delta": -1,
           "title": "学生会也有洞！",
           "original_title": "生徒会にも穴はある！",
           "year": 2026,
@@ -11789,38 +11834,14 @@
           "douban_id": "37193332"
         },
         {
-          "rank": 14,
-          "rank_delta": null,
-          "title": "三体短篇集：平行之境",
-          "original_title": "三体短篇集：平行之境",
-          "year": 2026,
-          "tmdb_id": 346619,
-          "media_type": "tv",
-          "rating": 0.0,
-          "genres": [
-            "动画"
-          ],
-          "countries": [
-            "中国大陆"
-          ],
-          "overview": "《三体短篇集：平行之境》基于刘慈欣原著宏阔的科幻世界观，以六个独立成章、风格各异的动画短片，从原著的哲理寓言、历史缝隙与未来推演中延展全新叙事，共同聚焦极端环境下人性的抉择，开拓中式科幻的多元视觉表达。故事或叩问科学信仰重建之勇，或以大时代",
-          "poster_path": "/gUwZWmOO5rsRQPooHqa3HT6w5lY.jpg",
-          "backdrop_path": "/wENLL5wI8irpGSd2NbSC99Cg4b9.jpg",
-          "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937713949.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937713949.jpg"
-          ],
-          "douban_id": "38594602"
-        },
-        {
           "rank": 15,
-          "rank_delta": -1,
-          "title": "黑色五叶草 第二季",
-          "original_title": "ブラッククローバー",
+          "rank_delta": null,
+          "title": "借出去的魔力要用【分期还款】强制收回",
+          "original_title": "貸した魔力は【リボ払い】で強制徴収",
           "year": 2026,
-          "tmdb_id": 73223,
+          "tmdb_id": 333622,
           "media_type": "tv",
-          "rating": 9.0,
+          "rating": 4.6,
           "genres": [
             "动画",
             "奇幻",
@@ -11829,221 +11850,18 @@
           "countries": [
             "日本"
           ],
-          "overview": "两个孤儿一起长大，情同手足，却为争夺这个世界最高的魔法等级“魔法帝”的称号成为了对手。",
-          "poster_path": "/6BOecDN3uz2RAmn3BaCyg4Nh5A0.jpg",
-          "backdrop_path": "/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
+          "overview": "这是一个被创世神赐予的“天赋”所主宰命运的世界。在边境村庄生活的善良少年伦特，获得了能将自身魔力借给同伴的稀有辅助能力“魔藏库”，与村里的青梅竹马们共同组建了名为“断空之剑”的冒险小队，怀抱着作为支援者的使命踏上了冒险旅程。然而始终弱小的伦",
+          "poster_path": "/awhhCPGdZXe0iMVOXwYmkDrWKm3.jpg",
+          "backdrop_path": "/4ncuq4Qo0NrSZBnxM3PABeROyVT.jpg",
           "poster_urls": [
-            "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2936199034.jpg",
-            "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2936199034.jpg"
+            "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935252446.jpg",
+            "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2935252446.jpg"
           ],
-          "douban_id": "37352866"
+          "douban_id": "37835446"
         },
         {
           "rank": 16,
-          "rank_delta": -4,
-          "title": "泰迪熊：动画版",
-          "original_title": "ted: the animated series",
-          "year": 2026,
-          "tmdb_id": 291074,
-          "media_type": "tv",
-          "rating": 6.4,
-          "genres": [
-            "喜剧",
-            "动画"
-          ],
-          "countries": [
-            "美国"
-          ],
-          "overview": "如今各自有了家庭，讨人喜欢的瘾君子约翰和泰迪继续互相怂恿，在婚姻、育儿和成年生活上出各种馊主意。",
-          "poster_path": "/uezZrL4WvJx0cdMmPJESa5WHW97.jpg",
-          "backdrop_path": "/3gkEfye2E5dP7EOCMV3LmDaMOpQ.jpg",
-          "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936280052.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936280052.jpg"
-          ],
-          "douban_id": "37347983"
-        },
-        {
-          "rank": 17,
-          "rank_delta": -2,
-          "title": "装备我最强",
-          "original_title": "テムパル～アイテムの力～",
-          "year": 2026,
-          "tmdb_id": 324502,
-          "media_type": "tv",
-          "rating": 6.4,
-          "genres": [
-            "动画",
-            "冒险"
-          ],
-          "countries": [
-            "日本"
-          ],
-          "overview": "全世界有20亿人游玩的超人气VR游戏《SATISFY》。\n\n　　在这个游戏内获得的财富与名声也会影响现实世界的背景下，\n\n　　长岭巧以玩家名“贪婪”为名，目标是摆脱平淡无奇的日常，实现人生逆袭。\n\n　　某天，贪婪在完成一项超高难度任务后，\n",
-          "poster_path": "/brqnKFqqKoG4i3nRYhmnvqGib1W.jpg",
-          "backdrop_path": "/745xqHbiUWwO51TM60MXRCR4Onm.jpg",
-          "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935776318.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935776318.jpg"
-          ],
-          "douban_id": "38480705"
-        },
-        {
-          "rank": 18,
-          "rank_delta": 3,
-          "title": "女友的朋友",
-          "original_title": "彼女の友達",
-          "year": 2026,
-          "tmdb_id": 336654,
-          "media_type": "tv",
-          "rating": 5.6,
-          "genres": [
-            "爱情",
-            "动画"
-          ],
-          "countries": [
-            "日本"
-          ],
-          "overview": "和我……出轨一下吗？  这是我人生中第一个交到的可爱的女朋友。  但她的朋友，身材比她更丰满，正向我投怀送抱……  如果被女朋友的朋友这样纠缠，你会怎么做？",
-          "poster_path": "/saOqlHkybF06dYdFycUTROZI75o.jpg",
-          "backdrop_path": "/7CSqPaizCugNAznzmUUVQKbj6KO.jpg",
-          "poster_urls": [
-            "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935522216.jpg",
-            "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2935522216.jpg"
-          ],
-          "douban_id": "37926041"
-        },
-        {
-          "rank": 19,
-          "rank_delta": -2,
-          "title": "野生的大魔王出现了！第二季",
-          "original_title": "野生のラスボスが現れた！",
-          "year": 2026,
-          "tmdb_id": 280042,
-          "media_type": "tv",
-          "rating": 7.1,
-          "genres": [
-            "剧情",
-            "动画",
-            "奇幻"
-          ],
-          "countries": [
-            "日本"
-          ],
-          "overview": "米兹加尔兹历2800年，以「黑翼霸王」之名为世人所畏惧的「露法丝·玛法尔」，在与人称「七英雄」勇者们进行的最终决战中历经激战，其霸道之路迎来了终结。人们本以为霸王被封印能够带来安宁的时代，但由于力量的均衡被打破，世界暴露在了魔神族的威胁之中",
-          "poster_path": "/2pQHfraIKbqcOYgdq6H96tqHFop.jpg",
-          "backdrop_path": "/gNYmU3RUlCb6dVqkiPCT7vglMfg.jpg",
-          "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935929192.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935929192.jpg"
-          ],
-          "douban_id": "38139173"
-        },
-        {
-          "rank": 20,
-          "rank_delta": -1,
-          "title": "武动乾坤 第七季",
-          "original_title": "武动乾坤",
-          "year": 2026,
-          "tmdb_id": 87007,
-          "media_type": "tv",
-          "rating": 8.3,
-          "genres": [
-            "动作",
-            "动画",
-            "奇幻"
-          ],
-          "countries": [
-            "中国大陆"
-          ],
-          "overview": "修炼一途，乃窃阴阳，夺造化，转涅槃，握生死，掌轮回。武之极，破苍穹，动乾坤！一个浩瀚的仙侠世界，光怪陆离，神秘无尽。热血似火山沸腾，激情若瀚海汹涌，欲望如深渊无止境。",
-          "poster_path": "/6O1uKLhWmNe5eH9L0AUEr7E5ELg.jpg",
-          "backdrop_path": "/7VfbzpemQ2K2DbpaD177OVo6yFi.jpg",
-          "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937880318.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937880318.jpg"
-          ],
-          "douban_id": "37471475"
-        },
-        {
-          "rank": 21,
-          "rank_delta": -5,
-          "title": "镇魂街 第五季",
-          "original_title": "镇魂街",
-          "year": 2026,
-          "tmdb_id": 70923,
-          "media_type": "tv",
-          "rating": 7.9,
-          "genres": [
-            "动作",
-            "动画",
-            "奇幻"
-          ],
-          "countries": [
-            "中国大陆"
-          ],
-          "overview": "普通的应届大学毕业生夏铃在求职之际，收到了一条奇怪的面试通知，因此误入罗刹街并遭到了危险，幸而被镇魂将曹焱兵搭救。然而接触中，曹焱兵却发现夏铃并非看起来那样普通，因为她的身体里也存在着灵力，并且寄宿着一位神秘的守护灵。与此同时，夏铃开始遭到",
-          "poster_path": "/3T3elOyQ7UOms0a5iTBpQ7x14YM.jpg",
-          "backdrop_path": "/pvZPoC4HYVvUkjuDvlJkbBf7bYW.jpg",
-          "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2937712487.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937712487.jpg"
-          ],
-          "douban_id": "37660601"
-        },
-        {
-          "rank": 22,
-          "rank_delta": -4,
-          "title": "第一序列 第二季",
-          "original_title": "第一序列",
-          "year": 2026,
-          "tmdb_id": 230246,
-          "media_type": "tv",
-          "rating": 9.1,
-          "genres": [
-            "动画"
-          ],
-          "countries": [
-            "中国大陆"
-          ],
-          "overview": "因经历过核冬天，在这里人类不再是世界的主宰，物种变异、生存资源稀缺，面对无法预测的未来和环境，危机迭出。人类为了保护自己建造了一座座壁垒，但也有很多人没有进入壁垒生活，在荒野打猎为生。主人公任小粟和弟弟颜六元就是其中之一。并无血缘关系但却相",
-          "poster_path": "/9MUyDtj7mmWMFmTgIMVm6AzcNOx.jpg",
-          "backdrop_path": "/bimNEAYulIAJUeY8tswd7LBU0Sd.jpg",
-          "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2938360963.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938360963.jpg"
-          ],
-          "douban_id": "36645838"
-        },
-        {
-          "rank": 23,
-          "rank_delta": -3,
-          "title": "闹鬼酒店 第二季",
-          "original_title": "Haunted Hotel",
-          "year": 2026,
-          "tmdb_id": 255752,
-          "media_type": "tv",
-          "rating": 8.6,
-          "genres": [
-            "喜剧",
-            "动画",
-            "恐怖"
-          ],
-          "countries": [
-            "美国"
-          ],
-          "overview": "从亡兄手中继承酒店后，这位单亲妈妈搬了进去，同住的还有哥哥那只好脾气的鬼魂，以及一群难伺候、永远不肯退房的客人。",
-          "poster_path": "/4WGZlo7aKdCEjksjFQoZlUvZWHd.jpg",
-          "backdrop_path": "/lqsufP0yMhQ04SZx3ZlXTay4whw.jpg",
-          "poster_urls": [
-            "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935678255.jpg",
-            "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2935678255.jpg"
-          ],
-          "douban_id": "37570011"
-        },
-        {
-          "rank": 24,
-          "rank_delta": -2,
+          "rank_delta": 8,
           "title": "世界最强魔女，始动",
           "original_title": "世界最強の魔女、始めました",
           "year": 2026,
@@ -12068,30 +11886,231 @@
           "douban_id": "38393013"
         },
         {
-          "rank": 25,
-          "rank_delta": 0,
-          "title": "七龙珠超：比鲁斯",
-          "original_title": "ドラゴンボール超 ビルス",
+          "rank": 17,
+          "rank_delta": -1,
+          "title": "泰迪熊：动画版",
+          "original_title": "ted: the animated series",
           "year": 2026,
-          "tmdb_id": 312359,
+          "tmdb_id": 291074,
           "media_type": "tv",
-          "rating": 8.4,
+          "rating": 6.4,
           "genres": [
-            "剧情",
-            "动作",
+            "喜剧",
+            "动画"
+          ],
+          "countries": [
+            "美国"
+          ],
+          "overview": "如今各自有了家庭，讨人喜欢的瘾君子约翰和泰迪继续互相怂恿，在婚姻、育儿和成年生活上出各种馊主意。",
+          "poster_path": "/uezZrL4WvJx0cdMmPJESa5WHW97.jpg",
+          "backdrop_path": "/3gkEfye2E5dP7EOCMV3LmDaMOpQ.jpg",
+          "poster_urls": [
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2936280052.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936280052.jpg"
+          ],
+          "douban_id": "37347983"
+        },
+        {
+          "rank": 18,
+          "rank_delta": -3,
+          "title": "黑色五叶草 第二季",
+          "original_title": "ブラッククローバー",
+          "year": 2026,
+          "tmdb_id": 73223,
+          "media_type": "tv",
+          "rating": 9.0,
+          "genres": [
+            "动画",
+            "奇幻",
+            "冒险"
+          ],
+          "countries": [
+            "日本"
+          ],
+          "overview": "两个孤儿一起长大，情同手足，却为争夺这个世界最高的魔法等级“魔法帝”的称号成为了对手。",
+          "poster_path": "/6BOecDN3uz2RAmn3BaCyg4Nh5A0.jpg",
+          "backdrop_path": "/AsaEmDMgrt9MCCTXxUzY9PtFZko.jpg",
+          "poster_urls": [
+            "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2936199034.jpg",
+            "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2936199034.jpg"
+          ],
+          "douban_id": "37352866"
+        },
+        {
+          "rank": 19,
+          "rank_delta": null,
+          "title": "转生成哥布林有问题吗？",
+          "original_title": "転生ゴブリンだけど質問ある？",
+          "year": 2026,
+          "tmdb_id": 316694,
+          "media_type": "tv",
+          "rating": 5.3,
+          "genres": [
+            "喜剧",
+            "动画",
+            "奇幻"
+          ],
+          "countries": [
+            "日本"
+          ],
+          "overview": "深受部下信赖的上班族八神彰，为保护冲上车道的小孩而丧命……本应如此，却转生成了异种族“哥布林”。哥布林的寿命仅有7天。然而，凭借转生时被赋予的技能【人类80年】，他不断从先逝的哥布林那里继承各种技能。魔族、精灵，甚至龙等也纷纷聚集到这样的彰",
+          "poster_path": "/5uH40zb9kyDSvDwCdUApK0vDY1S.jpg",
+          "backdrop_path": "/3knNVqZlEdwYPwYBWQechjvRzx0.jpg",
+          "poster_urls": [
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2930610169.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2930610169.jpg"
+          ],
+          "douban_id": "38365277"
+        },
+        {
+          "rank": 20,
+          "rank_delta": -2,
+          "title": "女友的朋友",
+          "original_title": "彼女の友達",
+          "year": 2026,
+          "tmdb_id": 336654,
+          "media_type": "tv",
+          "rating": 5.6,
+          "genres": [
+            "爱情",
             "动画"
           ],
           "countries": [
             "日本"
           ],
-          "overview": "魔人布欧之战结束数年后，地球重归和平。沉睡已久的破坏神比鲁斯苏醒，听闻打败弗利萨的赛亚人孙悟空后，突然现身地球。面对拥有毁灭星球之力的比鲁斯，悟空和伙伴们迎来关乎地球存亡的宇宙级战斗。",
-          "poster_path": "/pXmJoNdWldb43N8P6EdDzDpsb7u.jpg",
-          "backdrop_path": "/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg",
+          "overview": "和我……出轨一下吗？  这是我人生中第一个交到的可爱的女朋友。  但她的朋友，身材比她更丰满，正向我投怀送抱……  如果被女朋友的朋友这样纠缠，你会怎么做？",
+          "poster_path": "/saOqlHkybF06dYdFycUTROZI75o.jpg",
+          "backdrop_path": "/7CSqPaizCugNAznzmUUVQKbj6KO.jpg",
           "poster_urls": [
-            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935478803.jpg",
-            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935478803.jpg"
+            "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935522216.jpg",
+            "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2935522216.jpg"
           ],
-          "douban_id": "38221205"
+          "douban_id": "37926041"
+        },
+        {
+          "rank": 21,
+          "rank_delta": -4,
+          "title": "装备我最强",
+          "original_title": "テムパル～アイテムの力～",
+          "year": 2026,
+          "tmdb_id": 324502,
+          "media_type": "tv",
+          "rating": 6.4,
+          "genres": [
+            "动画",
+            "冒险"
+          ],
+          "countries": [
+            "日本"
+          ],
+          "overview": "全世界有20亿人游玩的超人气VR游戏《SATISFY》。\n\n　　在这个游戏内获得的财富与名声也会影响现实世界的背景下，\n\n　　长岭巧以玩家名“贪婪”为名，目标是摆脱平淡无奇的日常，实现人生逆袭。\n\n　　某天，贪婪在完成一项超高难度任务后，\n",
+          "poster_path": "/brqnKFqqKoG4i3nRYhmnvqGib1W.jpg",
+          "backdrop_path": "/745xqHbiUWwO51TM60MXRCR4Onm.jpg",
+          "poster_urls": [
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2935776318.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935776318.jpg"
+          ],
+          "douban_id": "38480705"
+        },
+        {
+          "rank": 22,
+          "rank_delta": null,
+          "title": "罗梅莉亚战记",
+          "original_title": "ロメリア戦記",
+          "year": 2026,
+          "tmdb_id": 305313,
+          "media_type": "tv",
+          "rating": 6.9,
+          "genres": [
+            "动画"
+          ],
+          "countries": [
+            "日本"
+          ],
+          "overview": "“罗梅，不，罗梅莉亚伯爵千金。我和你已经没法再继续下去了，我要解除跟你的婚约，一回国便分手吧。”当亨利王子夙愿以偿打倒了魔王塞尔吉斯，喜悦未平的时候，他突然这么跟我说道。但王子他们不知道。我拥有名为“恩宠”的奇迹之力……这是在打倒魔王后被王",
+          "poster_path": "/47NrmoMEaZ2noGQeYgkU6crWora.jpg",
+          "backdrop_path": "/6LeBjYSPULKwSv5R6sX6Iovwoad.jpg",
+          "poster_urls": [
+            "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935745896.jpg",
+            "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2935745896.jpg"
+          ],
+          "douban_id": "37037766"
+        },
+        {
+          "rank": 23,
+          "rank_delta": null,
+          "title": "战车椅子",
+          "original_title": "TANK CHAIR-戦車椅子-",
+          "year": 2026,
+          "tmdb_id": 320377,
+          "media_type": "tv",
+          "rating": 6.2,
+          "genres": [
+            "动画"
+          ],
+          "countries": [
+            "日本"
+          ],
+          "overview": "在被称为“宇宙最危险城镇”的鬼城岛，当地黑帮普遍使用基因兴奋剂来获取终极力量。少女平良静接下了最危险的刺杀任务，但动手的并不是她，而是她的哥哥凪——一名曾为保护妹妹中弹的顶尖杀手，如今陷入昏迷，只能依靠轮椅行动。然而，平良静发现了唤醒哥哥的",
+          "poster_path": "/xNdvjN3BwdaNdddrPjNlA1CEhHK.jpg",
+          "backdrop_path": "/cFxouAuLIa54PEwYlCFdJwCm0lc.jpg",
+          "poster_urls": [
+            "https://img3.doubanio.com/view/photo/m_ratio_poster/public/p2934886930.jpg",
+            "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934886930.jpg"
+          ],
+          "douban_id": "38243990"
+        },
+        {
+          "rank": 24,
+          "rank_delta": null,
+          "title": "魔法★探险家",
+          "original_title": "マジカル★エクスプローラー",
+          "year": 2026,
+          "tmdb_id": 335194,
+          "media_type": "tv",
+          "rating": 6.1,
+          "genres": [
+            "动画",
+            "奇幻",
+            "冒险"
+          ],
+          "countries": [
+            "日本"
+          ],
+          "overview": "传说级美少女游戏《魔法★探险家》。我转生成为凭借作弊能力被众多女角簇拥的主角——身边负责陪笑的不幸好友角色泷音幸助……！在原作游戏中毫不起眼，得不到回报，一直到最后都只是个配角。但我可是拥有将这款游戏彻底玩透的前世的知识！！而且，这个好友角",
+          "poster_path": "/7V70UHOfMRef1vlsNX396MJQMmT.jpg",
+          "backdrop_path": "/oxS6i62MRfIeXFKN2F3uEipKwt7.jpg",
+          "poster_urls": [
+            "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935333636.jpg",
+            "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2935333636.jpg"
+          ],
+          "douban_id": "36575506"
+        },
+        {
+          "rank": 25,
+          "rank_delta": -2,
+          "title": "闹鬼酒店 第二季",
+          "original_title": "Haunted Hotel",
+          "year": 2026,
+          "tmdb_id": 255752,
+          "media_type": "tv",
+          "rating": 8.6,
+          "genres": [
+            "喜剧",
+            "动画",
+            "恐怖"
+          ],
+          "countries": [
+            "美国"
+          ],
+          "overview": "从亡兄手中继承酒店后，这位单亲妈妈搬了进去，同住的还有哥哥那只好脾气的鬼魂，以及一群难伺候、永远不肯退房的客人。",
+          "poster_path": "/4WGZlo7aKdCEjksjFQoZlUvZWHd.jpg",
+          "backdrop_path": "/lqsufP0yMhQ04SZx3ZlXTay4whw.jpg",
+          "poster_urls": [
+            "https://img9.doubanio.com/view/photo/m_ratio_poster/public/p2935678255.jpg",
+            "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2935678255.jpg"
+          ],
+          "douban_id": "37570011"
         }
       ]
     }
